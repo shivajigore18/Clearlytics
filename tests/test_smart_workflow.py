@@ -170,6 +170,8 @@ def test_different_domain_datasets_analytics_charts_and_reports():
     profile = profile_dataset(emp_df)
     q_txt = build_data_quality_report_text({"filename": "emp.csv", "file_format": "CSV", "file_size_label": "1 KB"}, profile, profile["summary"])
     a_txt = build_analytics_summary_text({"filename": "emp.csv"}, profile["summary"], profile["summary"], domain, kpis, insights)
+    assert "Clearlytics" in q_txt
+    assert "Clearlytics" in a_txt
     assert "emp.csv" in q_txt
     assert "Employee" in a_txt
 

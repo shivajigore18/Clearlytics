@@ -1,4 +1,4 @@
-"""Automatic calculation-backed insights generation for RetailIQ."""
+"""Automatic calculation-backed insights generation for Clearlytics."""
 
 from __future__ import annotations
 
@@ -256,7 +256,7 @@ def insights_to_dataframe(insights: list[dict[str, str]]) -> pd.DataFrame:
 
 def insights_to_text(insights: list[dict[str, str]], kpis: dict[str, Any], dataset_name: str) -> str:
     lines = [
-        "RetailIQ - Analytical Summary Report",
+        "Clearlytics - Analytical Summary Report",
         "=" * 48,
         f"Dataset Source: {dataset_name}",
         "",

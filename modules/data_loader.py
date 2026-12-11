@@ -1,4 +1,4 @@
-"""Universal CSV and Excel file loading utilities for RetailIQ."""
+"""Universal CSV and Excel file loading utilities for Clearlytics."""
 
 from __future__ import annotations
 

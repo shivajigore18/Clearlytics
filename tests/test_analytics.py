@@ -1,4 +1,4 @@
-"""Unit tests for RetailIQ business analytics, KPIs, and insights."""
+"""Unit tests for Clearlytics business analytics, KPIs, and insights."""
 
 import pandas as pd
 import pytest

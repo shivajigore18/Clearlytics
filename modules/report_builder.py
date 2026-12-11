@@ -36,7 +36,7 @@ def build_data_quality_report_text(
     """Build a readable data-quality report comparing original and cleaned statistics."""
     before = before_profile.get("summary", {})
     lines = [
-        "RetailIQ - Data Quality Report",
+        "Clearlytics - Data Quality Report",
         "=" * 48,
         f"Source File      : {file_meta.get('filename', 'Dataset')}",
         f"Format / Size    : {file_meta.get('file_format', 'N/A')} ({file_meta.get('file_size_label', 'N/A')})",
@@ -89,7 +89,7 @@ def build_analytics_summary_text(
 ) -> str:
     """Build a downloadable plain-text analytics summary report."""
     lines = [
-        "RetailIQ - Analytics Summary Report",
+        "Clearlytics - Analytics Summary Report",
         "=" * 48,
         f"Source File      : {file_meta.get('filename', 'Dataset')}",
         f"Detected Domain  : {domain.title()}",

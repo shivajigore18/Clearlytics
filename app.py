@@ -1,4 +1,4 @@
-"""RetailIQ - Intelligent Data Profiling, One-Click Cleaning & Analytics Platform."""
+"""Clearlytics - Smart Data Cleaning & Analytics Platform."""
 
 from __future__ import annotations
 
@@ -11,7 +11,8 @@ from modules.ui_components import render_workflow_stepper
 from pages import analytics_page, data_cleaning, home, reports
 
 st.set_page_config(
-    page_title="RetailIQ | Smart Data Analytics",
+    page_title="Clearlytics | Smart Data Cleaning & Analytics Platform",
+    page_icon="📊",
     layout="wide",
     initial_sidebar_state="auto",
 )
@@ -41,8 +42,8 @@ def _render_sidebar() -> None:
         st.markdown(
             """
             <div class="riq-brand-box">
-                <div class="riq-brand-title">RetailIQ</div>
-                <div class="riq-brand-subtitle">Smart Data Analytics Platform</div>
+                <div class="riq-brand-title">Clearlytics</div>
+                <div class="riq-brand-subtitle">Upload. Clean. Understand.</div>
             </div>
             """,
             unsafe_allow_html=True,

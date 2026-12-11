@@ -104,7 +104,7 @@ def render() -> None:
                 st.session_state,
                 approved_optional_ids=approved_optional_ids,
             )
-        st.success("Dataset cleaned successfully! Analytics and Reports are now unlocked.")
+        st.success("Dataset cleaned successfully with Clearlytics! Analytics and Reports are now unlocked.")
 
     # Post-cleaning results
     if st.session_state.get("cleaning_approved"):
@@ -147,7 +147,7 @@ def render() -> None:
             st.download_button(
                 "Download CSV",
                 data=dataframe_to_csv_bytes(cleaned_df),
-                file_name="retailiq_cleaned_dataset.csv",
+                file_name="clearlytics_cleaned_dataset.csv",
                 mime="text/csv",
                 width="stretch",
             )
@@ -155,7 +155,7 @@ def render() -> None:
             st.download_button(
                 "Download Excel",
                 data=dataframe_to_excel_bytes(cleaned_df),
-                file_name="retailiq_cleaned_dataset.xlsx",
+                file_name="clearlytics_cleaned_dataset.xlsx",
                 mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
                 width="stretch",
             )

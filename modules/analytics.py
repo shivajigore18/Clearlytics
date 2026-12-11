@@ -1,4 +1,4 @@
-"""Business analytics, domain detection, and dynamic KPI calculation engine for RetailIQ."""
+"""Business analytics, domain detection, and dynamic KPI calculation engine for Clearlytics."""
 
 from __future__ import annotations
 

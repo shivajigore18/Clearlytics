@@ -18,12 +18,12 @@ def render() -> None:
     st.markdown(
         """
         <div class="riq-hero">
-            <span class="riq-hero-eyebrow">Smart Data Profiling &amp; Analytics</span>
-            <h1>Turn Raw CSV &amp; Excel Files Into Clean Insights.</h1>
+            <span class="riq-hero-eyebrow">Clearlytics &bull; Smart Data Cleaning &amp; Analytics Platform</span>
+            <h1>Upload. Clean. Understand.</h1>
             <p>
-                Upload any dataset — sales, customer, employee, or general tabular data. RetailIQ automatically
+                Upload any dataset — sales, customer, employee, or general tabular data. Clearlytics automatically
                 profiles columns, detects data-quality issues, lets you approve safe cleaning in one click,
-                and unlocks tailored KPIs, charts, and reports.
+                and unlocks tailored KPIs, visualizations, and reports.
             </p>
         </div>
         """,
@@ -46,12 +46,12 @@ def render() -> None:
                     df, meta = load_dataset_with_metadata(uploaded, filename=uploaded.name)
                     register_uploaded_dataset(st.session_state, df, meta)
                     st.session_state["upload_token"] = token
-                st.success(f"Loaded '{meta['filename']}' ({meta['row_count']:,} rows x {meta['column_count']} columns). Ready for Data Cleaning.")
+                st.success(f"Loaded '{meta['filename']}' ({meta['row_count']:,} rows x {meta['column_count']} columns). Ready for Clearlytics Data Cleaning.")
             except Exception as exc:
                 st.error(f"Could not process file '{uploaded.name}': {exc}")
 
     # Optional Sample Dataset Quick-Try
-    with st.expander("Or try RetailIQ with a bundled synthetic demo dataset"):
+    with st.expander("Or try Clearlytics with a bundled synthetic demo dataset"):
         s_col1, s_col2 = st.columns(2)
         with s_col1:
             if st.button("Load Messy Retail Demo (468 rows - Synthetic)", width="stretch", key="load_raw_sample"):
@@ -76,7 +76,7 @@ def render() -> None:
         st.markdown("### How It Works")
         c1, c2, c3 = st.columns(3)
         cards = [
-            ("1. Upload Any Dataset", "Drop in any CSV, XLSX, or XLS file. RetailIQ detects encodings, column types, and potential issues automatically."),
+            ("1. Upload Any Dataset", "Drop in any CSV, XLSX, or XLS file. Clearlytics detects encodings, column types, and potential issues automatically."),
             ("2. One-Click Cleaning", "Inspect plain-English recommendations, optionally check sparse/constant column removals, and click Approve & Clean Dataset."),
             ("3. Instant Analytics & Reports", "Explore adaptive KPIs, interactive Plotly charts, data-supported insights, and downloadable Excel/CSV reports."),
         ]

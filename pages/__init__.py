@@ -1,1 +1,1 @@
-"""RetailIQ Streamlit page views."""
+"""Clearlytics Streamlit page views."""

@@ -1,4 +1,4 @@
-"""Unit tests for RetailIQ SQLite persistence and parameterized queries."""
+"""Unit tests for Clearlytics SQLite persistence and parameterized queries."""
 
 import pandas as pd
 

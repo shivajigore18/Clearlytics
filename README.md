@@ -1,6 +1,8 @@
-# RetailIQ – Smart Data Profiling, Cleaning & Analytics Platform
+# Clearlytics – Smart Data Cleaning & Analytics Platform
 
-RetailIQ is an interactive, SQLite-backed data analytics platform built with Python, Streamlit, Pandas, NumPy, Plotly, and OpenPyXL. Upload any CSV or Excel (`.csv`, `.xlsx`, `.xls`) file, let RetailIQ automatically profile columns and detect data-quality issues, approve safe cleaning in one click, and explore tailored KPIs, visualizations, and downloadable reports.
+> **Upload. Clean. Understand.**
+
+Clearlytics is an interactive, SQLite-backed data cleaning and analytics platform built with Python, Streamlit, Pandas, NumPy, Plotly, and OpenPyXL. Upload any CSV or Excel (`.csv`, `.xlsx`, `.xls`) file, let Clearlytics automatically profile columns and detect data-quality issues, approve safe cleaning in one click, and explore tailored KPIs, visualizations, and downloadable reports.
 
 ---
 
@@ -15,7 +17,7 @@ RetailIQ is an interactive, SQLite-backed data analytics platform built with Pyt
   - Automatically handles exact duplicate rows, empty rows/columns, duplicate column headers, leading/trailing whitespace, inconsistent capitalization, numeric values stored as text, valid date parsing, median imputation for missing numeric values, and `"Unknown"` fill for missing categories.
   - Never invents missing identifiers, never auto-deletes numeric outliers, and requires explicit user approval before dropping sparse (`>= 50%` missing) or constant columns.
 - **Olive Green + Sky Blue SaaS UI:** Clean white cards, soft rounded corners, and a 6-step progress tracker.
-- **Automatic SQLite Persistence:** Initializes `retailiq.db` at runtime and resets prior upload state automatically whenever a new dataset is uploaded.
+- **Automatic SQLite Persistence:** Initializes the local SQLite database at runtime and resets prior upload state automatically whenever a new dataset is uploaded.
 
 ## Technology Stack
 
@@ -30,7 +32,7 @@ RetailIQ is an interactive, SQLite-backed data analytics platform built with Pyt
 ## Folder Structure
 
 ```text
-RetailIQ/
+Clearlytics/
 │
 ├── app.py
 ├── requirements.txt
@@ -87,8 +89,19 @@ Run the test suite:
 python -m pytest -v
 ```
 
+## Screenshots
+
+Add screenshots of your running Clearlytics instance under `assets/screenshots/`:
+
+```markdown
+![Clearlytics Home](assets/screenshots/clearlytics_home.png)
+![Clearlytics Data Cleaning](assets/screenshots/clearlytics_cleaning.png)
+![Clearlytics Analytics](assets/screenshots/clearlytics_analytics.png)
+![Clearlytics Reports](assets/screenshots/clearlytics_reports.png)
+```
+
 ## Streamlit Community Cloud Deployment
 
-1. Push the repository to GitHub (`main` branch).
-2. On [share.streamlit.io](https://share.streamlit.io), select the repository, branch `main`, and entrypoint `app.py`.
-3. Under **Advanced settings...**, select **Python 3.12** and deploy. `retailiq.db` is created automatically at runtime.
+1. Push the repository (`https://github.com/shivajigore18/Clearlytics`) on the `main` branch.
+2. On [share.streamlit.io](https://share.streamlit.io), select repository `shivajigore18/Clearlytics`, branch `main`, and entrypoint `app.py`.
+3. Under **Advanced settings...**, select **Python 3.12** and deploy. The local SQLite database is created automatically at runtime.

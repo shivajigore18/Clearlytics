@@ -1,4 +1,4 @@
-"""SQLite persistence and parameterized analytical queries for RetailIQ."""
+"""SQLite persistence and parameterized analytical queries for Clearlytics."""
 
 from __future__ import annotations
 
@@ -34,7 +34,7 @@ def _get_connection(db_path: Path | str = DEFAULT_DB_PATH) -> sqlite3.Connection
 
 
 def init_database(db_path: Path | str = DEFAULT_DB_PATH) -> None:
-    """Create the RetailIQ schema and indexes if they do not exist."""
+    """Create the Clearlytics schema and indexes if they do not exist."""
     with _get_connection(db_path) as conn:
         conn.execute(
             """

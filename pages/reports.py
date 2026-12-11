@@ -84,7 +84,7 @@ def render() -> None:
         st.download_button(
             label=f"Download Cleaned Dataset (CSV - {len(cleaned_df):,} rows)",
             data=dataframe_to_csv_bytes(cleaned_df),
-            file_name="retailiq_cleaned_dataset.csv",
+            file_name="clearlytics_cleaned_dataset.csv",
             mime="text/csv",
             width="stretch",
             type="primary",
@@ -92,14 +92,14 @@ def render() -> None:
         st.download_button(
             label="Download Data-Quality Report (TXT)",
             data=quality_report_txt.encode("utf-8"),
-            file_name="retailiq_data_quality_report.txt",
+            file_name="clearlytics_data_quality_report.txt",
             mime="text/plain",
             width="stretch",
         )
         st.download_button(
             label="Download Analytics Summary (TXT)",
             data=analytics_summary_txt.encode("utf-8"),
-            file_name="retailiq_analytics_summary.txt",
+            file_name="clearlytics_analytics_summary.txt",
             mime="text/plain",
             width="stretch",
         )
@@ -108,7 +108,7 @@ def render() -> None:
         st.download_button(
             label=f"Download Cleaned Dataset (Excel .xlsx - {len(cleaned_df):,} rows)",
             data=dataframe_to_excel_bytes(cleaned_df),
-            file_name="retailiq_cleaned_dataset.xlsx",
+            file_name="clearlytics_cleaned_dataset.xlsx",
             mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
             width="stretch",
             type="primary",
@@ -116,7 +116,7 @@ def render() -> None:
         st.download_button(
             label="Download Cleaning Operation Log (CSV)",
             data=dataframe_to_csv_bytes(log_df),
-            file_name="retailiq_cleaning_log.csv",
+            file_name="clearlytics_cleaning_log.csv",
             mime="text/csv",
             width="stretch",
         )

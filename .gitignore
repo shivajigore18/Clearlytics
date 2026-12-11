@@ -9,6 +9,8 @@ venv/
 
 # Database & local state
 retailiq.db
+clearlytics.db
+*.db
 *.db-journal
 *.db-wal
 .env

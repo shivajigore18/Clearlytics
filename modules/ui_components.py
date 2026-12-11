@@ -1,4 +1,4 @@
-"""Shared UI components for the Olive Green & Sky Blue RetailIQ interface."""
+"""Shared UI components for the Olive Green & Sky Blue Clearlytics interface."""
 
 from __future__ import annotations
 
@@ -82,8 +82,8 @@ def render_footer() -> None:
     st.markdown(
         """
         <div class="riq-footer">
-            <span><strong>RetailIQ</strong> &mdash; Intelligent Data Profiling, Cleaning &amp; Analytics</span>
-            <span>Python &bull; Streamlit &bull; Pandas &bull; NumPy &bull; Plotly &bull; SQLite</span>
+            <span><strong>Clearlytics</strong> &mdash; Smart Data Cleaning &amp; Analytics Platform</span>
+            <span>Upload. Clean. Understand. &bull; Python &bull; Streamlit &bull; Pandas &bull; NumPy &bull; Plotly &bull; SQLite</span>
         </div>
         """,
         unsafe_allow_html=True,

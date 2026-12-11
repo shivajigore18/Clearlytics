@@ -1,1 +1,1 @@
-"""RetailIQ core analytics, cleaning, database, and visualization modules."""
+"""Clearlytics core analytics, cleaning, database, and visualization modules."""
