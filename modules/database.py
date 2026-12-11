@@ -28,7 +28,6 @@ SALES_COLUMNS = [
 
 
 def _get_connection(db_path: Path | str = DEFAULT_DB_PATH) -> sqlite3.Connection:
-    """Open a SQLite connection with row access configured."""
     conn = sqlite3.connect(str(db_path))
     conn.row_factory = sqlite3.Row
     return conn
@@ -73,13 +72,69 @@ def init_database(db_path: Path | str = DEFAULT_DB_PATH) -> None:
         conn.execute("CREATE INDEX IF NOT EXISTS idx_sales_product ON sales(product_name)")
 
 
+def replace_cleaned_dataset(
+    df: pd.DataFrame,
+    db_path: Path | str = DEFAULT_DB_PATH,
+    source_name: str = "Uploaded Dataset",
+) -> int:
+    """Persist any cleaned DataFrame atomically into SQLite `cleaned_dataset` table."""
+    init_database(db_path)
+    with _get_connection(db_path) as conn:
+        conn.execute("DROP TABLE IF EXISTS cleaned_dataset")
+        if df is not None and not df.empty:
+            store_df = df.copy()
+            for col in store_df.columns:
+                if pd.api.types.is_datetime64_any_dtype(store_df[col]):
+                    store_df[col] = store_df[col].dt.strftime("%Y-%m-%d")
+            store_df.to_sql("cleaned_dataset", conn, if_exists="replace", index=False)
+            row_count = len(store_df)
+        else:
+            row_count = 0
+
+        profit_flag = int(df is not None and "profit" in df.columns and df["profit"].notna().any())
+        conn.execute(
+            """
+            INSERT INTO dataset_metadata (id, source_name, loaded_at, row_count, profit_available)
+            VALUES (1, ?, ?, ?, ?)
+            ON CONFLICT(id) DO UPDATE SET
+                source_name = excluded.source_name,
+                loaded_at = excluded.loaded_at,
+                row_count = excluded.row_count,
+                profit_available = excluded.profit_available
+            """,
+            (source_name, datetime.now(timezone.utc).isoformat(), row_count, profit_flag),
+        )
+    return row_count
+
+
+def load_cleaned_dataset(db_path: Path | str = DEFAULT_DB_PATH) -> pd.DataFrame:
+    """Load the active universal cleaned dataset from SQLite if present."""
+    init_database(db_path)
+    with _get_connection(db_path) as conn:
+        exists = conn.execute(
+            "SELECT name FROM sqlite_master WHERE type='table' AND name='cleaned_dataset'"
+        ).fetchone()
+        if not exists:
+            return pd.DataFrame()
+        return pd.read_sql_query("SELECT * FROM cleaned_dataset", conn)
+
+
+def clear_cleaned_dataset(db_path: Path | str = DEFAULT_DB_PATH) -> None:
+    """Clear stored universal and retail tables when starting a new upload session."""
+    init_database(db_path)
+    with _get_connection(db_path) as conn:
+        conn.execute("DROP TABLE IF EXISTS cleaned_dataset")
+        conn.execute("DELETE FROM sales")
+        conn.execute("DELETE FROM dataset_metadata")
+
+
 def replace_sales_data(
     df: pd.DataFrame,
     db_path: Path | str = DEFAULT_DB_PATH,
     source_name: str = "Uploaded Dataset",
     profit_available: bool = True,
 ) -> int:
-    """Replace all records in the sales table with the validated dataset."""
+    """Replace all records in the sales table with a validated retail dataset."""
     init_database(db_path)
 
     if df is None or df.empty:
@@ -141,7 +196,6 @@ def replace_sales_data(
                 int(profit_available),
             ),
         )
-
     return len(records)
 
 
@@ -151,7 +205,6 @@ def _build_where_clause(
     categories: Sequence[str] | None = None,
     regions: Sequence[str] | None = None,
 ) -> tuple[str, list[Any]]:
-    """Construct a parameterized WHERE clause and parameter list."""
     clauses: list[str] = []
     params: list[Any] = []
 
@@ -192,7 +245,6 @@ def load_sales_from_db(
 
     if not df.empty:
         df["order_date"] = pd.to_datetime(df["order_date"])
-        # Drop completely NULL optional columns so downstream checks know they were absent
         for opt_col in ["unit_price", "cost", "profit", "region", "city", "payment_method"]:
             if opt_col in df.columns and df[opt_col].isna().all():
                 df = df.drop(columns=[opt_col])
@@ -206,7 +258,6 @@ def query_revenue_by_category(
     categories: Sequence[str] | None = None,
     regions: Sequence[str] | None = None,
 ) -> pd.DataFrame:
-    """Aggregate revenue, profit, quantity, and orders by category via SQL."""
     init_database(db_path)
     where_sql, params = _build_where_clause(start_date, end_date, categories, regions)
     sql = f"""
@@ -233,7 +284,6 @@ def query_monthly_sales(
     categories: Sequence[str] | None = None,
     regions: Sequence[str] | None = None,
 ) -> pd.DataFrame:
-    """Aggregate monthly revenue, profit, quantity, and order count via SQL."""
     init_database(db_path)
     where_sql, params = _build_where_clause(start_date, end_date, categories, regions)
     sql = f"""
@@ -254,7 +304,6 @@ def query_monthly_sales(
 
 
 def get_database_summary(db_path: Path | str = DEFAULT_DB_PATH) -> dict[str, Any]:
-    """Return operational metadata and schema statistics for the SQLite database."""
     init_database(db_path)
     with _get_connection(db_path) as conn:
         stats = conn.execute(

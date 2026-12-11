@@ -1,37 +1,31 @@
-# RetailIQ – Retail Business Intelligence Platform
+# RetailIQ – Smart Data Profiling, Cleaning & Analytics Platform
 
-RetailIQ is an interactive, SQLite-backed retail analytics platform built with Python, Streamlit, Pandas, NumPy, and Plotly. It transforms raw CSV and Excel retail transaction logs into validated datasets, executive KPIs, multi-dimensional visualizations, and calculation-backed business insights.
+RetailIQ is an interactive, SQLite-backed data analytics platform built with Python, Streamlit, Pandas, NumPy, Plotly, and OpenPyXL. Upload any CSV or Excel (`.csv`, `.xlsx`, `.xls`) file, let RetailIQ automatically profile columns and detect data-quality issues, approve safe cleaning in one click, and explore tailored KPIs, visualizations, and downloadable reports.
 
 ---
 
-## Project Overview
+## Key Features
 
-Retail teams and analysts frequently receive messy transaction exports with inconsistent headers, missing fields, duplicate orders, and unparsed dates. RetailIQ provides a clean, transparent pipeline that ingests retail sales files, maps custom column schemas, runs auditable data validation, persists validated records in SQLite, and surfaces live KPIs across products, categories, and regions.
-
-## Problem Statement
-
-Spreadsheet-based retail reporting is error-prone, manual, and breaks easily when column names vary or invalid records slip into calculations. RetailIQ solves this by combining deterministic data cleaning, relational SQL persistence, and interactive visual analytics in a single lightweight application with zero paid APIs or external infrastructure.
-
-## Features
-
-- **Professional SaaS Interface:** Clean corporate palette (`#FFFFFF`, `#EAF2FC`, `#142D4E`, `#78845B`, `#F5F7FA`), subtle transitions, and responsive layouts.
-- **Data Upload & Column Mapping:** Supports `.csv` and `.xlsx` files plus bundled synthetic datasets (clean & intentionally messy demo files), with auto-suggested and manual column mapping.
-- **Transparent Data Cleaning:** Detects duplicates, parses dates, validates quantities/prices/revenue, derives missing `revenue` or `profit` only when source components exist, never fabricates profit when `cost` is absent, and logs every excluded row with an explicit reason.
-- **Executive Dashboard:** Dynamic KPI cards (Total Revenue, Total Profit, Total Orders, Total Quantity Sold, Average Order Value, Profit Margin) and interactive Plotly charts with live Date, Category, and Region filters.
-- **Product, Category & Regional Analysis:** Deep-dive views for top/bottom SKUs, category contribution shares, regional comparisons, and city-level breakdowns.
-- **Rule-Based Business Insights:** Deterministic findings generated strictly from active dataset metrics (never fabricated via LLMs).
-- **SQLite Integration (`retailiq.db`):** Atomic replace-dataset workflow, indexed `sales` table, and parameterized SQL analytical queries.
-- **Report Exports:** One-click downloads for cleaned datasets (CSV), filtered datasets (CSV), KPI summaries (CSV), and business insights (TXT & CSV).
+- **Streamlined 4-Page Workflow:**
+  1. **Home** – Upload CSV, XLSX, or XLS files, inspect file metadata, preview the first 10 rows, and review auto-detected semantic column types (`date`, `numeric`, `currency`, `percentage`, `categorical`, `identifier`, `text`).
+  2. **Data Cleaning** – Plain-English data-quality diagnostics, a structured **"Recommended Data Cleaning Operations"** table, and a single **"Approve & Clean Dataset"** button that safely cleans data while preserving the original dataset untouched.
+  3. **Analytics** – Automatically detects dataset structure (`sales`, `customer`, `employee`, or `general`) and generates meaningful KPIs, interactive Plotly charts, numeric summaries, and calculation-backed insights.
+  4. **Reports** – Download the cleaned dataset as CSV or Excel (`.xlsx`), the data-quality report, the cleaning operation log, and the analytics summary.
+- **Conservative, Transparent Cleaning:**
+  - Automatically handles exact duplicate rows, empty rows/columns, duplicate column headers, leading/trailing whitespace, inconsistent capitalization, numeric values stored as text, valid date parsing, median imputation for missing numeric values, and `"Unknown"` fill for missing categories.
+  - Never invents missing identifiers, never auto-deletes numeric outliers, and requires explicit user approval before dropping sparse (`>= 50%` missing) or constant columns.
+- **Olive Green + Sky Blue SaaS UI:** Clean white cards, soft rounded corners, and a 6-step progress tracker.
+- **Automatic SQLite Persistence:** Initializes `retailiq.db` at runtime and resets prior upload state automatically whenever a new dataset is uploaded.
 
 ## Technology Stack
 
-- **Language:** Python 3
-- **Web Framework:** Streamlit
-- **Data Processing:** Pandas, NumPy
-- **Visualization:** Plotly Express & Plotly Graph Objects
-- **Database:** SQLite (`sqlite3`)
-- **Excel Support:** OpenPyXL
-- **Testing:** Pytest
+- **Python 3**
+- **Streamlit** (`>=1.50.0`)
+- **Pandas** & **NumPy**
+- **Plotly**
+- **SQLite** (`sqlite3`)
+- **OpenPyXL** & **xlrd** (`.xlsx` and `.xls` support)
+- **Pytest**
 
 ## Folder Structure
 
@@ -42,10 +36,12 @@ RetailIQ/
 ├── requirements.txt
 ├── README.md
 ├── .gitignore
-├── retailiq.db
 │
 ├── .streamlit/
 │   └── config.toml
+│
+├── assets/
+│   └── style.css
 │
 ├── data/
 │   ├── sample_retail_data.csv
@@ -53,107 +49,46 @@ RetailIQ/
 │
 ├── modules/
 │   ├── __init__.py
-│   ├── data_loader.py
-│   ├── data_cleaning.py
-│   ├── database.py
 │   ├── analytics.py
-│   ├── visualizations.py
+│   ├── data_cleaning.py
+│   ├── data_loader.py
+│   ├── database.py
 │   ├── insights.py
-│   └── ui_components.py
+│   ├── profiler.py
+│   ├── report_builder.py
+│   ├── ui_components.py
+│   ├── visualizations.py
+│   └── workflow_state.py
 │
 ├── pages/
 │   ├── __init__.py
 │   ├── home.py
-│   ├── dashboard.py
-│   ├── data_quality.py
-│   ├── product_analysis.py
-│   ├── category_analysis.py
-│   ├── regional_analysis.py
-│   ├── business_insights.py
+│   ├── data_cleaning.py
+│   ├── analytics_page.py
 │   └── reports.py
 │
-├── tests/
-│   ├── test_cleaning.py
-│   ├── test_analytics.py
-│   └── test_database.py
-│
-└── assets/
-    └── style.css
+└── tests/
+    ├── test_analytics.py
+    ├── test_cleaning.py
+    ├── test_database.py
+    └── test_smart_workflow.py
 ```
 
-## Installation Instructions
-
-1. Clone or open the `RetailIQ` project directory.
-2. (Recommended) Create and activate a virtual environment.
-3. Install dependencies:
+## Installation & Running Locally
 
 ```bash
 pip install -r requirements.txt
-```
-
-## How to Run the Project
-
-Launch the Streamlit application:
-
-```bash
 streamlit run app.py
 ```
 
-Run the automated test suite:
+Run the test suite:
 
 ```bash
-pytest -v
+python -m pytest -v
 ```
 
-## Dataset Description
+## Streamlit Community Cloud Deployment
 
-RetailIQ bundles two reproducible synthetic datasets generated with a fixed random seed (`42`):
-
-- `data/sample_retail_data.csv` (1,500 rows): Clean synthetic retail transactions spanning 2025 across 5 categories, 25 products, 5 regions, 20 cities, and 5 payment methods.
-- `data/sample_retail_data_raw.csv` (468 rows): Synthetic demo dataset containing intentional quality issues (exact duplicates, missing `product_name`/`category`/`order_id`, non-positive/non-numeric quantities, negative prices/revenue, invalid dates, and derivable missing `revenue`/`profit` values).
-
-All bundled data is explicitly labeled as **synthetic/demo data**.
-
-## Data Cleaning Methodology
-
-1. **Duplicate Detection:** Flags exact duplicate records (`duplicated(keep="first")`) for removal.
-2. **Text & Identifier Validation:** Excludes rows missing `order_id`, `product_name`, or `category`.
-3. **Date Standardization:** Parses `order_date` safely and excludes unparseable dates.
-4. **Numeric Coercion & Bounds:** Converts numeric fields (`quantity`, `unit_price`, `revenue`, `cost`, `profit`), excluding `quantity <= 0` and negative `unit_price`, `revenue`, or `cost`.
-5. **Safe Derivation:** Computes missing `revenue = quantity * unit_price` and missing `profit = revenue - cost` when component fields are valid. If `cost` and `profit` are both absent, profit is marked **Unavailable** rather than invented.
-6. **Auditability:** Every excluded row is preserved in `excluded_df` with an `exclusion_reason` column and displayed in the Data-Quality Report.
-
-## KPI Formulas
-
-- **Total Revenue** = $\sum \text{valid revenue}$
-- **Total Profit** = $\sum \text{valid profit}$ (if available)
-- **Total Orders** = count of unique `order_id`
-- **Total Quantity Sold** = $\sum \text{quantity}$
-- **Average Order Value** = $\frac{\text{Total Revenue}}{\text{Total Orders}}$ (safely returns `0.0` when `Total Orders == 0`)
-- **Profit Margin (%)** = $\frac{\text{Total Profit}}{\text{Total Revenue}} \times 100$ (safely handled when revenue is `0` or profit is unavailable)
-
-## SQL Implementation
-
-RetailIQ creates `retailiq.db` with a `sales` table, a `dataset_metadata` table, and four query indexes (`idx_sales_order_date`, `idx_sales_category`, `idx_sales_region`, `idx_sales_product`). All inserts and analytical queries (`query_revenue_by_category`, `query_monthly_sales`, `load_sales_from_db`) use parameterized SQL statements (`?` placeholders) and an atomic replace-current-dataset workflow (`DELETE FROM sales` followed by `executemany`) so old and new uploads never mix.
-
-## Screenshots
-
-Add screenshots of your running application to an `assets/screenshots/` folder and link them here:
-
-```markdown
-![Home Overview](assets/screenshots/home.png)
-![Executive Dashboard](assets/screenshots/dashboard.png)
-![Data Quality Report](assets/screenshots/data_quality.png)
-```
-
-## Limitations
-
-- Single-user local SQLite persistence (`retailiq.db` stores one active dataset at a time).
-- Assumes transaction-level tabular data where dates can be parsed by Pandas.
-- Currency formatting defaults to USD (`$`) display symbols.
-
-## Future Improvements
-
-- Multi-currency symbol selection based on dataset metadata.
-- Cohort retention and customer segmentation (RFM) modules when `customer_id` is mapped.
-- Saved dataset snapshots for period-over-period comparison across uploads.
+1. Push the repository to GitHub (`main` branch).
+2. On [share.streamlit.io](https://share.streamlit.io), select the repository, branch `main`, and entrypoint `app.py`.
+3. Under **Advanced settings...**, select **Python 3.12** and deploy. `retailiq.db` is created automatically at runtime.

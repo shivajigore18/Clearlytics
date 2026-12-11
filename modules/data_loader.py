@@ -1,4 +1,4 @@
-"""Data loading and column mapping utilities for RetailIQ."""
+"""Universal CSV and Excel file loading utilities for RetailIQ."""
 
 from __future__ import annotations
 
@@ -23,126 +23,19 @@ STANDARD_COLUMNS: list[str] = [
     "payment_method",
 ]
 
-REQUIRED_LOGICAL_FIELDS: list[str] = [
-    "order_id",
-    "order_date",
-    "product_name",
-    "category",
-    "quantity",
-]
-
 COLUMN_SYNONYMS: dict[str, list[str]] = {
-    "order_id": [
-        "order_id",
-        "order id",
-        "transaction_id",
-        "transaction id",
-        "invoice_id",
-        "invoice id",
-        "invoice no",
-        "order_no",
-        "order number",
-        "txn_id",
-    ],
-    "order_date": [
-        "order_date",
-        "order date",
-        "date",
-        "purchase_date",
-        "purchase date",
-        "transaction_date",
-        "transaction date",
-        "invoice_date",
-        "sale_date",
-    ],
-    "product_name": [
-        "product_name",
-        "product name",
-        "product",
-        "item",
-        "item_name",
-        "item name",
-        "sku_name",
-    ],
-    "category": [
-        "category",
-        "product_category",
-        "product category",
-        "cat",
-        "department",
-        "segment",
-    ],
-    "quantity": [
-        "quantity",
-        "qty",
-        "units",
-        "units_sold",
-        "units sold",
-        "count",
-        "item_quantity",
-    ],
-    "unit_price": [
-        "unit_price",
-        "unit price",
-        "price",
-        "selling_price",
-        "selling price",
-        "rate",
-        "item_price",
-    ],
-    "revenue": [
-        "revenue",
-        "sales",
-        "total_sales",
-        "total sales",
-        "amount",
-        "total_amount",
-        "total amount",
-        "gross_sales",
-        "net_sales",
-        "total_price",
-    ],
-    "cost": [
-        "cost",
-        "total_cost",
-        "total cost",
-        "cogs",
-        "purchase_cost",
-        "expense",
-    ],
-    "profit": [
-        "profit",
-        "net_profit",
-        "net profit",
-        "gross_profit",
-        "earnings",
-    ],
-    "region": [
-        "region",
-        "location",
-        "area",
-        "zone",
-        "territory",
-        "state",
-        "country",
-        "market",
-    ],
-    "city": [
-        "city",
-        "town",
-        "branch_city",
-        "store_city",
-        "metro",
-    ],
-    "payment_method": [
-        "payment_method",
-        "payment method",
-        "payment",
-        "pay_mode",
-        "payment_type",
-        "payment type",
-        "mode_of_payment",
-    ],
+    "order_id": ["order_id", "order id", "transaction_id", "transaction id", "invoice_id", "invoice id", "order_no"],
+    "order_date": ["order_date", "order date", "date", "purchase_date", "purchase date", "transaction_date"],
+    "product_name": ["product_name", "product name", "product", "item", "item_name", "item name"],
+    "category": ["category", "product_category", "product category", "cat", "department", "segment"],
+    "quantity": ["quantity", "qty", "units", "units_sold", "units sold"],
+    "unit_price": ["unit_price", "unit price", "price", "selling_price", "rate"],
+    "revenue": ["revenue", "sales", "total_sales", "total sales", "amount", "total_amount"],
+    "cost": ["cost", "total_cost", "total cost", "cogs", "expense"],
+    "profit": ["profit", "net_profit", "net profit", "gross_profit"],
+    "region": ["region", "location", "area", "zone", "territory", "state", "country"],
+    "city": ["city", "town", "branch_city", "store_city"],
+    "payment_method": ["payment_method", "payment method", "payment", "pay_mode", "payment_type"],
 }
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
@@ -150,46 +43,117 @@ SAMPLE_CLEAN_PATH = DATA_DIR / "sample_retail_data.csv"
 SAMPLE_RAW_PATH = DATA_DIR / "sample_retail_data_raw.csv"
 
 
-def _normalize_col_name(col: Any) -> str:
-    """Normalize a column header for synonym comparison."""
-    text = str(col).strip().lower()
-    return text.replace("_", " ").replace("-", " ")
+def _format_file_size(num_bytes: int) -> str:
+    """Format byte size into a readable string."""
+    if num_bytes < 1024:
+        return f"{num_bytes} B"
+    if num_bytes < 1024 * 1024:
+        return f"{num_bytes / 1024:.1f} KB"
+    return f"{num_bytes / (1024 * 1024):.2f} MB"
 
 
-def load_uploaded_file(file_obj: BinaryIO | Path | str, filename: str | None = None) -> pd.DataFrame:
-    """Load a CSV or XLSX file into a Pandas DataFrame with clear validation errors."""
+def _read_csv_bytes(raw_bytes: bytes) -> tuple[pd.DataFrame, str]:
+    """Read CSV bytes gracefully across common encodings and delimiters."""
+    encodings = ["utf-8-sig", "utf-8", "cp1252", "latin-1"]
+    last_error: Exception | None = None
+
+    for enc in encodings:
+        try:
+            text = raw_bytes.decode(enc)
+            if not text.strip():
+                raise ValueError("The uploaded CSV file contains no data.")
+            df = pd.read_csv(io.StringIO(text))
+            # Handle semicolon/tab-delimited CSVs saved by regional Excel exports
+            if len(df.columns) == 1 and any(sep in str(df.columns[0]) for sep in [";", "\t", "|"]):
+                df_auto = pd.read_csv(io.StringIO(text), sep=None, engine="python")
+                if len(df_auto.columns) > 1:
+                    df = df_auto
+            return df, enc
+        except UnicodeDecodeError as exc:
+            last_error = exc
+        except pd.errors.EmptyDataError as exc:
+            raise ValueError("The uploaded CSV file is empty or has no readable columns.") from exc
+        except Exception as exc:
+            last_error = exc
+
+    raise ValueError(f"Could not parse CSV file. Details: {last_error}")
+
+
+def _read_excel_bytes(raw_bytes: bytes, ext: str) -> pd.DataFrame:
+    """Read XLSX or XLS bytes, handling common Excel formatting quirks."""
+    buf = io.BytesIO(raw_bytes)
+    try:
+        if ext == ".xlsx":
+            df = pd.read_excel(buf, engine="openpyxl")
+        elif ext == ".xls":
+            try:
+                df = pd.read_excel(buf, engine="xlrd")
+            except Exception:
+                # Some exported .xls files are actually XML/XLSX under the hood
+                buf.seek(0)
+                df = pd.read_excel(buf, engine="openpyxl")
+        else:
+            raise ValueError(f"Unsupported Excel extension '{ext}'.")
+    except ImportError as exc:
+        raise ValueError(f"Excel reader dependency missing for '{ext}': {exc}") from exc
+    except Exception as exc:
+        raise ValueError(f"Could not read Excel file ({ext}): {exc}") from exc
+
+    if df.empty and len(df.columns) == 0:
+        raise ValueError("The uploaded Excel sheet is empty.")
+    return df
+
+
+def load_dataset_with_metadata(
+    file_obj: BinaryIO | Path | str,
+    filename: str | None = None,
+) -> tuple[pd.DataFrame, dict[str, Any]]:
+    """Load a CSV, XLSX, or XLS file and return (DataFrame, metadata)."""
     if isinstance(file_obj, (str, Path)):
         path = Path(file_obj)
         if not path.exists():
             raise FileNotFoundError(f"Dataset file not found: {path}")
+        resolved_name = path.name
         ext = path.suffix.lower()
-        if ext == ".csv":
-            df = pd.read_csv(path)
-        elif ext in {".xlsx", ".xls"}:
-            df = pd.read_excel(path, engine="openpyxl")
-        else:
-            raise ValueError(f"Unsupported file format '{ext}'. Please upload a CSV or XLSX file.")
+        raw_bytes = path.read_bytes()
     else:
-        name = filename or getattr(file_obj, "name", "uploaded.csv")
-        ext = Path(name).suffix.lower()
+        resolved_name = filename or getattr(file_obj, "name", "uploaded_dataset.csv")
+        ext = Path(resolved_name).suffix.lower()
         raw_bytes = file_obj.read()
-        if not raw_bytes:
-            raise ValueError("The uploaded file is empty.")
         if hasattr(file_obj, "seek"):
             file_obj.seek(0)
-        buffer = io.BytesIO(raw_bytes)
-        if ext == ".csv":
-            try:
-                df = pd.read_csv(buffer, encoding="utf-8")
-            except UnicodeDecodeError:
-                buffer.seek(0)
-                df = pd.read_csv(buffer, encoding="latin-1")
-        elif ext in {".xlsx", ".xls"}:
-            df = pd.read_excel(buffer, engine="openpyxl")
-        else:
-            raise ValueError(f"Unsupported file format '{ext}'. Please upload a CSV or XLSX file.")
 
-    df.columns = [str(c).strip() for c in df.columns]
+    if not raw_bytes:
+        raise ValueError("The uploaded file is empty (0 bytes).")
+
+    encoding = "N/A"
+    if ext == ".csv":
+        df, encoding = _read_csv_bytes(raw_bytes)
+        file_format = "CSV"
+    elif ext in {".xlsx", ".xls"}:
+        df = _read_excel_bytes(raw_bytes, ext)
+        file_format = ext.lstrip(".").upper()
+    else:
+        raise ValueError(f"Unsupported file format '{ext}'. Please upload a .csv, .xlsx, or .xls file.")
+
+    # Preserve duplicate column awareness while keeping readable string headers
+    df.columns = [str(c).strip() if str(c).strip() else f"Unnamed: {i}" for i, c in enumerate(df.columns)]
+
+    metadata = {
+        "filename": resolved_name,
+        "file_format": file_format,
+        "file_size_bytes": len(raw_bytes),
+        "file_size_label": _format_file_size(len(raw_bytes)),
+        "row_count": int(len(df)),
+        "column_count": int(len(df.columns)),
+        "encoding": encoding,
+    }
+    return df, metadata
+
+
+def load_uploaded_file(file_obj: BinaryIO | Path | str, filename: str | None = None) -> pd.DataFrame:
+    """Load a CSV, XLSX, or XLS file into a Pandas DataFrame."""
+    df, _ = load_dataset_with_metadata(file_obj, filename=filename)
     return df
 
 
@@ -199,16 +163,20 @@ def load_sample_dataset(raw: bool = False) -> pd.DataFrame:
     return load_uploaded_file(path)
 
 
+def _normalize_col_name(col: Any) -> str:
+    text = str(col).strip().lower()
+    return text.replace("_", " ").replace("-", " ")
+
+
 def suggest_column_mapping(columns: list[str]) -> dict[str, str | None]:
-    """Suggest mappings from uploaded column headers to RetailIQ standard fields."""
+    """Suggest mappings from uploaded headers to standard retail columns."""
     normalized_lookup = {_normalize_col_name(col): col for col in columns}
     used_sources: set[str] = set()
     mapping: dict[str, str | None] = {}
 
     for std_col in STANDARD_COLUMNS:
         matched: str | None = None
-        synonyms = COLUMN_SYNONYMS.get(std_col, [std_col])
-        for syn in synonyms:
+        for syn in COLUMN_SYNONYMS.get(std_col, [std_col]):
             norm_syn = _normalize_col_name(syn)
             if norm_syn in normalized_lookup:
                 candidate = normalized_lookup[norm_syn]
@@ -217,24 +185,18 @@ def suggest_column_mapping(columns: list[str]) -> dict[str, str | None]:
                     used_sources.add(candidate)
                     break
         mapping[std_col] = matched
-
     return mapping
 
 
 def apply_column_mapping(df: pd.DataFrame, mapping: dict[str, str | None]) -> pd.DataFrame:
-    """Rename mapped columns to RetailIQ standard schema without mutating input."""
+    """Rename mapped columns to standard schema without mutating input."""
     if df.empty and len(df.columns) == 0:
         return df.copy()
-
     selected: dict[str, pd.Series] = {}
     for std_col in STANDARD_COLUMNS:
         source_col = mapping.get(std_col)
         if source_col and source_col in df.columns:
             selected[std_col] = df[source_col].copy()
-
-    # If a user mapped nothing, fall back to any matching standard columns already present
     if not selected:
         return df.copy()
-
-    mapped_df = pd.DataFrame(selected, index=df.index)
-    return mapped_df
+    return pd.DataFrame(selected, index=df.index)

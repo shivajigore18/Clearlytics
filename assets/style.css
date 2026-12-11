@@ -1,79 +1,60 @@
-/* RetailIQ Design System
+/* RetailIQ Design System — Olive Green + Sky Blue Theme
    Palette:
+   - Primary Olive Green: #708238
+   - Dark Olive: #556B2F
+   - Sky Blue: #87CEEB
+   - Light Sky Blue: #EAF7FC
    - White: #FFFFFF
-   - Pale Blue: #EAF2FC
-   - Navy Blue: #142D4E
-   - Olive Green: #78845B
-   - Light Grey: #F5F7FA
+   - Background: #F5F8F6
+   - Text: #263238
+   - Muted Grey: #6B7280
 */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
+    --riq-olive: #708238;
+    --riq-olive-dark: #556B2F;
+    --riq-olive-soft: #EEF2E3;
+    --riq-sky: #87CEEB;
+    --riq-sky-light: #EAF7FC;
     --riq-white: #FFFFFF;
-    --riq-pale-blue: #EAF2FC;
-    --riq-navy: #142D4E;
-    --riq-navy-muted: #2B4568;
-    --riq-olive: #78845B;
-    --riq-olive-soft: #EEF1E7;
-    --riq-light-grey: #F5F7FA;
-    --riq-border: #DCE5F0;
-    --riq-text-primary: #142D4E;
-    --riq-text-secondary: #4E6078;
+    --riq-bg: #F5F8F6;
+    --riq-text: #263238;
+    --riq-muted: #6B7280;
+    --riq-border: #DCE5DF;
     --riq-radius: 12px;
-    --riq-shadow-sm: 0 2px 8px rgba(20, 45, 78, 0.05);
-    --riq-shadow-md: 0 8px 24px rgba(20, 45, 78, 0.08);
+    --riq-shadow: 0 2px 10px rgba(38, 50, 56, 0.05);
 }
 
 html, body, [class*="css"] {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    color: var(--riq-text-primary);
+    color: var(--riq-text);
 }
 
 .stApp {
-    background-color: var(--riq-light-grey);
+    background-color: var(--riq-bg);
 }
 
-/* Main container spacing */
 .block-container {
     padding-top: 1.5rem;
     padding-bottom: 2.5rem;
-    max-width: 1360px;
+    max-width: 1280px;
 }
 
-/* Subtle entrance animation */
-@keyframes riqFadeUp {
-    from {
-        opacity: 0;
-        transform: translateY(10px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.riq-animate {
-    animation: riqFadeUp 0.4s ease-out both;
-}
-
-/* Sidebar styling */
+/* Sidebar */
 [data-testid="stSidebar"] {
     background-color: var(--riq-white);
     border-right: 1px solid var(--riq-border);
 }
 
-[data-testid="stSidebar"] .stRadio > label {
-    font-weight: 600;
-    color: var(--riq-navy);
-}
-
 .riq-brand-box {
-    background: var(--riq-navy);
+    background: var(--riq-olive-dark);
     color: var(--riq-white);
     border-radius: var(--riq-radius);
     padding: 1rem 1.1rem;
     margin-bottom: 1rem;
+    border-bottom: 3px solid var(--riq-sky);
 }
 
 .riq-brand-title {
@@ -85,99 +66,110 @@ html, body, [class*="css"] {
 
 .riq-brand-subtitle {
     font-size: 0.78rem;
-    color: #CBD9EB;
+    color: var(--riq-sky-light);
     margin: 0.25rem 0 0 0;
 }
 
-/* Dataset status badge */
-.riq-status-pill {
-    display: inline-block;
-    padding: 0.28rem 0.65rem;
-    border-radius: 999px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    background-color: var(--riq-pale-blue);
-    color: var(--riq-navy);
-    border: 1px solid #C8DCF5;
-}
-
-.riq-status-pill-olive {
-    background-color: var(--riq-olive-soft);
-    color: #4D5738;
-    border: 1px solid #CFD6BE;
-}
-
-/* Hero Banner on Home */
-.riq-hero {
-    background: var(--riq-white);
+/* Progress Stepper */
+.riq-stepper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    background-color: var(--riq-white);
     border: 1px solid var(--riq-border);
-    border-left: 6px solid var(--riq-navy);
-    border-radius: 16px;
-    padding: 2.5rem 2.75rem;
-    box-shadow: var(--riq-shadow-md);
-    margin-bottom: 1.75rem;
-    animation: riqFadeUp 0.45s ease-out both;
+    border-radius: var(--riq-radius);
+    padding: 0.75rem 1rem;
+    margin-bottom: 1.25rem;
+    box-shadow: var(--riq-shadow);
+}
+
+.riq-step {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    color: var(--riq-muted);
+    background-color: var(--riq-bg);
+    border: 1px solid var(--riq-border);
+}
+
+.riq-step.active {
+    background-color: var(--riq-sky-light);
+    color: var(--riq-text);
+    border-color: var(--riq-sky);
+}
+
+.riq-step.done {
+    background-color: var(--riq-olive-soft);
+    color: var(--riq-olive-dark);
+    border-color: var(--riq-olive);
+}
+
+/* Hero Banner */
+.riq-hero {
+    background-color: var(--riq-white);
+    border: 1px solid var(--riq-border);
+    border-left: 5px solid var(--riq-olive);
+    border-radius: 14px;
+    padding: 2rem 2.25rem;
+    box-shadow: var(--riq-shadow);
+    margin-bottom: 1.25rem;
 }
 
 .riq-hero-eyebrow {
     display: inline-block;
-    background-color: var(--riq-pale-blue);
-    color: var(--riq-navy);
-    font-size: 0.78rem;
+    background-color: var(--riq-sky-light);
+    color: var(--riq-olive-dark);
+    border: 1px solid var(--riq-sky);
+    font-size: 0.76rem;
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
-    padding: 0.3rem 0.75rem;
+    padding: 0.28rem 0.7rem;
     border-radius: 999px;
-    margin-bottom: 1rem;
+    margin-bottom: 0.85rem;
 }
 
 .riq-hero h1 {
-    color: var(--riq-navy);
-    font-size: 2.35rem;
+    color: var(--riq-text);
+    font-size: 2.05rem;
     font-weight: 700;
-    line-height: 1.18;
-    letter-spacing: -0.025em;
-    margin: 0 0 0.9rem 0;
+    line-height: 1.2;
+    margin: 0 0 0.65rem 0;
 }
 
 .riq-hero p {
-    color: var(--riq-text-secondary);
-    font-size: 1.08rem;
-    line-height: 1.6;
-    max-width: 720px;
+    color: var(--riq-muted);
+    font-size: 1.02rem;
+    line-height: 1.55;
+    max-width: 740px;
     margin: 0;
 }
 
-/* Feature / Info cards */
+/* Cards */
 .riq-card {
     background-color: var(--riq-white);
     border: 1px solid var(--riq-border);
     border-radius: var(--riq-radius);
-    padding: 1.25rem 1.35rem;
-    box-shadow: var(--riq-shadow-sm);
-    height: 100%;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-    animation: riqFadeUp 0.45s ease-out both;
-}
-
-.riq-card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--riq-shadow-md);
-    border-color: #B7CBE4;
+    padding: 1.15rem 1.3rem;
+    box-shadow: var(--riq-shadow);
+    margin-bottom: 0.85rem;
 }
 
 .riq-card-title {
-    font-size: 1rem;
+    font-size: 0.98rem;
     font-weight: 600;
-    color: var(--riq-navy);
-    margin: 0 0 0.45rem 0;
+    color: var(--riq-text);
+    margin: 0 0 0.35rem 0;
 }
 
 .riq-card-body {
-    font-size: 0.9rem;
-    color: var(--riq-text-secondary);
-    line-height: 1.55;
+    font-size: 0.89rem;
+    color: var(--riq-muted);
+    line-height: 1.5;
     margin: 0;
 }
 
@@ -185,165 +177,151 @@ html, body, [class*="css"] {
 .riq-kpi-card {
     background-color: var(--riq-white);
     border: 1px solid var(--riq-border);
-    border-top: 3px solid var(--riq-navy);
+    border-top: 3px solid var(--riq-olive);
     border-radius: var(--riq-radius);
-    padding: 1rem 1.15rem;
-    box-shadow: var(--riq-shadow-sm);
-    transition: transform 0.18s ease, box-shadow 0.18s ease;
-    animation: riqFadeUp 0.35s ease-out both;
+    padding: 0.95rem 1.1rem;
+    box-shadow: var(--riq-shadow);
+    margin-bottom: 0.85rem;
 }
 
-.riq-kpi-card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--riq-shadow-md);
-}
-
-.riq-kpi-card.olive {
-    border-top-color: var(--riq-olive);
+.riq-kpi-card.sky {
+    border-top-color: var(--riq-sky);
 }
 
 .riq-kpi-label {
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     font-weight: 600;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    color: var(--riq-text-secondary);
-    margin-bottom: 0.35rem;
+    color: var(--riq-muted);
+    margin-bottom: 0.3rem;
 }
 
 .riq-kpi-value {
-    font-size: 1.55rem;
+    font-size: 1.48rem;
     font-weight: 700;
-    color: var(--riq-navy);
+    color: var(--riq-text);
     line-height: 1.2;
-    letter-spacing: -0.02em;
 }
 
 .riq-kpi-sub {
-    font-size: 0.78rem;
-    color: var(--riq-olive);
+    font-size: 0.77rem;
+    color: var(--riq-olive-dark);
     font-weight: 500;
-    margin-top: 0.35rem;
+    margin-top: 0.3rem;
 }
 
-/* Page header */
+/* Page Header */
 .riq-page-header {
     background-color: var(--riq-white);
     border: 1px solid var(--riq-border);
+    border-left: 5px solid var(--riq-olive);
     border-radius: var(--riq-radius);
-    padding: 1.15rem 1.4rem;
-    margin-bottom: 1.25rem;
-    box-shadow: var(--riq-shadow-sm);
+    padding: 1.1rem 1.35rem;
+    margin-bottom: 1.15rem;
+    box-shadow: var(--riq-shadow);
 }
 
 .riq-page-header h2 {
     margin: 0 0 0.25rem 0;
-    font-size: 1.5rem;
+    font-size: 1.45rem;
     font-weight: 700;
-    color: var(--riq-navy);
+    color: var(--riq-text);
 }
 
 .riq-page-header p {
     margin: 0;
-    font-size: 0.92rem;
-    color: var(--riq-text-secondary);
+    font-size: 0.91rem;
+    color: var(--riq-muted);
 }
 
-/* Insight callout cards */
+/* Badges / Pills */
+.riq-pill {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background-color: var(--riq-sky-light);
+    color: var(--riq-text);
+    border: 1px solid var(--riq-sky);
+}
+
+.riq-pill-olive {
+    background-color: var(--riq-olive-soft);
+    color: var(--riq-olive-dark);
+    border: 1px solid var(--riq-olive);
+}
+
+/* Insight Boxes */
 .riq-insight-box {
     background-color: var(--riq-white);
     border: 1px solid var(--riq-border);
     border-left: 4px solid var(--riq-olive);
     border-radius: 10px;
-    padding: 0.95rem 1.15rem;
-    margin-bottom: 0.7rem;
-    box-shadow: var(--riq-shadow-sm);
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.65rem;
+    box-shadow: var(--riq-shadow);
+}
+
+.riq-insight-box.sky {
+    border-left-color: var(--riq-sky);
+    background-color: #FAFDFF;
 }
 
 .riq-insight-box.warning {
-    border-left-color: #B86B2B;
+    border-left-color: #C27A2C;
     background-color: #FFFDF9;
 }
 
 .riq-insight-title {
-    font-size: 0.92rem;
+    font-size: 0.91rem;
     font-weight: 600;
-    color: var(--riq-navy);
-    margin-bottom: 0.2rem;
+    color: var(--riq-text);
+    margin-bottom: 0.18rem;
 }
 
 .riq-insight-text {
-    font-size: 0.88rem;
-    color: var(--riq-text-secondary);
-    line-height: 1.5;
+    font-size: 0.87rem;
+    color: var(--riq-muted);
+    line-height: 1.48;
 }
 
-/* Step pills */
-.riq-step-num {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 28px;
-    height: 28px;
-    border-radius: 50%;
-    background-color: var(--riq-pale-blue);
-    color: var(--riq-navy);
-    font-weight: 700;
-    font-size: 0.85rem;
-    margin-bottom: 0.6rem;
-}
-
-/* Tech tag */
-.riq-tech-tag {
-    display: inline-block;
-    background-color: var(--riq-pale-blue);
-    color: var(--riq-navy);
-    border: 1px solid #C8DCF5;
-    border-radius: 8px;
-    padding: 0.4rem 0.85rem;
-    font-size: 0.85rem;
+/* Primary Buttons */
+.stButton > button[kind="primary"] {
+    background-color: var(--riq-olive);
+    border-color: var(--riq-olive);
+    color: var(--riq-white);
     font-weight: 600;
-    margin: 0.25rem 0.35rem 0.25rem 0;
+    border-radius: 8px;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: var(--riq-olive-dark);
+    border-color: var(--riq-olive-dark);
 }
 
 /* Footer */
 .riq-footer {
-    margin-top: 2.5rem;
-    padding-top: 1.25rem;
+    margin-top: 2rem;
+    padding-top: 1rem;
     border-top: 1px solid var(--riq-border);
-    color: var(--riq-text-secondary);
-    font-size: 0.83rem;
+    color: var(--riq-muted);
+    font-size: 0.82rem;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 0.5rem;
 }
 
-/* Primary button polish */
-.stButton > button[kind="primary"] {
-    background-color: var(--riq-navy);
-    border-color: var(--riq-navy);
-    color: var(--riq-white);
-    font-weight: 600;
-    border-radius: 8px;
-    transition: background-color 0.2s ease, transform 0.15s ease;
-}
-
-.stButton > button[kind="primary"]:hover {
-    background-color: var(--riq-navy-muted);
-    border-color: var(--riq-navy-muted);
-    transform: translateY(-1px);
-}
-
-/* Responsive adjustments */
 @media (max-width: 768px) {
     .riq-hero {
-        padding: 1.5rem 1.25rem;
+        padding: 1.35rem 1.1rem;
     }
     .riq-hero h1 {
-        font-size: 1.7rem;
+        font-size: 1.55rem;
     }
     .riq-kpi-value {
-        font-size: 1.28rem;
+        font-size: 1.25rem;
     }
 }

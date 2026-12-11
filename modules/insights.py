@@ -1,4 +1,4 @@
-"""Rule-based business insight generation from validated RetailIQ calculations."""
+"""Automatic calculation-backed insights generation for RetailIQ."""
 
 from __future__ import annotations
 
@@ -15,15 +15,163 @@ from modules.analytics import (
     product_performance,
     regional_performance,
 )
+from modules.profiler import detect_column_types
+
+
+def generate_auto_insights(
+    df: pd.DataFrame,
+    col_types_df: pd.DataFrame | None = None,
+    domain: str = "general",
+    before_stats: dict[str, Any] | None = None,
+    after_stats: dict[str, Any] | None = None,
+) -> list[dict[str, str]]:
+    """Generate clear, calculation-supported observations for any cleaned dataset."""
+    if df is None or df.empty:
+        return [
+            {
+                "category": "Dataset",
+                "title": "No Valid Records",
+                "detail": "Insights cannot be calculated because the dataset contains 0 rows.",
+                "severity": "warning",
+            }
+        ]
+
+    if col_types_df is None:
+        col_types_df = detect_column_types(df)
+
+    insights: list[dict[str, str]] = []
+
+    # 1. Data quality & completeness observation
+    total_cells = int(df.shape[0] * df.shape[1])
+    missing_cells = int(df.isna().sum().sum())
+    miss_pct = round((missing_cells / total_cells) * 100.0, 2) if total_cells > 0 else 0.0
+    if before_stats and after_stats:
+        insights.append(
+            {
+                "category": "Data Quality",
+                "title": f"Dataset Completeness Improved to {after_stats['completeness_pct']:.1f}%",
+                "detail": (
+                    f"After cleaning, missing cells dropped from {before_stats['missing_cells']:,} to "
+                    f"{after_stats['missing_cells']:,} across {after_stats['total_rows']:,} validated rows."
+                ),
+                "severity": "positive",
+            }
+        )
+    else:
+        insights.append(
+            {
+                "category": "Data Quality",
+                "title": f"Dataset Contains {miss_pct:.1f}% Missing Values",
+                "detail": f"Evaluated {len(df):,} rows and {df.shape[1]} columns ({missing_cells:,} missing cells).",
+                "severity": "info" if miss_pct < 5 else "warning",
+            }
+        )
+
+    # 2. Highest average numeric column
+    num_cols = col_types_df[col_types_df["semantic_type"].isin(["currency", "numeric"])]["column_name"].tolist()
+    if num_cols:
+        means = {}
+        for col in num_cols:
+            vals = pd.to_numeric(df[col], errors="coerce").dropna()
+            if not vals.empty:
+                means[col] = float(vals.mean())
+        if means:
+            top_num_col = max(means, key=means.get)
+            insights.append(
+                {
+                    "category": "Numeric Metric",
+                    "title": f"Highest Average Value: {top_num_col}",
+                    "detail": f"The highest average value is found in the {top_num_col} column ({means[top_num_col]:,.2f}).",
+                    "severity": "info",
+                }
+            )
+
+    # 3. Dominant category share
+    cat_cols = col_types_df[
+        (col_types_df["semantic_type"] == "categorical") & (col_types_df["unique_count"] >= 2)
+    ]["column_name"].tolist()
+    if cat_cols:
+        cat_col = cat_cols[0]
+        vc = df[cat_col].dropna().astype(str).value_counts()
+        if not vc.empty:
+            top_cat = vc.index[0]
+            share_pct = (vc.iloc[0] / len(df)) * 100.0
+            insights.append(
+                {
+                    "category": "Category Share",
+                    "title": f"Leading {cat_col}: {top_cat}",
+                    "detail": f"'{top_cat}' represents the largest share of {cat_col} ({share_pct:.1f}% of all records).",
+                    "severity": "positive",
+                }
+            )
+
+    # 4. Time-series change if valid date + numeric column exist
+    date_cols = col_types_df[col_types_df["semantic_type"] == "date"]["column_name"].tolist()
+    currency_cols = col_types_df[col_types_df["semantic_type"] == "currency"]["column_name"].tolist()
+    metric_col = currency_cols[0] if currency_cols else (num_cols[0] if num_cols else None)
+    if date_cols and metric_col:
+        ts = df[[date_cols[0], metric_col]].copy()
+        ts[date_cols[0]] = pd.to_datetime(ts[date_cols[0]], errors="coerce")
+        ts[metric_col] = pd.to_numeric(ts[metric_col], errors="coerce")
+        ts = ts.dropna()
+        if ts[date_cols[0]].nunique() >= 2:
+            ts["month"] = ts[date_cols[0]].dt.to_period("M").astype(str)
+            monthly = ts.groupby("month")[metric_col].sum().sort_index()
+            if len(monthly) >= 2:
+                prev_m, curr_m = monthly.index[-2], monthly.index[-1]
+                prev_v, curr_v = float(monthly.iloc[-2]), float(monthly.iloc[-1])
+                if prev_v != 0:
+                    pct_change = ((curr_v - prev_v) / abs(prev_v)) * 100.0
+                    direction = "increased" if curr_v > prev_v else ("decreased" if curr_v < prev_v else "remained unchanged")
+                    insights.append(
+                        {
+                            "category": "Trend",
+                            "title": f"Recent {metric_col} {direction.title()}",
+                            "detail": (
+                                f"{metric_col} {direction} by {abs(pct_change):.1f}% in {curr_m} ({curr_v:,.2f}) "
+                                f"compared with {prev_m} ({prev_v:,.2f})."
+                            ),
+                            "severity": "positive" if curr_v >= prev_v else "warning",
+                        }
+                    )
+
+    # 5. Correlation observation (explicitly avoids causation claims)
+    if len(num_cols) >= 2 and len(df) >= 8:
+        corr_df = df[num_cols[:8]].apply(pd.to_numeric, errors="coerce")
+        valid_cols = [c for c in corr_df.columns if corr_df[c].nunique(dropna=True) > 1]
+        if len(valid_cols) >= 2:
+            corr_matrix = corr_df[valid_cols].corr()
+            best_pair = None
+            best_r = 0.0
+            for i in range(len(valid_cols)):
+                for j in range(i + 1, len(valid_cols)):
+                    r_val = corr_matrix.iloc[i, j]
+                    if pd.notna(r_val) and abs(r_val) > abs(best_r):
+                        best_r = float(r_val)
+                        best_pair = (valid_cols[i], valid_cols[j])
+            if best_pair and abs(best_r) >= 0.5:
+                rel = "positive" if best_r > 0 else "negative"
+                insights.append(
+                    {
+                        "category": "Correlation",
+                        "title": f"Notable {rel.title()} Correlation ({best_r:.2f})",
+                        "detail": (
+                            f"{best_pair[0]} and {best_pair[1]} show a {rel} linear correlation (r = {best_r:.2f}). "
+                            "Correlation indicates statistical association, not causation."
+                        ),
+                        "severity": "info",
+                    }
+                )
+
+    return insights
 
 
 def generate_business_insights(
     df: pd.DataFrame,
     cleaning_report: dict[str, Any] | None = None,
 ) -> list[dict[str, str]]:
-    """Generate deterministic, calculation-backed insights from the current dataset."""
+    """Generate deterministic retail-specific insights (backward compatible)."""
     insights: list[dict[str, str]] = []
-
     if df is None or df.empty:
         return [
             {
@@ -41,201 +189,74 @@ def generate_business_insights(
     reg_df = regional_performance(df)
     profit_ok = has_profit_data(df)
 
-    # 1. Top category by revenue
     if not cat_df.empty:
         top_cat = cat_df.iloc[0]
         insights.append(
             {
                 "category": "Category Leadership",
                 "title": f"Top Revenue Category: {top_cat['category']}",
-                "detail": (
-                    f"{top_cat['category']} generated ${top_cat['total_revenue']:,.2f} "
-                    f"({top_cat['revenue_share_pct']:.1f}% of total revenue) across {int(top_cat['total_orders']):,} orders."
-                ),
+                "detail": f"{top_cat['category']} generated ${top_cat['total_revenue']:,.2f} ({top_cat['revenue_share_pct']:.1f}% of total revenue).",
                 "severity": "positive",
             }
         )
-
-    # 2. Top product by revenue
     if not prod_df.empty:
         top_prod = prod_df.iloc[0]
         insights.append(
             {
                 "category": "Product Performance",
                 "title": f"Top Selling Product: {top_prod['product_name']}",
-                "detail": (
-                    f"{top_prod['product_name']} ({top_prod['category']}) led all products with "
-                    f"${top_prod['total_revenue']:,.2f} in revenue ({top_prod['revenue_share_pct']:.1f}% share) "
-                    f"and {int(top_prod['total_quantity']):,} units sold."
-                ),
+                "detail": f"{top_prod['product_name']} led with ${top_prod['total_revenue']:,.2f} in revenue.",
                 "severity": "positive",
             }
         )
-
-    # 3. Peak revenue month & MoM change
-    if not month_df.empty:
-        peak_row = month_df.loc[month_df["total_revenue"].idxmax()]
-        insights.append(
-            {
-                "category": "Seasonality",
-                "title": f"Peak Revenue Month: {peak_row['year_month']}",
-                "detail": (
-                    f"{peak_row['year_month']} recorded the highest monthly revenue at "
-                    f"${peak_row['total_revenue']:,.2f} across {int(peak_row['total_orders']):,} orders."
-                ),
-                "severity": "info",
-            }
-        )
-
-        if len(month_df) >= 2:
-            latest = month_df.iloc[-1]
-            previous = month_df.iloc[-2]
-            delta = float(latest["total_revenue"] - previous["total_revenue"])
-            pct = latest["mom_revenue_pct"]
-            if pd.notna(pct):
-                direction = "increased" if delta > 0 else ("decreased" if delta < 0 else "remained unchanged")
-                severity = "positive" if delta > 0 else ("warning" if delta < 0 else "info")
-                insights.append(
-                    {
-                        "category": "Month-over-Month Trend",
-                        "title": f"Latest MoM Revenue {direction.title()} ({latest['year_month']})",
-                        "detail": (
-                            f"Monthly revenue {direction} by {abs(pct):.1f}% "
-                            f"(${abs(delta):,.2f}) from {previous['year_month']} (${previous['total_revenue']:,.2f}) "
-                            f"to {latest['year_month']} (${latest['total_revenue']:,.2f})."
-                        ),
-                        "severity": severity,
-                    }
-                )
-        else:
+    if not month_df.empty and len(month_df) >= 2:
+        latest = month_df.iloc[-1]
+        previous = month_df.iloc[-2]
+        delta = float(latest["total_revenue"] - previous["total_revenue"])
+        pct = latest["mom_revenue_pct"]
+        if pd.notna(pct):
+            direction = "increased" if delta > 0 else ("decreased" if delta < 0 else "remained unchanged")
             insights.append(
                 {
                     "category": "Month-over-Month Trend",
-                    "title": "Month-over-Month Comparison Unavailable",
-                    "detail": "At least two distinct months of valid data are required to compute a month-over-month trend.",
-                    "severity": "info",
+                    "title": f"Latest MoM Revenue {direction.title()} ({latest['year_month']})",
+                    "detail": f"Monthly revenue {direction} by {abs(pct):.1f}% (${abs(delta):,.2f}).",
+                    "severity": "positive" if delta > 0 else "warning",
                 }
             )
-
-    # 4. High-revenue, low-margin product check
-    if profit_ok and len(prod_df) >= 3:
-        rev_median = float(np.median(prod_df["total_revenue"]))
-        margin_median = float(np.median(prod_df["profit_margin_pct"]))
-        portfolio_margin = kpis["profit_margin"] if kpis["profit_margin"] is not None else margin_median
-
-        candidates = prod_df[
-            (prod_df["total_revenue"] >= rev_median) & (prod_df["profit_margin_pct"] < portfolio_margin - 4.0)
-        ].sort_values("profit_margin_pct", ascending=True)
-
-        if not candidates.empty:
-            flagged = candidates.iloc[0]
-            insights.append(
-                {
-                    "category": "Margin Optimization",
-                    "title": f"High-Revenue, Lower-Margin Product: {flagged['product_name']}",
-                    "detail": (
-                        f"{flagged['product_name']} produced ${flagged['total_revenue']:,.2f} in revenue "
-                        f"(above the product median of ${rev_median:,.2f}) but realized a {flagged['profit_margin_pct']:.1f}% "
-                        f"profit margin compared to the overall margin of {portfolio_margin:.1f}%."
-                    ),
-                    "severity": "warning",
-                }
-            )
-    elif not profit_ok:
+    if not profit_ok:
         insights.append(
             {
                 "category": "Profitability Coverage",
                 "title": "Margin Insights Unavailable",
-                "detail": "Profit margin insights cannot be calculated because the active dataset does not include cost or profit values.",
+                "detail": "Profit margin insights cannot be calculated because cost or profit values are missing.",
                 "severity": "warning",
             }
         )
-
-    # 5. Regional performance spread
-    if not reg_df.empty and len(reg_df) >= 2:
-        top_reg = reg_df.iloc[0]
-        low_reg = reg_df.iloc[-1]
-        mean_reg_rev = float(np.mean(reg_df["total_revenue"]))
-        ratio = (float(low_reg["total_revenue"]) / mean_reg_rev) * 100.0 if mean_reg_rev > 0 else 0.0
-        severity = "warning" if ratio < 65.0 else "info"
-        insights.append(
-            {
-                "category": "Regional Distribution",
-                "title": f"Regional Spread: {top_reg['region']} Leads, {low_reg['region']} Trails",
-                "detail": (
-                    f"{top_reg['region']} contributed ${top_reg['total_revenue']:,.2f} ({top_reg['revenue_share_pct']:.1f}% share), "
-                    f"whereas {low_reg['region']} recorded ${low_reg['total_revenue']:,.2f} ({low_reg['revenue_share_pct']:.1f}% share, "
-                    f"{ratio:.1f}% of the regional average)."
-                ),
-                "severity": severity,
-            }
-        )
-    elif reg_df.empty:
+    if reg_df.empty:
         insights.append(
             {
                 "category": "Regional Distribution",
                 "title": "Regional Insights Unavailable",
-                "detail": "No region column is present in the active dataset, so geographic performance comparisons were skipped.",
+                "detail": "No region column is present in the active dataset.",
                 "severity": "info",
             }
         )
-
-    # 6. Data quality audit insight
-    if cleaning_report:
-        removed = int(cleaning_report.get("removed_rows", 0))
-        total = int(cleaning_report.get("total_uploaded_rows", 0))
-        dups = int(cleaning_report.get("duplicate_rows", 0))
-        missing_cols = cleaning_report.get("missing_by_column", {})
-        if removed > 0 or missing_cols:
-            missing_summary = (
-                ", ".join(f"{col} ({cnt})" for col, cnt in missing_cols.items()) if missing_cols else "none"
-            )
-            insights.append(
-                {
-                    "category": "Data Quality Audit",
-                    "title": f"{removed} of {total} Row(s) Excluded During Cleaning",
-                    "detail": (
-                        f"Detected {dups} duplicate row(s). Missing values found before cleaning: {missing_summary}."
-                    ),
-                    "severity": "warning" if removed > 0 else "info",
-                }
-            )
-        else:
-            insights.append(
-                {
-                    "category": "Data Quality Audit",
-                    "title": "Dataset Passed All Validation Checks",
-                    "detail": f"All {total:,} records passed missing-value, date-parsing, duplicate, and numeric validity checks.",
-                    "severity": "positive",
-                }
-            )
-
     return insights
 
 
 def insights_to_dataframe(insights: list[dict[str, str]]) -> pd.DataFrame:
-    """Convert structured insights to a DataFrame for CSV export."""
     return pd.DataFrame(insights, columns=["category", "title", "detail", "severity"])
 
 
 def insights_to_text(insights: list[dict[str, str]], kpis: dict[str, Any], dataset_name: str) -> str:
-    """Format KPIs and rule-based insights into a plain-text analytical report."""
     lines = [
-        "RetailIQ - Executive Business Intelligence Report",
-        "=" * 52,
+        "RetailIQ - Analytical Summary Report",
+        "=" * 48,
         f"Dataset Source: {dataset_name}",
         "",
-        "Key Performance Indicators",
-        "-" * 26,
-        f"Total Revenue       : ${kpis['total_revenue']:,.2f}",
-        f"Total Profit        : {'$' + format(kpis['total_profit'], ',.2f') if kpis.get('total_profit') is not None else 'Unavailable'}",
-        f"Total Orders        : {kpis['total_orders']:,}",
-        f"Total Quantity Sold : {kpis['total_quantity']:,}",
-        f"Average Order Value : ${kpis['average_order_value']:,.2f}",
-        f"Profit Margin       : {format(kpis['profit_margin'], '.2f') + '%' if kpis.get('profit_margin') is not None else 'Unavailable'}",
-        "",
-        "Rule-Based Business Insights",
-        "-" * 28,
+        "Key Observations",
+        "-" * 18,
     ]
     for idx, item in enumerate(insights, start=1):
         lines.append(f"{idx}. [{item['category']}] {item['title']}")
