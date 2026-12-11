@@ -13,7 +13,7 @@ from pages import analytics_page, data_cleaning, home, reports
 st.set_page_config(
     page_title="RetailIQ | Smart Data Analytics",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="auto",
 )
 
 PAGE_ROUTES = {

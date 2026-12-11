@@ -34,13 +34,27 @@ def detect_dataset_domain(df: pd.DataFrame, col_types_df: pd.DataFrame | None = 
     return "general"
 
 
+NON_ADDITIVE_HINTS = (
+    "unit_price", "unit price", "unit_cost", "unit cost", "price", "age", "rate",
+    "pct", "percent", "margin", "score", "rating", "experience", "tenure", "year", "month", "day",
+)
+HEADLINE_CURRENCY_HINTS = ("revenue", "sales", "profit", "salary", "amount", "spend", "income", "total")
+
+
 def _is_additive_metric(col_name: str, sem_type: str) -> bool:
     low = col_name.lower()
-    if sem_type == "percentage" or any(w in low for w in ("age", "rate", "pct", "percent", "margin", "score", "rating", "experience", "tenure", "year", "month", "day")):
+    if sem_type == "percentage" or any(w in low for w in NON_ADDITIVE_HINTS):
         return False
     if sem_type == "currency" or any(h in low for h in ADDITIVE_HINTS):
         return True
     return False
+
+
+def _metric_sort_key(col_name: str, sem_type: str) -> tuple[int, int]:
+    low = col_name.lower()
+    sem_rank = {"currency": 0, "numeric": 1, "percentage": 2}.get(sem_type, 3)
+    headline_rank = 0 if any(h in low for h in HEADLINE_CURRENCY_HINTS) else (2 if "price" in low else 1)
+    return (sem_rank, headline_rank)
 
 
 def _format_metric_value(val: float, sem_type: str) -> str:
@@ -80,9 +94,10 @@ def generate_dynamic_kpis(
     # Pick meaningful non-ID numeric/currency columns
     num_cols = col_types_df[col_types_df["semantic_type"].isin(["currency", "numeric", "percentage"])].copy()
     # Prioritize currency columns first, then numeric, then percentage
-    priority_order = {"currency": 0, "numeric": 1, "percentage": 2}
     if not num_cols.empty:
-        num_cols["_prio"] = num_cols["semantic_type"].map(priority_order)
+        num_cols["_prio"] = [
+            _metric_sort_key(r["column_name"], r["semantic_type"]) for _, r in num_cols.iterrows()
+        ]
         num_cols = num_cols.sort_values(["_prio", "non_null_count"], ascending=[True, False])
 
         for _, row in num_cols.head(3).iterrows():

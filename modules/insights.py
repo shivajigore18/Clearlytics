@@ -108,7 +108,12 @@ def generate_auto_insights(
     # 4. Time-series change if valid date + numeric column exist
     date_cols = col_types_df[col_types_df["semantic_type"] == "date"]["column_name"].tolist()
     currency_cols = col_types_df[col_types_df["semantic_type"] == "currency"]["column_name"].tolist()
-    metric_col = currency_cols[0] if currency_cols else (num_cols[0] if num_cols else None)
+    headline_priority = ("revenue", "sales", "profit", "salary", "amount", "spend", "income")
+    currency_cols_sorted = sorted(
+        currency_cols,
+        key=lambda c: (0 if any(h in c.lower() for h in headline_priority) else (2 if "price" in c.lower() else 1)),
+    )
+    metric_col = currency_cols_sorted[0] if currency_cols_sorted else (num_cols[0] if num_cols else None)
     if date_cols and metric_col:
         ts = df[[date_cols[0], metric_col]].copy()
         ts[date_cols[0]] = pd.to_datetime(ts[date_cols[0]], errors="coerce")

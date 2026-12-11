@@ -54,7 +54,12 @@ def generate_auto_charts(
     cat_df = col_types_df[(col_types_df["semantic_type"] == "categorical") & (col_types_df["unique_count"] >= 2)]
     cat_cols = cat_df.sort_values("unique_count", ascending=True)["column_name"].tolist()
 
-    primary_metric = currency_cols[0] if currency_cols else (numeric_cols[0] if numeric_cols else None)
+    headline_priority = ("revenue", "sales", "profit", "salary", "amount", "spend", "income")
+    currency_cols_sorted = sorted(
+        currency_cols,
+        key=lambda c: (0 if any(h in c.lower() for h in headline_priority) else (2 if "price" in c.lower() else 1)),
+    )
+    primary_metric = currency_cols_sorted[0] if currency_cols_sorted else (numeric_cols[0] if numeric_cols else None)
 
     # 1. Time-series trend if date column + numeric metric exist
     if date_cols and primary_metric:
