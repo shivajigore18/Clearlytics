@@ -1,0 +1,1501 @@
+order_id,order_date,product_name,category,quantity,unit_price,revenue,cost,profit,region,city,payment_method
+ORD-20250001,2025-01-01,Leather Everyday Tote,Apparel,4,132.05,528.2,268.12,260.08,West,Ahmedabad,UPI
+ORD-20250002,2025-01-01,Trail Running Shoes,Apparel,1,118.0,118.0,64.07,53.93,South,Hyderabad,Credit Card
+ORD-20250003,2025-01-01,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,76.2,71.8,East,Patna,Credit Card
+ORD-20250004,2025-01-01,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,128.67,100.33,West,Surat,UPI
+ORD-20250005,2025-01-02,Smart Fitness Watch,Electronics,2,179.1,358.2,267.66,90.54,North,Lucknow,UPI
+ORD-20250006,2025-01-02,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,105.64,55.91,North,New Delhi,UPI
+ORD-20250007,2025-01-03,Trail Running Shoes,Apparel,1,112.1,112.1,65.95,46.15,South,Hyderabad,Debit Card
+ORD-20250008,2025-01-03,Classic Cotton Chino Pants,Apparel,2,64.5,129.0,56.04,72.96,West,Pune,Credit Card
+ORD-20250009,2025-01-03,Portable SSD 1TB,Electronics,1,115.0,115.0,83.31,31.69,South,Bengaluru,Credit Card
+ORD-20250010,2025-01-03,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,63.38,56.61,West,Mumbai,Credit Card
+ORD-20250011,2025-01-03,LED Desk Lamp,Office Supplies,4,37.99,151.96,70.36,81.6,South,Bengaluru,Cash on Delivery
+ORD-20250012,2025-01-04,Vitamin C Brightening Serum,Health & Beauty,3,38.0,114.0,39.27,74.73,East,Patna,UPI
+ORD-20250013,2025-01-04,Leather Everyday Tote,Apparel,1,139.0,139.0,67.92,71.08,West,Pune,UPI
+ORD-20250014,2025-01-04,HEPA Air Purifier,Home & Kitchen,2,151.05,302.1,192.88,109.22,North,Jaipur,Debit Card
+ORD-20250015,2025-01-05,4K Ultra HD Monitor,Electronics,5,314.1,1570.5,1400.15,170.35,East,Kolkata,UPI
+ORD-20250016,2025-01-05,Air Fryer Pro 5L,Home & Kitchen,2,113.99,227.98,135.9,92.08,West,Pune,UPI
+ORD-20250017,2025-01-06,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.68,15.32,North,Jaipur,UPI
+ORD-20250018,2025-01-06,Aromatherapy Diffuser,Health & Beauty,2,42.0,84.0,32.04,51.96,North,Lucknow,Debit Card
+ORD-20250019,2025-01-07,Organic Hair Care Kit,Health & Beauty,3,54.0,162.0,59.67,102.33,South,Kochi,Credit Card
+ORD-20250020,2025-01-07,Trail Running Shoes,Apparel,4,106.2,424.8,257.64,167.16,West,Pune,UPI
+ORD-20250021,2025-01-08,All-Weather Running Jacket,Apparel,2,129.0,258.0,135.78,122.22,West,Ahmedabad,Credit Card
+ORD-20250022,2025-01-09,Trail Running Shoes,Apparel,1,112.1,112.1,69.58,42.52,North,New Delhi,Credit Card
+ORD-20250023,2025-01-09,Electric Sonic Toothbrush,Health & Beauty,2,79.0,158.0,70.36,87.64,West,Pune,UPI
+ORD-20250024,2025-01-09,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,28.68,35.82,West,Mumbai,Net Banking
+ORD-20250025,2025-01-09,LED Desk Lamp,Office Supplies,2,37.99,75.98,37.5,38.48,West,Ahmedabad,Cash on Delivery
+ORD-20250026,2025-01-10,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,205.2,112.8,North,New Delhi,UPI
+ORD-20250027,2025-01-10,USB-C Multiport Hub,Electronics,1,45.0,45.0,21.5,23.5,West,Mumbai,Net Banking
+ORD-20250028,2025-01-10,Leather Everyday Tote,Apparel,1,139.0,139.0,66.23,72.77,West,Surat,Credit Card
+ORD-20250029,2025-01-11,Noise-Canceling Headphones,Electronics,1,134.99,134.99,90.52,44.47,East,Patna,Credit Card
+ORD-20250030,2025-01-11,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,76.52,71.48,North,New Delhi,Net Banking
+ORD-20250031,2025-01-11,Premium Hardcover Notebook Pack,Office Supplies,3,21.6,64.8,26.19,38.61,North,Lucknow,UPI
+ORD-20250032,2025-01-11,Vitamin C Brightening Serum,Health & Beauty,2,38.0,76.0,22.62,53.38,South,Hyderabad,Cash on Delivery
+ORD-20250033,2025-01-11,Mechanical Wireless Keyboard,Electronics,1,85.02,85.02,51.25,33.77,West,Surat,Net Banking
+ORD-20250034,2025-01-12,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,27.55,36.95,North,Jaipur,UPI
+ORD-20250035,2025-01-12,Merino Wool Sweater,Apparel,1,95.0,95.0,43.1,51.9,South,Kochi,Credit Card
+ORD-20250036,2025-01-13,Electric Sonic Toothbrush,Health & Beauty,2,75.05,150.1,74.48,75.62,North,Jaipur,Debit Card
+ORD-20250037,2025-01-13,Ergonomic Office Chair,Office Supplies,2,238.5,477.0,352.48,124.52,Central,Indore,UPI
+ORD-20250038,2025-01-14,Stainless Steel Cookware Set,Home & Kitchen,5,170.53,852.65,516.65,336.0,West,Pune,Net Banking
+ORD-20250039,2025-01-14,Mechanical Wireless Keyboard,Electronics,2,89.5,179.0,97.2,81.8,Central,Indore,UPI
+ORD-20250040,2025-01-14,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,37.63,41.37,South,Kochi,Net Banking
+ORD-20250041,2025-01-14,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.33,24.67,South,Hyderabad,Credit Card
+ORD-20250042,2025-01-15,Standing Desk Converter,Office Supplies,3,185.0,555.0,322.92,232.08,West,Pune,Cash on Delivery
+ORD-20250043,2025-01-15,Vitamin C Brightening Serum,Health & Beauty,2,38.0,76.0,23.22,52.78,East,Kolkata,Net Banking
+ORD-20250044,2025-01-16,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,30.11,34.39,North,New Delhi,Credit Card
+ORD-20250045,2025-01-17,HEPA Air Purifier,Home & Kitchen,4,159.0,636.0,408.68,227.32,South,Chennai,UPI
+ORD-20250046,2025-01-17,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,29.57,34.93,North,Chandigarh,Net Banking
+ORD-20250047,2025-01-17,Trail Running Shoes,Apparel,1,106.2,106.2,66.64,39.56,North,Chandigarh,Net Banking
+ORD-20250048,2025-01-17,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,19.99,31.31,North,Lucknow,Credit Card
+ORD-20250049,2025-01-17,Smart Fitness Watch,Electronics,1,199.0,199.0,137.19,61.81,North,New Delhi,Net Banking
+ORD-20250050,2025-01-17,USB-C Multiport Hub,Electronics,2,42.75,85.5,43.9,41.6,East,Patna,UPI
+ORD-20250051,2025-01-18,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,199.34,118.66,West,Mumbai,Credit Card
+ORD-20250052,2025-01-18,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,164.09,100.91,North,Lucknow,Net Banking
+ORD-20250053,2025-01-19,All-Weather Running Jacket,Apparel,2,129.0,258.0,137.1,120.9,North,Lucknow,UPI
+ORD-20250054,2025-01-19,Leather Everyday Tote,Apparel,2,132.05,264.1,143.06,121.04,West,Mumbai,UPI
+ORD-20250055,2025-01-19,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,134.49,94.51,South,Bengaluru,Credit Card
+ORD-20250056,2025-01-19,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,18.76,29.24,North,Jaipur,UPI
+ORD-20250057,2025-01-19,4K Ultra HD Monitor,Electronics,1,349.0,349.0,266.41,82.59,West,Surat,Credit Card
+ORD-20250058,2025-01-19,Classic Cotton Chino Pants,Apparel,1,58.05,58.05,30.03,28.02,West,Surat,UPI
+ORD-20250059,2025-01-20,Mechanical Wireless Keyboard,Electronics,4,85.02,340.08,196.72,143.36,West,Ahmedabad,Debit Card
+ORD-20250060,2025-01-20,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.09,14.91,Central,Bhopal,UPI
+ORD-20250061,2025-01-20,LED Desk Lamp,Office Supplies,4,39.99,159.96,69.92,90.04,North,Chandigarh,Credit Card
+ORD-20250062,2025-01-21,Portable SSD 1TB,Electronics,1,115.0,115.0,86.96,28.04,South,Bengaluru,Credit Card
+ORD-20250063,2025-01-21,Portable SSD 1TB,Electronics,1,115.0,115.0,88.14,26.86,North,Chandigarh,UPI
+ORD-20250064,2025-01-21,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.49,14.51,North,Jaipur,Net Banking
+ORD-20250065,2025-01-21,Aromatherapy Diffuser,Health & Beauty,2,42.0,84.0,35.36,48.64,Central,Raipur,Credit Card
+ORD-20250066,2025-01-21,Portable SSD 1TB,Electronics,1,115.0,115.0,85.67,29.33,Central,Indore,Cash on Delivery
+ORD-20250067,2025-01-21,Mechanical Wireless Keyboard,Electronics,2,89.5,179.0,102.32,76.68,Central,Indore,UPI
+ORD-20250068,2025-01-22,Portable SSD 1TB,Electronics,1,109.25,109.25,84.68,24.57,Central,Raipur,Cash on Delivery
+ORD-20250069,2025-01-23,Electric Sonic Toothbrush,Health & Beauty,2,71.1,142.2,72.08,70.12,West,Ahmedabad,UPI
+ORD-20250070,2025-01-23,LED Desk Lamp,Office Supplies,2,39.99,79.98,34.76,45.22,South,Hyderabad,UPI
+ORD-20250071,2025-01-23,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,97.2,61.8,East,Guwahati,Credit Card
+ORD-20250072,2025-01-23,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,161.99,103.01,West,Surat,Credit Card
+ORD-20250073,2025-01-23,Espresso Coffee Maker,Home & Kitchen,1,217.55,217.55,126.84,90.71,North,Lucknow,Credit Card
+ORD-20250074,2025-01-23,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.58,16.92,West,Surat,UPI
+ORD-20250075,2025-01-23,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,77.5,70.5,North,Jaipur,Net Banking
+ORD-20250076,2025-01-24,Smart Fitness Watch,Electronics,1,199.0,199.0,127.79,71.21,South,Hyderabad,Debit Card
+ORD-20250077,2025-01-24,Smart Fitness Watch,Electronics,4,199.0,796.0,525.08,270.92,West,Surat,UPI
+ORD-20250078,2025-01-24,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,167.25,84.5,South,Bengaluru,Credit Card
+ORD-20250079,2025-01-24,Stainless Steel Cookware Set,Home & Kitchen,2,179.5,359.0,217.78,141.22,South,Hyderabad,Debit Card
+ORD-20250080,2025-01-24,Trail Running Shoes,Apparel,1,118.0,118.0,66.81,51.19,North,New Delhi,Credit Card
+ORD-20250081,2025-01-24,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.96,26.04,North,New Delhi,Cash on Delivery
+ORD-20250082,2025-01-25,Trail Running Shoes,Apparel,4,118.0,472.0,250.68,221.32,Central,Bhopal,Cash on Delivery
+ORD-20250083,2025-01-25,Standing Desk Converter,Office Supplies,2,185.0,370.0,236.14,133.86,East,Kolkata,UPI
+ORD-20250084,2025-01-25,Organic Hair Care Kit,Health & Beauty,3,51.3,153.9,64.29,89.61,South,Bengaluru,UPI
+ORD-20250085,2025-01-25,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.47,14.53,North,Jaipur,Net Banking
+ORD-20250086,2025-01-26,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,28.3,36.2,Central,Indore,Debit Card
+ORD-20250087,2025-01-26,Noise-Canceling Headphones,Electronics,1,149.99,149.99,90.47,59.52,West,Ahmedabad,Debit Card
+ORD-20250088,2025-01-26,Aromatherapy Diffuser,Health & Beauty,3,42.0,126.0,49.47,76.53,East,Kolkata,Credit Card
+ORD-20250089,2025-01-27,Wireless Presentation Clicker,Office Supplies,4,28.02,112.08,47.84,64.24,South,Hyderabad,Credit Card
+ORD-20250090,2025-01-27,Organic Hair Care Kit,Health & Beauty,2,54.0,108.0,41.08,66.92,North,New Delhi,UPI
+ORD-20250091,2025-01-27,Classic Cotton Chino Pants,Apparel,1,61.27,61.27,28.39,32.88,East,Patna,Net Banking
+ORD-20250092,2025-01-28,LED Desk Lamp,Office Supplies,4,39.99,159.96,71.84,88.12,North,Chandigarh,Net Banking
+ORD-20250093,2025-01-28,All-Weather Running Jacket,Apparel,1,129.0,129.0,63.1,65.9,South,Bengaluru,Credit Card
+ORD-20250094,2025-01-28,4K Ultra HD Monitor,Electronics,1,349.0,349.0,270.43,78.57,West,Mumbai,Credit Card
+ORD-20250095,2025-01-28,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,197.94,120.06,South,Kochi,Credit Card
+ORD-20250096,2025-01-29,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,48.66,40.84,East,Kolkata,UPI
+ORD-20250097,2025-01-29,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.07,26.93,West,Surat,UPI
+ORD-20250098,2025-01-29,Stainless Steel Cookware Set,Home & Kitchen,2,170.53,341.06,224.92,116.14,North,New Delhi,UPI
+ORD-20250099,2025-01-30,Espresso Coffee Maker,Home & Kitchen,1,217.55,217.55,136.77,80.78,South,Chennai,Cash on Delivery
+ORD-20250100,2025-01-30,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,16.92,22.98,North,New Delhi,UPI
+ORD-20250101,2025-01-31,Mechanical Wireless Keyboard,Electronics,1,80.55,80.55,48.97,31.58,East,Patna,UPI
+ORD-20250102,2025-01-31,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,103.73,75.77,North,Lucknow,Cash on Delivery
+ORD-20250103,2025-01-31,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,19.73,34.27,West,Mumbai,UPI
+ORD-20250104,2025-01-31,Aromatherapy Diffuser,Health & Beauty,1,37.8,37.8,16.81,20.99,East,Guwahati,UPI
+ORD-20250105,2025-01-31,USB-C Multiport Hub,Electronics,3,45.0,135.0,63.9,71.1,South,Kochi,Credit Card
+ORD-20250106,2025-02-01,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,20.71,30.59,North,Chandigarh,Debit Card
+ORD-20250107,2025-02-02,Ergonomic Office Chair,Office Supplies,2,265.0,530.0,331.68,198.32,West,Pune,Debit Card
+ORD-20250108,2025-02-03,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,111.5,68.0,South,Chennai,Credit Card
+ORD-20250109,2025-02-05,4K Ultra HD Monitor,Electronics,1,314.1,314.1,262.57,51.53,West,Ahmedabad,Credit Card
+ORD-20250110,2025-02-06,USB-C Multiport Hub,Electronics,1,42.75,42.75,22.43,20.32,Central,Nagpur,UPI
+ORD-20250111,2025-02-06,USB-C Multiport Hub,Electronics,2,42.75,85.5,45.86,39.64,West,Ahmedabad,UPI
+ORD-20250112,2025-02-07,Smart Fitness Watch,Electronics,1,179.1,179.1,132.69,46.41,North,Jaipur,Cash on Delivery
+ORD-20250113,2025-02-08,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.56,15.44,North,Chandigarh,Credit Card
+ORD-20250114,2025-02-08,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,131.15,97.85,West,Pune,UPI
+ORD-20250115,2025-02-09,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,102.59,76.91,North,Chandigarh,Cash on Delivery
+ORD-20250116,2025-02-09,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,29.15,35.35,West,Surat,Debit Card
+ORD-20250117,2025-02-09,4K Ultra HD Monitor,Electronics,3,331.55,994.65,841.5,153.15,West,Mumbai,Debit Card
+ORD-20250118,2025-02-09,Leather Everyday Tote,Apparel,4,132.05,528.2,258.92,269.28,Central,Indore,Debit Card
+ORD-20250119,2025-02-09,Noise-Canceling Headphones,Electronics,2,149.99,299.98,177.6,122.38,South,Hyderabad,UPI
+ORD-20250120,2025-02-10,Leather Everyday Tote,Apparel,1,139.0,139.0,66.24,72.76,West,Surat,Credit Card
+ORD-20250121,2025-02-10,Merino Wool Sweater,Apparel,1,95.0,95.0,43.09,51.91,West,Mumbai,Credit Card
+ORD-20250122,2025-02-11,Vitamin C Brightening Serum,Health & Beauty,1,34.2,34.2,11.77,22.43,West,Surat,UPI
+ORD-20250123,2025-02-11,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,164.06,100.94,West,Ahmedabad,UPI
+ORD-20250124,2025-02-12,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,13.22,16.28,South,Kochi,Cash on Delivery
+ORD-20250125,2025-02-12,Wireless Presentation Clicker,Office Supplies,1,26.55,26.55,12.44,14.11,North,New Delhi,UPI
+ORD-20250126,2025-02-12,Trail Running Shoes,Apparel,4,118.0,472.0,253.44,218.56,South,Chennai,Debit Card
+ORD-20250127,2025-02-12,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,137.16,91.84,North,Jaipur,Credit Card
+ORD-20250128,2025-02-13,Standing Desk Converter,Office Supplies,1,185.0,185.0,117.7,67.3,East,Patna,Credit Card
+ORD-20250129,2025-02-13,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,135.82,93.18,West,Pune,Credit Card
+ORD-20250130,2025-02-13,USB-C Multiport Hub,Electronics,1,42.75,42.75,22.61,20.14,West,Surat,Cash on Delivery
+ORD-20250131,2025-02-13,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.88,24.12,Central,Indore,UPI
+ORD-20250132,2025-02-13,Air Fryer Pro 5L,Home & Kitchen,1,113.99,113.99,62.56,51.43,East,Bhubaneswar,Credit Card
+ORD-20250133,2025-02-14,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,162.27,89.48,South,Bengaluru,Debit Card
+ORD-20250134,2025-02-14,Stainless Steel Cookware Set,Home & Kitchen,4,179.5,718.0,441.52,276.48,East,Kolkata,Credit Card
+ORD-20250135,2025-02-14,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.24,25.76,West,Surat,UPI
+ORD-20250136,2025-02-14,4K Ultra HD Monitor,Electronics,1,349.0,349.0,265.87,83.13,West,Pune,UPI
+ORD-20250137,2025-02-14,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,108.07,71.43,South,Bengaluru,UPI
+ORD-20250138,2025-02-14,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,38.82,35.18,East,Guwahati,Credit Card
+ORD-20250139,2025-02-15,All-Weather Running Jacket,Apparel,2,129.0,258.0,139.12,118.88,West,Mumbai,UPI
+ORD-20250140,2025-02-15,Mechanical Wireless Keyboard,Electronics,2,89.5,179.0,98.54,80.46,South,Bengaluru,Net Banking
+ORD-20250141,2025-02-16,Wireless Presentation Clicker,Office Supplies,2,28.02,56.04,25.68,30.36,East,Patna,Credit Card
+ORD-20250142,2025-02-16,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.98,25.02,South,Hyderabad,UPI
+ORD-20250143,2025-02-16,Noise-Canceling Headphones,Electronics,1,149.99,149.99,94.83,55.16,North,Jaipur,Net Banking
+ORD-20250144,2025-02-16,Mechanical Wireless Keyboard,Electronics,1,85.02,85.02,48.11,36.91,Central,Raipur,Debit Card
+ORD-20250145,2025-02-16,Wireless Presentation Clicker,Office Supplies,1,28.02,28.02,12.03,15.99,North,New Delhi,Credit Card
+ORD-20250146,2025-02-16,Classic Cotton Chino Pants,Apparel,2,58.05,116.1,61.52,54.58,South,Bengaluru,UPI
+ORD-20250147,2025-02-17,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,130.41,98.59,West,Ahmedabad,UPI
+ORD-20250148,2025-02-17,HEPA Air Purifier,Home & Kitchen,5,151.05,755.25,480.75,274.5,West,Surat,Credit Card
+ORD-20250149,2025-02-17,Leather Everyday Tote,Apparel,1,139.0,139.0,65.4,73.6,South,Kochi,Net Banking
+ORD-20250150,2025-02-18,Standing Desk Converter,Office Supplies,1,166.5,166.5,111.78,54.72,North,New Delhi,Credit Card
+ORD-20250151,2025-02-18,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,35.66,30.94,South,Chennai,UPI
+ORD-20250152,2025-02-18,Standing Desk Converter,Office Supplies,2,185.0,370.0,217.68,152.32,West,Pune,Debit Card
+ORD-20250153,2025-02-18,Portable SSD 1TB,Electronics,1,103.5,103.5,85.57,17.93,North,Chandigarh,Credit Card
+ORD-20250154,2025-02-19,Smart Fitness Watch,Electronics,1,199.0,199.0,134.01,64.99,North,Jaipur,Net Banking
+ORD-20250155,2025-02-19,All-Weather Running Jacket,Apparel,1,116.1,116.1,62.1,54.0,North,Jaipur,Credit Card
+ORD-20250156,2025-02-19,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.83,25.17,West,Ahmedabad,UPI
+ORD-20250157,2025-02-19,Electric Sonic Toothbrush,Health & Beauty,1,71.1,71.1,38.7,32.4,North,Chandigarh,Net Banking
+ORD-20250158,2025-02-20,Ergonomic Office Chair,Office Supplies,2,265.0,530.0,331.68,198.32,West,Ahmedabad,UPI
+ORD-20250159,2025-02-20,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,105.84,73.66,West,Surat,UPI
+ORD-20250160,2025-02-20,Espresso Coffee Maker,Home & Kitchen,3,229.0,687.0,402.66,284.34,North,New Delhi,Debit Card
+ORD-20250161,2025-02-20,Organic Hair Care Kit,Health & Beauty,1,48.6,48.6,19.93,28.67,North,New Delhi,Debit Card
+ORD-20250162,2025-02-21,4K Ultra HD Monitor,Electronics,1,349.0,349.0,277.41,71.59,North,Lucknow,UPI
+ORD-20250163,2025-02-21,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,102.43,68.1,South,Bengaluru,Credit Card
+ORD-20250164,2025-02-21,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,21.24,32.76,South,Bengaluru,Debit Card
+ORD-20250165,2025-02-21,All-Weather Running Jacket,Apparel,3,122.55,367.65,204.48,163.17,North,Jaipur,Credit Card
+ORD-20250166,2025-02-21,LED Desk Lamp,Office Supplies,4,35.99,143.96,72.12,71.84,Central,Indore,UPI
+ORD-20250167,2025-02-22,Smart Fitness Watch,Electronics,1,199.0,199.0,126.65,72.35,North,Lucknow,Credit Card
+ORD-20250168,2025-02-22,LED Desk Lamp,Office Supplies,1,35.99,35.99,16.87,19.12,South,Kochi,Credit Card
+ORD-20250169,2025-02-22,USB-C Multiport Hub,Electronics,2,40.5,81.0,40.88,40.12,South,Kochi,Debit Card
+ORD-20250170,2025-02-23,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,18.48,29.52,West,Surat,Debit Card
+ORD-20250171,2025-02-23,Smart Fitness Watch,Electronics,1,179.1,179.1,133.3,45.8,West,Ahmedabad,Cash on Delivery
+ORD-20250172,2025-02-24,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,29.18,35.32,West,Mumbai,UPI
+ORD-20250173,2025-02-24,4K Ultra HD Monitor,Electronics,1,349.0,349.0,273.96,75.04,South,Chennai,Debit Card
+ORD-20250174,2025-02-24,Merino Wool Sweater,Apparel,2,95.0,190.0,88.82,101.18,South,Hyderabad,UPI
+ORD-20250175,2025-02-24,Leather Everyday Tote,Apparel,1,139.0,139.0,68.34,70.66,East,Patna,Credit Card
+ORD-20250176,2025-02-24,Merino Wool Sweater,Apparel,1,95.0,95.0,45.03,49.97,East,Patna,UPI
+ORD-20250177,2025-02-25,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,20.89,33.11,East,Kolkata,UPI
+ORD-20250178,2025-02-25,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,27.64,36.86,North,Chandigarh,UPI
+ORD-20250179,2025-02-25,Electric Sonic Toothbrush,Health & Beauty,1,71.1,71.1,35.87,35.23,North,New Delhi,Debit Card
+ORD-20250180,2025-02-25,Stainless Steel Cookware Set,Home & Kitchen,2,161.55,323.1,221.92,101.18,North,Chandigarh,UPI
+ORD-20250181,2025-02-25,Electric Sonic Toothbrush,Health & Beauty,1,71.1,71.1,35.0,36.1,Central,Raipur,UPI
+ORD-20250182,2025-02-25,Electric Sonic Toothbrush,Health & Beauty,1,71.1,71.1,38.64,32.46,West,Ahmedabad,Credit Card
+ORD-20250183,2025-02-25,Premium Hardcover Notebook Pack,Office Supplies,4,22.8,91.2,38.36,52.84,West,Surat,Cash on Delivery
+ORD-20250184,2025-02-26,4K Ultra HD Monitor,Electronics,1,331.55,331.55,275.2,56.35,West,Surat,UPI
+ORD-20250185,2025-02-26,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.55,26.45,East,Bhubaneswar,Credit Card
+ORD-20250186,2025-02-26,USB-C Multiport Hub,Electronics,1,40.5,40.5,20.69,19.81,South,Hyderabad,UPI
+ORD-20250187,2025-02-27,Leather Everyday Tote,Apparel,3,132.05,396.15,195.6,200.55,Central,Bhopal,Net Banking
+ORD-20250188,2025-02-27,Electric Sonic Toothbrush,Health & Beauty,2,79.0,158.0,75.58,82.42,South,Hyderabad,Credit Card
+ORD-20250189,2025-02-27,Noise-Canceling Headphones,Electronics,1,134.99,134.99,95.53,39.46,West,Pune,UPI
+ORD-20250190,2025-02-27,Noise-Canceling Headphones,Electronics,1,149.99,149.99,91.55,58.44,North,Jaipur,UPI
+ORD-20250191,2025-02-28,Electric Sonic Toothbrush,Health & Beauty,4,79.0,316.0,142.32,173.68,West,Surat,UPI
+ORD-20250192,2025-02-28,Air Fryer Pro 5L,Home & Kitchen,2,119.99,239.98,136.06,103.92,West,Pune,Debit Card
+ORD-20250193,2025-02-28,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,20.94,33.06,North,Lucknow,Debit Card
+ORD-20250194,2025-03-01,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.27,14.73,West,Ahmedabad,Credit Card
+ORD-20250195,2025-03-01,Classic Cotton Chino Pants,Apparel,2,64.5,129.0,61.88,67.12,North,Jaipur,Debit Card
+ORD-20250196,2025-03-01,LED Desk Lamp,Office Supplies,1,39.99,39.99,17.88,22.11,South,Kochi,Net Banking
+ORD-20250197,2025-03-01,Aromatherapy Diffuser,Health & Beauty,4,42.0,168.0,62.44,105.56,East,Bhubaneswar,Credit Card
+ORD-20250198,2025-03-01,4K Ultra HD Monitor,Electronics,1,349.0,349.0,268.75,80.25,North,New Delhi,UPI
+ORD-20250199,2025-03-02,Mechanical Wireless Keyboard,Electronics,2,89.5,179.0,102.68,76.32,South,Kochi,Credit Card
+ORD-20250200,2025-03-02,USB-C Multiport Hub,Electronics,1,42.75,42.75,21.35,21.4,Central,Raipur,Cash on Delivery
+ORD-20250201,2025-03-02,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,199.52,118.48,South,Chennai,Credit Card
+ORD-20250202,2025-03-02,Noise-Canceling Headphones,Electronics,1,149.99,149.99,94.49,55.5,West,Ahmedabad,Net Banking
+ORD-20250203,2025-03-02,Aromatherapy Diffuser,Health & Beauty,1,37.8,37.8,17.49,20.31,West,Mumbai,Credit Card
+ORD-20250204,2025-03-03,Standing Desk Converter,Office Supplies,2,185.0,370.0,234.62,135.38,East,Guwahati,Cash on Delivery
+ORD-20250205,2025-03-03,Stainless Steel Cookware Set,Home & Kitchen,4,179.5,718.0,433.88,284.12,West,Ahmedabad,UPI
+ORD-20250206,2025-03-03,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,11.65,17.85,West,Pune,Net Banking
+ORD-20250207,2025-03-03,LED Desk Lamp,Office Supplies,1,37.99,37.99,17.42,20.57,West,Ahmedabad,Net Banking
+ORD-20250208,2025-03-03,Portable SSD 1TB,Electronics,2,115.0,230.0,173.78,56.22,South,Bengaluru,Net Banking
+ORD-20250209,2025-03-04,Espresso Coffee Maker,Home & Kitchen,3,229.0,687.0,407.91,279.09,East,Kolkata,Net Banking
+ORD-20250210,2025-03-04,Merino Wool Sweater,Apparel,1,95.0,95.0,45.49,49.51,South,Kochi,UPI
+ORD-20250211,2025-03-04,Electric Sonic Toothbrush,Health & Beauty,1,71.1,71.1,37.44,33.66,North,Lucknow,Net Banking
+ORD-20250212,2025-03-04,Portable SSD 1TB,Electronics,1,109.25,109.25,83.35,25.9,West,Pune,Debit Card
+ORD-20250213,2025-03-05,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,37.33,29.27,West,Pune,UPI
+ORD-20250214,2025-03-05,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.24,14.76,West,Pune,UPI
+ORD-20250215,2025-03-06,Leather Everyday Tote,Apparel,2,125.1,250.2,133.58,116.62,East,Patna,Credit Card
+ORD-20250216,2025-03-06,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.71,25.29,North,Jaipur,Debit Card
+ORD-20250217,2025-03-06,Smart Fitness Watch,Electronics,1,199.0,199.0,136.7,62.3,West,Mumbai,Cash on Delivery
+ORD-20250218,2025-03-06,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.89,25.11,North,Lucknow,UPI
+ORD-20250219,2025-03-06,Aromatherapy Diffuser,Health & Beauty,2,37.8,75.6,33.76,41.84,West,Ahmedabad,Debit Card
+ORD-20250220,2025-03-06,Trail Running Shoes,Apparel,3,118.0,354.0,192.51,161.49,North,Chandigarh,Debit Card
+ORD-20250221,2025-03-07,Trail Running Shoes,Apparel,1,106.2,106.2,64.31,41.89,North,New Delhi,Credit Card
+ORD-20250222,2025-03-07,Vitamin C Brightening Serum,Health & Beauty,5,38.0,190.0,55.25,134.75,South,Hyderabad,UPI
+ORD-20250223,2025-03-07,Aromatherapy Diffuser,Health & Beauty,1,37.8,37.8,16.57,21.23,North,Chandigarh,Debit Card
+ORD-20250224,2025-03-07,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,30.55,33.95,North,New Delhi,Credit Card
+ORD-20250225,2025-03-07,Smart Fitness Watch,Electronics,1,199.0,199.0,128.62,70.38,West,Surat,UPI
+ORD-20250226,2025-03-07,Smart Fitness Watch,Electronics,1,199.0,199.0,126.48,72.52,East,Patna,Credit Card
+ORD-20250227,2025-03-07,Portable SSD 1TB,Electronics,1,109.25,109.25,87.05,22.2,North,Lucknow,UPI
+ORD-20250228,2025-03-08,Smart Fitness Watch,Electronics,1,179.1,179.1,134.01,45.09,East,Kolkata,Credit Card
+ORD-20250229,2025-03-08,Wireless Presentation Clicker,Office Supplies,2,26.55,53.1,26.08,27.02,South,Hyderabad,UPI
+ORD-20250230,2025-03-08,Merino Wool Sweater,Apparel,3,95.0,285.0,124.26,160.74,West,Ahmedabad,Credit Card
+ORD-20250231,2025-03-08,Wireless Presentation Clicker,Office Supplies,1,26.55,26.55,12.7,13.85,East,Guwahati,Credit Card
+ORD-20250232,2025-03-08,Organic Hair Care Kit,Health & Beauty,3,54.0,162.0,58.8,103.2,South,Kochi,UPI
+ORD-20250233,2025-03-09,Merino Wool Sweater,Apparel,1,90.25,90.25,42.33,47.92,North,Chandigarh,Credit Card
+ORD-20250234,2025-03-09,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,47.7,41.8,South,Hyderabad,Debit Card
+ORD-20250235,2025-03-09,All-Weather Running Jacket,Apparel,4,129.0,516.0,259.6,256.4,East,Patna,Debit Card
+ORD-20250236,2025-03-10,4K Ultra HD Monitor,Electronics,3,349.0,1047.0,821.67,225.33,South,Kochi,UPI
+ORD-20250237,2025-03-10,LED Desk Lamp,Office Supplies,2,37.99,75.98,37.58,38.4,West,Ahmedabad,UPI
+ORD-20250238,2025-03-10,4K Ultra HD Monitor,Electronics,1,331.55,331.55,268.63,62.92,South,Bengaluru,Credit Card
+ORD-20250239,2025-03-11,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,38.9,40.1,South,Chennai,Credit Card
+ORD-20250240,2025-03-11,Noise-Canceling Headphones,Electronics,1,149.99,149.99,93.86,56.13,West,Ahmedabad,Cash on Delivery
+ORD-20250241,2025-03-11,Classic Cotton Chino Pants,Apparel,2,64.5,129.0,54.6,74.4,Central,Raipur,Debit Card
+ORD-20250242,2025-03-12,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,22.07,31.93,South,Chennai,Credit Card
+ORD-20250243,2025-03-12,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.9,25.1,South,Chennai,Debit Card
+ORD-20250244,2025-03-12,Merino Wool Sweater,Apparel,1,95.0,95.0,41.11,53.89,South,Chennai,UPI
+ORD-20250245,2025-03-12,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.9,23.09,South,Kochi,Credit Card
+ORD-20250246,2025-03-12,Portable SSD 1TB,Electronics,1,115.0,115.0,84.27,30.73,West,Surat,Debit Card
+ORD-20250247,2025-03-12,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,208.72,109.28,South,Kochi,Debit Card
+ORD-20250248,2025-03-12,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,100.41,58.59,West,Pune,Credit Card
+ORD-20250249,2025-03-12,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,99.32,59.68,South,Chennai,Credit Card
+ORD-20250250,2025-03-13,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,15.59,24.31,North,Jaipur,Credit Card
+ORD-20250251,2025-03-13,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,36.66,42.34,West,Ahmedabad,Credit Card
+ORD-20250252,2025-03-13,Noise-Canceling Headphones,Electronics,1,149.99,149.99,91.46,58.53,South,Bengaluru,Credit Card
+ORD-20250253,2025-03-13,HEPA Air Purifier,Home & Kitchen,4,159.0,636.0,385.72,250.28,North,New Delhi,Cash on Delivery
+ORD-20250254,2025-03-13,USB-C Multiport Hub,Electronics,2,45.0,90.0,45.82,44.18,North,Jaipur,Cash on Delivery
+ORD-20250255,2025-03-14,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,198.82,119.18,West,Pune,Credit Card
+ORD-20250256,2025-03-14,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.17,24.83,Central,Raipur,Credit Card
+ORD-20250257,2025-03-15,HEPA Air Purifier,Home & Kitchen,1,143.1,143.1,102.12,40.98,North,Jaipur,Debit Card
+ORD-20250258,2025-03-15,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.98,23.01,East,Bhubaneswar,Credit Card
+ORD-20250259,2025-03-16,Espresso Coffee Maker,Home & Kitchen,5,217.55,1087.75,630.25,457.5,North,New Delhi,Credit Card
+ORD-20250260,2025-03-16,Merino Wool Sweater,Apparel,2,95.0,190.0,88.4,101.6,West,Ahmedabad,Debit Card
+ORD-20250261,2025-03-16,Standing Desk Converter,Office Supplies,1,185.0,185.0,113.55,71.45,East,Guwahati,UPI
+ORD-20250262,2025-03-16,Merino Wool Sweater,Apparel,1,90.25,90.25,42.24,48.01,North,Chandigarh,Cash on Delivery
+ORD-20250263,2025-03-17,Trail Running Shoes,Apparel,2,118.0,236.0,127.46,108.54,West,Ahmedabad,UPI
+ORD-20250264,2025-03-17,HEPA Air Purifier,Home & Kitchen,4,159.0,636.0,415.0,221.0,North,Lucknow,Debit Card
+ORD-20250265,2025-03-17,Smart Fitness Watch,Electronics,3,199.0,597.0,394.65,202.35,West,Ahmedabad,Credit Card
+ORD-20250266,2025-03-17,USB-C Multiport Hub,Electronics,3,45.0,135.0,67.2,67.8,Central,Bhopal,Credit Card
+ORD-20250267,2025-03-17,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,29.19,35.31,West,Surat,UPI
+ORD-20250268,2025-03-17,Air Fryer Pro 5L,Home & Kitchen,1,107.99,107.99,65.88,42.11,North,New Delhi,Cash on Delivery
+ORD-20250269,2025-03-17,Aromatherapy Diffuser,Health & Beauty,2,42.0,84.0,34.38,49.62,South,Bengaluru,Net Banking
+ORD-20250270,2025-03-18,All-Weather Running Jacket,Apparel,1,129.0,129.0,62.69,66.31,South,Hyderabad,Credit Card
+ORD-20250271,2025-03-18,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,29.21,35.29,North,New Delhi,Debit Card
+ORD-20250272,2025-03-18,Premium Hardcover Notebook Pack,Office Supplies,1,21.6,21.6,9.19,12.41,South,Kochi,UPI
+ORD-20250273,2025-03-18,Trail Running Shoes,Apparel,1,112.1,112.1,69.47,42.63,North,Jaipur,UPI
+ORD-20250274,2025-03-19,Trail Running Shoes,Apparel,2,118.0,236.0,126.28,109.72,South,Bengaluru,UPI
+ORD-20250275,2025-03-19,LED Desk Lamp,Office Supplies,1,39.99,39.99,18.2,21.79,West,Pune,Debit Card
+ORD-20250276,2025-03-19,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,38.12,40.88,Central,Nagpur,Credit Card
+ORD-20250277,2025-03-20,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.2,17.3,South,Hyderabad,UPI
+ORD-20250278,2025-03-20,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,165.89,99.11,East,Bhubaneswar,UPI
+ORD-20250279,2025-03-20,Merino Wool Sweater,Apparel,2,95.0,190.0,82.44,107.56,West,Pune,Cash on Delivery
+ORD-20250280,2025-03-21,Portable SSD 1TB,Electronics,2,115.0,230.0,163.36,66.64,North,Jaipur,UPI
+ORD-20250281,2025-03-21,Electric Sonic Toothbrush,Health & Beauty,4,79.0,316.0,153.52,162.48,West,Pune,Cash on Delivery
+ORD-20250282,2025-03-21,Classic Cotton Chino Pants,Apparel,2,64.5,129.0,61.3,67.7,North,Chandigarh,Net Banking
+ORD-20250283,2025-03-21,Standing Desk Converter,Office Supplies,2,185.0,370.0,231.98,138.02,South,Kochi,UPI
+ORD-20250284,2025-03-22,Standing Desk Converter,Office Supplies,1,185.0,185.0,110.3,74.7,South,Bengaluru,UPI
+ORD-20250285,2025-03-22,USB-C Multiport Hub,Electronics,3,45.0,135.0,63.78,71.22,West,Surat,Credit Card
+ORD-20250286,2025-03-22,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,95.56,63.44,Central,Nagpur,Debit Card
+ORD-20250287,2025-03-22,LED Desk Lamp,Office Supplies,3,37.99,113.97,55.71,58.26,West,Mumbai,UPI
+ORD-20250288,2025-03-22,Premium Hardcover Notebook Pack,Office Supplies,1,22.8,22.8,8.56,14.24,South,Chennai,Debit Card
+ORD-20250289,2025-03-22,Trail Running Shoes,Apparel,1,112.1,112.1,63.99,48.11,West,Ahmedabad,Net Banking
+ORD-20250290,2025-03-23,LED Desk Lamp,Office Supplies,3,39.99,119.97,55.32,64.65,Central,Raipur,UPI
+ORD-20250291,2025-03-23,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,36.61,42.39,West,Mumbai,Cash on Delivery
+ORD-20250292,2025-03-23,Smart Fitness Watch,Electronics,4,199.0,796.0,537.8,258.2,South,Bengaluru,Debit Card
+ORD-20250293,2025-03-23,Wireless Presentation Clicker,Office Supplies,2,29.5,59.0,23.68,35.32,Central,Indore,Credit Card
+ORD-20250294,2025-03-24,Air Fryer Pro 5L,Home & Kitchen,2,119.99,239.98,128.88,111.1,South,Hyderabad,Credit Card
+ORD-20250295,2025-03-24,Leather Everyday Tote,Apparel,1,132.05,132.05,66.22,65.83,North,Lucknow,UPI
+ORD-20250296,2025-03-25,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,104.39,66.14,South,Chennai,Credit Card
+ORD-20250297,2025-03-25,Premium Hardcover Notebook Pack,Office Supplies,4,22.8,91.2,36.04,55.16,East,Patna,Credit Card
+ORD-20250298,2025-03-26,Mechanical Wireless Keyboard,Electronics,2,89.5,179.0,102.14,76.86,North,Jaipur,Debit Card
+ORD-20250299,2025-03-26,Noise-Canceling Headphones,Electronics,1,149.99,149.99,90.05,59.94,Central,Bhopal,Net Banking
+ORD-20250300,2025-03-27,4K Ultra HD Monitor,Electronics,2,349.0,698.0,553.3,144.7,East,Patna,Credit Card
+ORD-20250301,2025-03-27,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,106.13,73.37,North,Chandigarh,UPI
+ORD-20250302,2025-03-27,Smart Fitness Watch,Electronics,1,199.0,199.0,136.31,62.69,West,Mumbai,Cash on Delivery
+ORD-20250303,2025-03-27,USB-C Multiport Hub,Electronics,1,40.5,40.5,22.18,18.32,South,Bengaluru,Credit Card
+ORD-20250304,2025-03-27,All-Weather Running Jacket,Apparel,1,129.0,129.0,66.6,62.4,Central,Bhopal,Debit Card
+ORD-20250305,2025-03-27,Smart Fitness Watch,Electronics,5,189.05,945.25,667.35,277.9,North,New Delhi,UPI
+ORD-20250306,2025-03-28,Vitamin C Brightening Serum,Health & Beauty,1,36.1,36.1,13.16,22.94,West,Mumbai,UPI
+ORD-20250307,2025-03-28,Trail Running Shoes,Apparel,1,118.0,118.0,63.11,54.89,South,Bengaluru,Credit Card
+ORD-20250308,2025-03-28,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.08,26.92,South,Chennai,Debit Card
+ORD-20250309,2025-03-29,Portable SSD 1TB,Electronics,1,109.25,109.25,85.48,23.77,North,Jaipur,Cash on Delivery
+ORD-20250310,2025-03-29,USB-C Multiport Hub,Electronics,4,45.0,180.0,90.92,89.08,South,Kochi,Cash on Delivery
+ORD-20250311,2025-03-29,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.16,26.84,North,Lucknow,UPI
+ORD-20250312,2025-03-29,Mechanical Wireless Keyboard,Electronics,2,89.5,179.0,99.42,79.58,North,Jaipur,Debit Card
+ORD-20250313,2025-03-30,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,129.81,99.19,West,Surat,Debit Card
+ORD-20250314,2025-03-30,Espresso Coffee Maker,Home & Kitchen,2,229.0,458.0,255.72,202.28,East,Guwahati,Debit Card
+ORD-20250315,2025-03-30,Ergonomic Office Chair,Office Supplies,2,265.0,530.0,338.68,191.32,West,Mumbai,UPI
+ORD-20250316,2025-03-31,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,47.25,42.25,Central,Bhopal,Credit Card
+ORD-20250317,2025-03-31,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,138.29,90.71,South,Hyderabad,Credit Card
+ORD-20250318,2025-03-31,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,36.4,42.6,East,Kolkata,Net Banking
+ORD-20250319,2025-03-31,Air Fryer Pro 5L,Home & Kitchen,5,119.99,599.95,325.9,274.05,West,Surat,Credit Card
+ORD-20250320,2025-04-01,Standing Desk Converter,Office Supplies,1,185.0,185.0,110.73,74.27,South,Kochi,Credit Card
+ORD-20250321,2025-04-01,Noise-Canceling Headphones,Electronics,2,149.99,299.98,178.28,121.7,West,Surat,Credit Card
+ORD-20250322,2025-04-01,Stainless Steel Cookware Set,Home & Kitchen,2,179.5,359.0,225.12,133.88,North,New Delhi,Cash on Delivery
+ORD-20250323,2025-04-02,Air Fryer Pro 5L,Home & Kitchen,2,119.99,239.98,132.62,107.36,South,Hyderabad,UPI
+ORD-20250324,2025-04-02,Trail Running Shoes,Apparel,1,118.0,118.0,63.29,54.71,South,Hyderabad,Credit Card
+ORD-20250325,2025-04-02,Noise-Canceling Headphones,Electronics,1,149.99,149.99,90.21,59.78,South,Bengaluru,UPI
+ORD-20250326,2025-04-02,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.91,15.09,South,Bengaluru,UPI
+ORD-20250327,2025-04-02,LED Desk Lamp,Office Supplies,1,39.99,39.99,18.71,21.28,South,Kochi,UPI
+ORD-20250328,2025-04-02,Standing Desk Converter,Office Supplies,4,185.0,740.0,443.36,296.64,West,Mumbai,Cash on Delivery
+ORD-20250329,2025-04-02,Mechanical Wireless Keyboard,Electronics,1,85.02,85.02,46.87,38.15,North,Chandigarh,Credit Card
+ORD-20250330,2025-04-03,Wireless Presentation Clicker,Office Supplies,4,29.5,118.0,49.88,68.12,South,Kochi,Credit Card
+ORD-20250331,2025-04-03,Standing Desk Converter,Office Supplies,2,185.0,370.0,216.86,153.14,North,Lucknow,Credit Card
+ORD-20250332,2025-04-03,Air Fryer Pro 5L,Home & Kitchen,2,107.99,215.98,133.92,82.06,South,Chennai,Net Banking
+ORD-20250333,2025-04-04,Aromatherapy Diffuser,Health & Beauty,3,42.0,126.0,50.46,75.54,North,New Delhi,Credit Card
+ORD-20250334,2025-04-04,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,16.46,23.44,West,Mumbai,UPI
+ORD-20250335,2025-04-04,Wireless Presentation Clicker,Office Supplies,1,26.55,26.55,12.43,14.12,West,Ahmedabad,Credit Card
+ORD-20250336,2025-04-04,Trail Running Shoes,Apparel,1,118.0,118.0,67.3,50.7,East,Kolkata,UPI
+ORD-20250337,2025-04-04,Electric Sonic Toothbrush,Health & Beauty,1,75.05,75.05,34.92,40.13,North,Lucknow,UPI
+ORD-20250338,2025-04-05,Noise-Canceling Headphones,Electronics,1,149.99,149.99,93.54,56.45,West,Pune,Debit Card
+ORD-20250339,2025-04-06,Smart Fitness Watch,Electronics,1,189.05,189.05,129.5,59.55,South,Kochi,UPI
+ORD-20250340,2025-04-06,Wireless Presentation Clicker,Office Supplies,2,28.02,56.04,25.3,30.74,North,Chandigarh,UPI
+ORD-20250341,2025-04-06,Noise-Canceling Headphones,Electronics,1,134.99,134.99,96.19,38.8,North,Chandigarh,UPI
+ORD-20250342,2025-04-07,Standing Desk Converter,Office Supplies,3,175.75,527.25,337.05,190.2,Central,Bhopal,Credit Card
+ORD-20250343,2025-04-07,USB-C Multiport Hub,Electronics,4,40.5,162.0,87.0,75.0,North,Jaipur,UPI
+ORD-20250344,2025-04-07,All-Weather Running Jacket,Apparel,1,116.1,116.1,64.0,52.1,North,Lucknow,Debit Card
+ORD-20250345,2025-04-07,Espresso Coffee Maker,Home & Kitchen,1,206.1,206.1,136.12,69.98,Central,Raipur,Credit Card
+ORD-20250346,2025-04-07,4K Ultra HD Monitor,Electronics,2,349.0,698.0,526.38,171.62,East,Patna,UPI
+ORD-20250347,2025-04-08,Standing Desk Converter,Office Supplies,3,166.5,499.5,348.96,150.54,West,Pune,UPI
+ORD-20250348,2025-04-08,Espresso Coffee Maker,Home & Kitchen,2,217.55,435.1,255.58,179.52,West,Mumbai,Credit Card
+ORD-20250349,2025-04-09,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,171.51,93.49,South,Hyderabad,Net Banking
+ORD-20250350,2025-04-09,4K Ultra HD Monitor,Electronics,1,349.0,349.0,275.55,73.45,West,Surat,Credit Card
+ORD-20250351,2025-04-09,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,111.78,67.72,Central,Indore,UPI
+ORD-20250352,2025-04-10,Trail Running Shoes,Apparel,5,118.0,590.0,321.5,268.5,North,Jaipur,UPI
+ORD-20250353,2025-04-11,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,19.46,34.54,South,Chennai,Credit Card
+ORD-20250354,2025-04-12,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,138.03,90.97,West,Mumbai,Debit Card
+ORD-20250355,2025-04-12,All-Weather Running Jacket,Apparel,1,122.55,122.55,68.28,54.27,South,Kochi,Credit Card
+ORD-20250356,2025-04-12,LED Desk Lamp,Office Supplies,5,39.99,199.95,91.35,108.6,Central,Bhopal,Net Banking
+ORD-20250357,2025-04-12,Noise-Canceling Headphones,Electronics,2,149.99,299.98,185.1,114.88,South,Chennai,Credit Card
+ORD-20250358,2025-04-13,Noise-Canceling Headphones,Electronics,2,142.49,284.98,188.14,96.84,West,Surat,UPI
+ORD-20250359,2025-04-13,Leather Everyday Tote,Apparel,1,125.1,125.1,67.67,57.43,South,Chennai,UPI
+ORD-20250360,2025-04-13,HEPA Air Purifier,Home & Kitchen,2,151.05,302.1,208.14,93.96,Central,Indore,UPI
+ORD-20250361,2025-04-13,Air Fryer Pro 5L,Home & Kitchen,2,119.99,239.98,134.46,105.52,South,Hyderabad,Debit Card
+ORD-20250362,2025-04-14,All-Weather Running Jacket,Apparel,2,129.0,258.0,127.06,130.94,West,Ahmedabad,UPI
+ORD-20250363,2025-04-14,Organic Hair Care Kit,Health & Beauty,3,54.0,162.0,64.26,97.74,North,Jaipur,Debit Card
+ORD-20250364,2025-04-14,Trail Running Shoes,Apparel,1,112.1,112.1,68.59,43.51,West,Surat,UPI
+ORD-20250365,2025-04-14,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,75.94,72.06,South,Hyderabad,Debit Card
+ORD-20250366,2025-04-15,Standing Desk Converter,Office Supplies,1,175.75,175.75,117.95,57.8,South,Hyderabad,Cash on Delivery
+ORD-20250367,2025-04-15,Espresso Coffee Maker,Home & Kitchen,3,206.1,618.3,408.99,209.31,South,Kochi,UPI
+ORD-20250368,2025-04-15,Smart Fitness Watch,Electronics,1,179.1,179.1,135.74,43.36,North,Lucknow,UPI
+ORD-20250369,2025-04-16,Leather Everyday Tote,Apparel,1,139.0,139.0,64.85,74.15,North,Chandigarh,UPI
+ORD-20250370,2025-04-16,Trail Running Shoes,Apparel,1,118.0,118.0,65.89,52.11,North,New Delhi,Debit Card
+ORD-20250371,2025-04-16,Air Fryer Pro 5L,Home & Kitchen,1,113.99,113.99,65.46,48.53,North,New Delhi,Net Banking
+ORD-20250372,2025-04-16,Air Fryer Pro 5L,Home & Kitchen,3,113.99,341.97,188.46,153.51,West,Ahmedabad,UPI
+ORD-20250373,2025-04-17,HEPA Air Purifier,Home & Kitchen,5,159.0,795.0,482.45,312.55,East,Bhubaneswar,UPI
+ORD-20250374,2025-04-17,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.69,26.31,East,Bhubaneswar,UPI
+ORD-20250375,2025-04-18,LED Desk Lamp,Office Supplies,2,35.99,71.98,35.26,36.72,South,Hyderabad,Net Banking
+ORD-20250376,2025-04-18,Standing Desk Converter,Office Supplies,5,166.5,832.5,581.6,250.9,East,Kolkata,UPI
+ORD-20250377,2025-04-18,Wireless Presentation Clicker,Office Supplies,1,26.55,26.55,12.85,13.7,North,New Delhi,UPI
+ORD-20250378,2025-04-18,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,67.1,52.89,West,Pune,Debit Card
+ORD-20250379,2025-04-18,USB-C Multiport Hub,Electronics,2,45.0,90.0,44.78,45.22,West,Ahmedabad,Net Banking
+ORD-20250380,2025-04-19,Classic Cotton Chino Pants,Apparel,1,58.05,58.05,28.96,29.09,South,Kochi,Credit Card
+ORD-20250381,2025-04-19,Ergonomic Office Chair,Office Supplies,1,238.5,238.5,174.47,64.03,North,Chandigarh,Cash on Delivery
+ORD-20250382,2025-04-19,4K Ultra HD Monitor,Electronics,3,349.0,1047.0,845.01,201.99,West,Surat,Credit Card
+ORD-20250383,2025-04-19,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,128.97,100.03,Central,Raipur,Credit Card
+ORD-20250384,2025-04-20,Noise-Canceling Headphones,Electronics,1,149.99,149.99,90.53,59.46,South,Bengaluru,UPI
+ORD-20250385,2025-04-20,Standing Desk Converter,Office Supplies,3,175.75,527.25,341.97,185.28,South,Chennai,Credit Card
+ORD-20250386,2025-04-20,Ceramic Dinnerware Set,Home & Kitchen,4,66.6,266.4,150.16,116.24,West,Pune,UPI
+ORD-20250387,2025-04-21,USB-C Multiport Hub,Electronics,2,40.5,81.0,43.52,37.48,East,Kolkata,Debit Card
+ORD-20250388,2025-04-21,Merino Wool Sweater,Apparel,1,95.0,95.0,46.35,48.65,South,Bengaluru,UPI
+ORD-20250389,2025-04-21,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,174.72,90.28,North,Chandigarh,UPI
+ORD-20250390,2025-04-22,Trail Running Shoes,Apparel,1,112.1,112.1,68.32,43.78,North,Chandigarh,Credit Card
+ORD-20250391,2025-04-23,Merino Wool Sweater,Apparel,1,90.25,90.25,43.07,47.18,North,Chandigarh,Credit Card
+ORD-20250392,2025-04-23,Vitamin C Brightening Serum,Health & Beauty,1,34.2,34.2,11.48,22.72,West,Mumbai,Credit Card
+ORD-20250393,2025-04-23,Standing Desk Converter,Office Supplies,1,185.0,185.0,117.06,67.94,North,New Delhi,Net Banking
+ORD-20250394,2025-04-23,Portable SSD 1TB,Electronics,2,115.0,230.0,166.62,63.38,West,Surat,Credit Card
+ORD-20250395,2025-04-23,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,108.52,70.98,West,Surat,Credit Card
+ORD-20250396,2025-04-24,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,19.32,28.68,West,Pune,UPI
+ORD-20250397,2025-04-24,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,66.51,53.48,North,Lucknow,UPI
+ORD-20250398,2025-04-25,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,98.72,60.28,Central,Bhopal,UPI
+ORD-20250399,2025-04-25,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,108.78,70.72,North,Lucknow,Debit Card
+ORD-20250400,2025-04-25,LED Desk Lamp,Office Supplies,1,35.99,35.99,16.51,19.48,North,Chandigarh,UPI
+ORD-20250401,2025-04-25,Classic Cotton Chino Pants,Apparel,1,58.05,58.05,29.31,28.74,South,Hyderabad,Credit Card
+ORD-20250402,2025-04-26,4K Ultra HD Monitor,Electronics,2,331.55,663.1,541.88,121.22,South,Chennai,Net Banking
+ORD-20250403,2025-04-26,Smart Fitness Watch,Electronics,5,189.05,945.25,671.9,273.35,East,Guwahati,Debit Card
+ORD-20250404,2025-04-27,Trail Running Shoes,Apparel,4,118.0,472.0,263.6,208.4,South,Kochi,UPI
+ORD-20250405,2025-04-27,Merino Wool Sweater,Apparel,1,85.5,85.5,45.52,39.98,East,Guwahati,Credit Card
+ORD-20250406,2025-04-28,Organic Hair Care Kit,Health & Beauty,2,54.0,108.0,44.94,63.06,East,Patna,UPI
+ORD-20250407,2025-04-28,Merino Wool Sweater,Apparel,1,95.0,95.0,46.41,48.59,West,Pune,Debit Card
+ORD-20250408,2025-04-28,Classic Cotton Chino Pants,Apparel,1,61.27,61.27,27.82,33.45,East,Bhubaneswar,UPI
+ORD-20250409,2025-04-28,Noise-Canceling Headphones,Electronics,2,149.99,299.98,181.5,118.48,East,Guwahati,Credit Card
+ORD-20250410,2025-04-30,Air Fryer Pro 5L,Home & Kitchen,1,107.99,107.99,64.44,43.55,South,Bengaluru,UPI
+ORD-20250411,2025-04-30,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,36.01,37.99,Central,Bhopal,Cash on Delivery
+ORD-20250412,2025-04-30,Smart Fitness Watch,Electronics,1,199.0,199.0,128.34,70.66,North,Chandigarh,Debit Card
+ORD-20250413,2025-04-30,Trail Running Shoes,Apparel,1,118.0,118.0,67.23,50.77,South,Hyderabad,Cash on Delivery
+ORD-20250414,2025-04-30,Aromatherapy Diffuser,Health & Beauty,2,42.0,84.0,35.08,48.92,West,Ahmedabad,Debit Card
+ORD-20250415,2025-05-01,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,19.58,28.42,North,Chandigarh,Cash on Delivery
+ORD-20250416,2025-05-01,Trail Running Shoes,Apparel,1,118.0,118.0,69.11,48.89,Central,Bhopal,Credit Card
+ORD-20250417,2025-05-02,Aromatherapy Diffuser,Health & Beauty,2,42.0,84.0,32.2,51.8,West,Mumbai,Credit Card
+ORD-20250418,2025-05-02,Noise-Canceling Headphones,Electronics,2,149.99,299.98,188.66,111.32,South,Hyderabad,UPI
+ORD-20250419,2025-05-03,Noise-Canceling Headphones,Electronics,1,149.99,149.99,90.35,59.64,West,Ahmedabad,Credit Card
+ORD-20250420,2025-05-03,Smart Fitness Watch,Electronics,2,199.0,398.0,265.78,132.22,Central,Bhopal,Debit Card
+ORD-20250421,2025-05-03,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,16.96,25.04,North,Jaipur,UPI
+ORD-20250422,2025-05-04,HEPA Air Purifier,Home & Kitchen,1,143.1,143.1,101.94,41.16,East,Bhubaneswar,Debit Card
+ORD-20250423,2025-05-04,HEPA Air Purifier,Home & Kitchen,1,151.05,151.05,95.7,55.35,South,Chennai,Credit Card
+ORD-20250424,2025-05-04,LED Desk Lamp,Office Supplies,4,39.99,159.96,71.56,88.4,West,Pune,UPI
+ORD-20250425,2025-05-04,Leather Everyday Tote,Apparel,1,139.0,139.0,66.36,72.64,West,Ahmedabad,Credit Card
+ORD-20250426,2025-05-05,All-Weather Running Jacket,Apparel,1,122.55,122.55,67.2,55.35,South,Kochi,Debit Card
+ORD-20250427,2025-05-05,4K Ultra HD Monitor,Electronics,4,331.55,1326.2,1089.56,236.64,South,Hyderabad,Credit Card
+ORD-20250428,2025-05-05,All-Weather Running Jacket,Apparel,1,129.0,129.0,64.07,64.93,West,Pune,UPI
+ORD-20250429,2025-05-05,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,174.44,77.31,West,Ahmedabad,Credit Card
+ORD-20250430,2025-05-05,All-Weather Running Jacket,Apparel,1,129.0,129.0,67.15,61.85,West,Pune,Cash on Delivery
+ORD-20250431,2025-05-05,LED Desk Lamp,Office Supplies,1,39.99,39.99,17.01,22.98,South,Hyderabad,UPI
+ORD-20250432,2025-05-06,Ergonomic Office Chair,Office Supplies,1,238.5,238.5,163.56,74.94,Central,Bhopal,UPI
+ORD-20250433,2025-05-06,Portable SSD 1TB,Electronics,4,115.0,460.0,327.16,132.84,West,Pune,Net Banking
+ORD-20250434,2025-05-07,All-Weather Running Jacket,Apparel,1,129.0,129.0,69.46,59.54,North,Jaipur,Cash on Delivery
+ORD-20250435,2025-05-07,Mechanical Wireless Keyboard,Electronics,4,80.55,322.2,191.64,130.56,North,Lucknow,UPI
+ORD-20250436,2025-05-07,Merino Wool Sweater,Apparel,4,90.25,361.0,177.52,183.48,West,Ahmedabad,UPI
+ORD-20250437,2025-05-07,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.35,26.65,East,Guwahati,UPI
+ORD-20250438,2025-05-07,All-Weather Running Jacket,Apparel,2,129.0,258.0,136.42,121.58,East,Bhubaneswar,UPI
+ORD-20250439,2025-05-08,All-Weather Running Jacket,Apparel,1,116.1,116.1,65.59,50.51,East,Bhubaneswar,UPI
+ORD-20250440,2025-05-08,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,37.2,36.8,South,Chennai,UPI
+ORD-20250441,2025-05-09,Standing Desk Converter,Office Supplies,3,185.0,555.0,333.42,221.58,Central,Bhopal,UPI
+ORD-20250442,2025-05-09,Portable SSD 1TB,Electronics,2,115.0,230.0,165.22,64.78,East,Patna,UPI
+ORD-20250443,2025-05-09,Leather Everyday Tote,Apparel,1,139.0,139.0,64.24,74.76,West,Mumbai,UPI
+ORD-20250444,2025-05-10,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,127.23,101.77,North,Jaipur,Credit Card
+ORD-20250445,2025-05-10,Trail Running Shoes,Apparel,2,118.0,236.0,127.6,108.4,East,Bhubaneswar,Credit Card
+ORD-20250446,2025-05-10,Portable SSD 1TB,Electronics,1,103.5,103.5,84.59,18.91,Central,Raipur,Cash on Delivery
+ORD-20250447,2025-05-10,Classic Cotton Chino Pants,Apparel,1,61.27,61.27,29.39,31.88,Central,Bhopal,Credit Card
+ORD-20250448,2025-05-11,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,15.87,26.13,South,Chennai,Credit Card
+ORD-20250449,2025-05-11,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,16.79,25.21,North,New Delhi,Credit Card
+ORD-20250450,2025-05-12,HEPA Air Purifier,Home & Kitchen,1,151.05,151.05,100.38,50.67,North,Lucknow,Credit Card
+ORD-20250451,2025-05-12,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.6,15.4,West,Surat,Credit Card
+ORD-20250452,2025-05-12,Merino Wool Sweater,Apparel,1,95.0,95.0,42.19,52.81,West,Pune,Credit Card
+ORD-20250453,2025-05-12,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,104.85,54.15,Central,Raipur,UPI
+ORD-20250454,2025-05-12,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,20.21,31.09,North,New Delhi,Credit Card
+ORD-20250455,2025-05-12,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.43,26.57,South,Chennai,Net Banking
+ORD-20250456,2025-05-12,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,104.3,75.2,West,Mumbai,Credit Card
+ORD-20250457,2025-05-13,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,195.84,122.16,North,New Delhi,Credit Card
+ORD-20250458,2025-05-13,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,16.17,25.83,West,Ahmedabad,Credit Card
+ORD-20250459,2025-05-13,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,104.4,66.13,West,Pune,Debit Card
+ORD-20250460,2025-05-13,Electric Sonic Toothbrush,Health & Beauty,2,79.0,158.0,75.8,82.2,West,Surat,Net Banking
+ORD-20250461,2025-05-14,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,37.62,36.38,South,Kochi,UPI
+ORD-20250462,2025-05-14,USB-C Multiport Hub,Electronics,3,42.75,128.25,63.81,64.44,East,Bhubaneswar,UPI
+ORD-20250463,2025-05-15,Standing Desk Converter,Office Supplies,1,175.75,175.75,117.56,58.19,West,Ahmedabad,Credit Card
+ORD-20250464,2025-05-15,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,135.81,93.19,Central,Indore,Debit Card
+ORD-20250465,2025-05-16,Smart Fitness Watch,Electronics,1,199.0,199.0,135.26,63.74,East,Kolkata,Cash on Delivery
+ORD-20250466,2025-05-16,Air Fryer Pro 5L,Home & Kitchen,2,119.99,239.98,136.32,103.66,South,Chennai,Credit Card
+ORD-20250467,2025-05-16,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,174.2,90.8,West,Ahmedabad,Net Banking
+ORD-20250468,2025-05-16,All-Weather Running Jacket,Apparel,1,116.1,116.1,66.93,49.17,West,Mumbai,Credit Card
+ORD-20250469,2025-05-17,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,50.03,39.47,South,Bengaluru,UPI
+ORD-20250470,2025-05-17,USB-C Multiport Hub,Electronics,1,45.0,45.0,22.22,22.78,West,Pune,UPI
+ORD-20250471,2025-05-17,Electric Sonic Toothbrush,Health & Beauty,1,71.1,71.1,37.68,33.42,North,Jaipur,Credit Card
+ORD-20250472,2025-05-17,Smart Fitness Watch,Electronics,2,189.05,378.1,255.2,122.9,North,Lucknow,UPI
+ORD-20250473,2025-05-18,Portable SSD 1TB,Electronics,2,115.0,230.0,172.78,57.22,East,Bhubaneswar,Debit Card
+ORD-20250474,2025-05-18,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,67.73,52.26,North,Jaipur,Debit Card
+ORD-20250475,2025-05-18,4K Ultra HD Monitor,Electronics,3,331.55,994.65,817.83,176.82,West,Ahmedabad,Debit Card
+ORD-20250476,2025-05-18,Trail Running Shoes,Apparel,2,112.1,224.2,128.88,95.32,South,Hyderabad,Net Banking
+ORD-20250477,2025-05-18,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,22.52,31.48,East,Patna,UPI
+ORD-20250478,2025-05-18,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,37.22,41.78,West,Surat,Debit Card
+ORD-20250479,2025-05-18,Standing Desk Converter,Office Supplies,2,166.5,333.0,228.52,104.48,West,Mumbai,UPI
+ORD-20250480,2025-05-18,Standing Desk Converter,Office Supplies,1,185.0,185.0,116.8,68.2,South,Bengaluru,Debit Card
+ORD-20250481,2025-05-19,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.45,15.55,West,Ahmedabad,Credit Card
+ORD-20250482,2025-05-19,Ergonomic Office Chair,Office Supplies,2,265.0,530.0,337.14,192.86,West,Mumbai,Credit Card
+ORD-20250483,2025-05-19,Standing Desk Converter,Office Supplies,1,185.0,185.0,112.56,72.44,South,Bengaluru,Net Banking
+ORD-20250484,2025-05-19,Noise-Canceling Headphones,Electronics,1,149.99,149.99,90.36,59.63,West,Mumbai,Credit Card
+ORD-20250485,2025-05-19,LED Desk Lamp,Office Supplies,1,35.99,35.99,17.93,18.06,North,Jaipur,UPI
+ORD-20250486,2025-05-19,Noise-Canceling Headphones,Electronics,1,149.99,149.99,97.15,52.84,South,Hyderabad,Cash on Delivery
+ORD-20250487,2025-05-19,Espresso Coffee Maker,Home & Kitchen,2,229.0,458.0,267.16,190.84,South,Hyderabad,Debit Card
+ORD-20250488,2025-05-20,Organic Hair Care Kit,Health & Beauty,2,51.3,102.6,39.7,62.9,South,Kochi,UPI
+ORD-20250489,2025-05-20,Standing Desk Converter,Office Supplies,2,166.5,333.0,216.92,116.08,North,New Delhi,UPI
+ORD-20250490,2025-05-20,4K Ultra HD Monitor,Electronics,2,349.0,698.0,546.64,151.36,East,Kolkata,Credit Card
+ORD-20250491,2025-05-20,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,22.31,31.69,North,Lucknow,Credit Card
+ORD-20250492,2025-05-20,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,49.84,39.66,South,Kochi,Debit Card
+ORD-20250493,2025-05-20,Portable SSD 1TB,Electronics,1,115.0,115.0,84.75,30.25,North,Lucknow,UPI
+ORD-20250494,2025-05-21,All-Weather Running Jacket,Apparel,1,129.0,129.0,66.31,62.69,North,Chandigarh,Debit Card
+ORD-20250495,2025-05-21,Stainless Steel Cookware Set,Home & Kitchen,5,179.5,897.5,548.45,349.05,North,Chandigarh,UPI
+ORD-20250496,2025-05-21,Noise-Canceling Headphones,Electronics,1,149.99,149.99,96.35,53.64,South,Bengaluru,Credit Card
+ORD-20250497,2025-05-22,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,22.6,31.4,North,Chandigarh,Debit Card
+ORD-20250498,2025-05-22,Classic Cotton Chino Pants,Apparel,1,61.27,61.27,28.58,32.69,East,Kolkata,UPI
+ORD-20250499,2025-05-22,Premium Hardcover Notebook Pack,Office Supplies,2,22.8,45.6,19.18,26.42,West,Pune,Debit Card
+ORD-20250500,2025-05-23,Standing Desk Converter,Office Supplies,3,185.0,555.0,322.59,232.41,North,Chandigarh,Debit Card
+ORD-20250501,2025-05-23,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,128.52,100.48,South,Bengaluru,Credit Card
+ORD-20250502,2025-05-23,Vitamin C Brightening Serum,Health & Beauty,1,34.2,34.2,13.2,21.0,West,Mumbai,Cash on Delivery
+ORD-20250503,2025-05-23,Classic Cotton Chino Pants,Apparel,1,58.05,58.05,30.25,27.8,South,Hyderabad,UPI
+ORD-20250504,2025-05-24,Standing Desk Converter,Office Supplies,2,185.0,370.0,231.4,138.6,Central,Raipur,UPI
+ORD-20250505,2025-05-24,USB-C Multiport Hub,Electronics,3,40.5,121.5,62.46,59.04,North,Jaipur,Net Banking
+ORD-20250506,2025-05-24,HEPA Air Purifier,Home & Kitchen,2,143.1,286.2,190.94,95.26,West,Pune,UPI
+ORD-20250507,2025-05-25,Leather Everyday Tote,Apparel,3,139.0,417.0,195.72,221.28,East,Guwahati,Cash on Delivery
+ORD-20250508,2025-05-25,Portable SSD 1TB,Electronics,1,103.5,103.5,82.1,21.4,North,Jaipur,UPI
+ORD-20250509,2025-05-25,Standing Desk Converter,Office Supplies,1,166.5,166.5,112.24,54.26,South,Kochi,Debit Card
+ORD-20250510,2025-05-26,LED Desk Lamp,Office Supplies,2,35.99,71.98,37.58,34.4,West,Pune,Credit Card
+ORD-20250511,2025-05-26,Portable SSD 1TB,Electronics,1,115.0,115.0,84.03,30.97,Central,Bhopal,UPI
+ORD-20250512,2025-05-27,Premium Hardcover Notebook Pack,Office Supplies,1,21.6,21.6,9.58,12.02,North,Lucknow,UPI
+ORD-20250513,2025-05-27,Ergonomic Office Chair,Office Supplies,2,238.5,477.0,350.44,126.56,West,Ahmedabad,UPI
+ORD-20250514,2025-05-27,Trail Running Shoes,Apparel,1,118.0,118.0,63.97,54.03,South,Hyderabad,Credit Card
+ORD-20250515,2025-05-27,Noise-Canceling Headphones,Electronics,3,142.49,427.47,290.34,137.13,North,Jaipur,Credit Card
+ORD-20250516,2025-05-28,Aromatherapy Diffuser,Health & Beauty,3,37.8,113.4,47.16,66.24,North,Chandigarh,Credit Card
+ORD-20250517,2025-05-28,Leather Everyday Tote,Apparel,2,139.0,278.0,130.0,148.0,North,Jaipur,Credit Card
+ORD-20250518,2025-05-28,Wireless Presentation Clicker,Office Supplies,4,29.5,118.0,51.44,66.56,East,Patna,UPI
+ORD-20250519,2025-05-28,Ergonomic Office Chair,Office Supplies,1,238.5,238.5,162.74,75.76,South,Hyderabad,Net Banking
+ORD-20250520,2025-05-28,4K Ultra HD Monitor,Electronics,4,349.0,1396.0,1073.28,322.72,West,Ahmedabad,Debit Card
+ORD-20250521,2025-05-29,All-Weather Running Jacket,Apparel,1,129.0,129.0,67.02,61.98,Central,Raipur,Credit Card
+ORD-20250522,2025-05-29,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,27.66,36.84,West,Pune,Credit Card
+ORD-20250523,2025-05-29,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.4,26.6,South,Bengaluru,Debit Card
+ORD-20250524,2025-05-29,Smart Fitness Watch,Electronics,3,189.05,567.15,377.04,190.11,West,Mumbai,UPI
+ORD-20250525,2025-05-30,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,67.26,52.73,Central,Nagpur,Credit Card
+ORD-20250526,2025-05-30,Air Fryer Pro 5L,Home & Kitchen,1,107.99,107.99,62.64,45.35,South,Hyderabad,UPI
+ORD-20250527,2025-05-30,Espresso Coffee Maker,Home & Kitchen,1,217.55,217.55,131.98,85.57,North,Chandigarh,Credit Card
+ORD-20250528,2025-05-30,Classic Cotton Chino Pants,Apparel,2,58.05,116.1,59.96,56.14,North,Lucknow,Credit Card
+ORD-20250529,2025-06-01,Leather Everyday Tote,Apparel,1,139.0,139.0,71.61,67.39,West,Pune,Credit Card
+ORD-20250530,2025-06-02,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.71,25.29,North,Chandigarh,Credit Card
+ORD-20250531,2025-06-03,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,15.58,24.32,North,Jaipur,UPI
+ORD-20250532,2025-06-03,Standing Desk Converter,Office Supplies,2,175.75,351.5,219.68,131.82,South,Bengaluru,UPI
+ORD-20250533,2025-06-04,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.96,23.03,North,Lucknow,Net Banking
+ORD-20250534,2025-06-04,Air Fryer Pro 5L,Home & Kitchen,1,107.99,107.99,65.34,42.65,South,Kochi,Net Banking
+ORD-20250535,2025-06-04,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,36.12,37.88,North,Chandigarh,Net Banking
+ORD-20250536,2025-06-04,Air Fryer Pro 5L,Home & Kitchen,1,113.99,113.99,64.49,49.5,West,Surat,UPI
+ORD-20250537,2025-06-04,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,67.26,52.73,Central,Nagpur,Debit Card
+ORD-20250538,2025-06-05,Merino Wool Sweater,Apparel,1,95.0,95.0,41.7,53.3,South,Hyderabad,Credit Card
+ORD-20250539,2025-06-06,All-Weather Running Jacket,Apparel,1,116.1,116.1,65.13,50.97,West,Mumbai,Credit Card
+ORD-20250540,2025-06-06,Organic Hair Care Kit,Health & Beauty,1,48.6,48.6,21.57,27.03,Central,Bhopal,Credit Card
+ORD-20250541,2025-06-06,Mechanical Wireless Keyboard,Electronics,1,80.55,80.55,50.02,30.53,North,Lucknow,Debit Card
+ORD-20250542,2025-06-06,Standing Desk Converter,Office Supplies,1,185.0,185.0,116.5,68.5,Central,Nagpur,UPI
+ORD-20250543,2025-06-06,Electric Sonic Toothbrush,Health & Beauty,2,75.05,150.1,71.8,78.3,East,Patna,Debit Card
+ORD-20250544,2025-06-07,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,65.04,54.95,West,Mumbai,Net Banking
+ORD-20250545,2025-06-07,Portable SSD 1TB,Electronics,1,103.5,103.5,83.52,19.98,West,Surat,UPI
+ORD-20250546,2025-06-08,Ergonomic Office Chair,Office Supplies,2,265.0,530.0,323.9,206.1,West,Surat,UPI
+ORD-20250547,2025-06-08,Leather Everyday Tote,Apparel,1,139.0,139.0,67.25,71.75,West,Surat,Debit Card
+ORD-20250548,2025-06-08,Smart Fitness Watch,Electronics,1,199.0,199.0,131.53,67.47,East,Bhubaneswar,Credit Card
+ORD-20250549,2025-06-08,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.27,17.23,West,Ahmedabad,Credit Card
+ORD-20250550,2025-06-08,Leather Everyday Tote,Apparel,1,132.05,132.05,70.39,61.66,East,Kolkata,Debit Card
+ORD-20250551,2025-06-09,Noise-Canceling Headphones,Electronics,2,149.99,299.98,189.26,110.72,North,Lucknow,Debit Card
+ORD-20250552,2025-06-09,LED Desk Lamp,Office Supplies,2,37.99,75.98,35.1,40.88,West,Pune,Credit Card
+ORD-20250553,2025-06-09,Noise-Canceling Headphones,Electronics,3,142.49,427.47,269.31,158.16,West,Surat,Credit Card
+ORD-20250554,2025-06-09,4K Ultra HD Monitor,Electronics,1,349.0,349.0,269.19,79.81,West,Surat,Cash on Delivery
+ORD-20250555,2025-06-09,Portable SSD 1TB,Electronics,2,115.0,230.0,167.22,62.78,North,Chandigarh,Credit Card
+ORD-20250556,2025-06-09,All-Weather Running Jacket,Apparel,1,129.0,129.0,67.69,61.31,South,Hyderabad,Debit Card
+ORD-20250557,2025-06-09,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,78.36,69.64,North,New Delhi,Debit Card
+ORD-20250558,2025-06-10,Espresso Coffee Maker,Home & Kitchen,2,229.0,458.0,272.64,185.36,North,New Delhi,UPI
+ORD-20250559,2025-06-10,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.75,24.25,North,Jaipur,Net Banking
+ORD-20250560,2025-06-11,Ceramic Dinnerware Set,Home & Kitchen,2,66.6,133.2,70.26,62.94,West,Mumbai,Credit Card
+ORD-20250561,2025-06-11,All-Weather Running Jacket,Apparel,2,122.55,245.1,137.0,108.1,Central,Nagpur,Debit Card
+ORD-20250562,2025-06-11,Merino Wool Sweater,Apparel,3,95.0,285.0,133.56,151.44,East,Patna,Credit Card
+ORD-20250563,2025-06-11,Vitamin C Brightening Serum,Health & Beauty,2,38.0,76.0,22.96,53.04,North,New Delhi,UPI
+ORD-20250564,2025-06-11,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,20.73,33.27,South,Bengaluru,Cash on Delivery
+ORD-20250565,2025-06-11,Merino Wool Sweater,Apparel,2,85.5,171.0,89.68,81.32,West,Surat,Credit Card
+ORD-20250566,2025-06-12,Vitamin C Brightening Serum,Health & Beauty,5,36.1,180.5,64.95,115.55,West,Mumbai,Debit Card
+ORD-20250567,2025-06-12,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,28.2,36.3,North,Chandigarh,UPI
+ORD-20250568,2025-06-13,LED Desk Lamp,Office Supplies,1,37.99,37.99,18.65,19.34,South,Hyderabad,Net Banking
+ORD-20250569,2025-06-13,Standing Desk Converter,Office Supplies,2,185.0,370.0,233.46,136.54,West,Pune,Credit Card
+ORD-20250570,2025-06-14,Smart Fitness Watch,Electronics,1,199.0,199.0,129.26,69.74,West,Pune,Debit Card
+ORD-20250571,2025-06-14,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,21.67,32.33,North,Lucknow,Credit Card
+ORD-20250572,2025-06-14,Portable SSD 1TB,Electronics,1,115.0,115.0,81.92,33.08,West,Mumbai,Cash on Delivery
+ORD-20250573,2025-06-15,All-Weather Running Jacket,Apparel,1,116.1,116.1,64.32,51.78,West,Mumbai,Debit Card
+ORD-20250574,2025-06-15,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.97,26.03,East,Kolkata,Net Banking
+ORD-20250575,2025-06-15,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,47.38,42.12,South,Kochi,UPI
+ORD-20250576,2025-06-16,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,36.7,42.3,East,Kolkata,UPI
+ORD-20250577,2025-06-16,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,35.48,31.12,West,Surat,Credit Card
+ORD-20250578,2025-06-16,Noise-Canceling Headphones,Electronics,1,149.99,149.99,89.5,60.49,North,Jaipur,Credit Card
+ORD-20250579,2025-06-17,Leather Everyday Tote,Apparel,4,125.1,500.4,257.32,243.08,South,Chennai,Cash on Delivery
+ORD-20250580,2025-06-17,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,28.84,35.66,East,Bhubaneswar,Debit Card
+ORD-20250581,2025-06-17,Noise-Canceling Headphones,Electronics,1,149.99,149.99,95.04,54.95,East,Bhubaneswar,Debit Card
+ORD-20250582,2025-06-17,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,37.11,36.89,South,Chennai,Cash on Delivery
+ORD-20250583,2025-06-17,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,20.65,33.35,North,Lucknow,Credit Card
+ORD-20250584,2025-06-17,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,63.69,56.3,East,Bhubaneswar,Credit Card
+ORD-20250585,2025-06-17,Espresso Coffee Maker,Home & Kitchen,3,217.55,652.65,401.22,251.43,North,Lucknow,UPI
+ORD-20250586,2025-06-17,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,107.13,72.37,South,Hyderabad,Credit Card
+ORD-20250587,2025-06-17,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,20.53,30.77,East,Bhubaneswar,UPI
+ORD-20250588,2025-06-17,Espresso Coffee Maker,Home & Kitchen,1,217.55,217.55,138.54,79.01,West,Pune,Credit Card
+ORD-20250589,2025-06-18,Electric Sonic Toothbrush,Health & Beauty,2,71.1,142.2,75.98,66.22,North,Chandigarh,UPI
+ORD-20250590,2025-06-18,USB-C Multiport Hub,Electronics,1,45.0,45.0,22.35,22.65,West,Mumbai,Credit Card
+ORD-20250591,2025-06-18,Portable SSD 1TB,Electronics,1,115.0,115.0,85.91,29.09,East,Guwahati,Credit Card
+ORD-20250592,2025-06-19,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,49.13,40.37,Central,Nagpur,UPI
+ORD-20250593,2025-06-19,Ergonomic Office Chair,Office Supplies,5,265.0,1325.0,813.45,511.55,Central,Indore,UPI
+ORD-20250594,2025-06-19,Standing Desk Converter,Office Supplies,1,185.0,185.0,112.17,72.83,West,Surat,Debit Card
+ORD-20250595,2025-06-19,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,50.35,39.15,South,Chennai,Credit Card
+ORD-20250596,2025-06-19,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,35.11,38.89,West,Pune,Credit Card
+ORD-20250597,2025-06-19,Classic Cotton Chino Pants,Apparel,2,64.5,129.0,56.56,72.44,Central,Raipur,UPI
+ORD-20250598,2025-06-20,Electric Sonic Toothbrush,Health & Beauty,3,79.0,237.0,108.81,128.19,South,Kochi,Credit Card
+ORD-20250599,2025-06-20,USB-C Multiport Hub,Electronics,1,42.75,42.75,20.3,22.45,West,Surat,UPI
+ORD-20250600,2025-06-20,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,16.75,25.25,East,Kolkata,Debit Card
+ORD-20250601,2025-06-20,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,11.59,17.91,West,Pune,Debit Card
+ORD-20250602,2025-06-21,Trail Running Shoes,Apparel,1,118.0,118.0,65.63,52.37,South,Chennai,UPI
+ORD-20250603,2025-06-21,Portable SSD 1TB,Electronics,1,109.25,109.25,88.14,21.11,West,Mumbai,Credit Card
+ORD-20250604,2025-06-22,Noise-Canceling Headphones,Electronics,1,142.49,142.49,93.47,49.02,South,Hyderabad,Credit Card
+ORD-20250605,2025-06-22,Ergonomic Office Chair,Office Supplies,2,251.75,503.5,336.38,167.12,West,Surat,UPI
+ORD-20250606,2025-06-22,Smart Fitness Watch,Electronics,3,179.1,537.3,397.38,139.92,West,Surat,Debit Card
+ORD-20250607,2025-06-23,Premium Hardcover Notebook Pack,Office Supplies,1,22.8,22.8,9.59,13.21,North,Chandigarh,Credit Card
+ORD-20250608,2025-06-23,Noise-Canceling Headphones,Electronics,3,134.99,404.97,276.96,128.01,West,Mumbai,UPI
+ORD-20250609,2025-06-23,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,127.84,101.16,South,Chennai,Debit Card
+ORD-20250610,2025-06-23,USB-C Multiport Hub,Electronics,2,45.0,90.0,44.86,45.14,North,New Delhi,Credit Card
+ORD-20250611,2025-06-23,USB-C Multiport Hub,Electronics,1,40.5,40.5,21.95,18.55,North,Jaipur,UPI
+ORD-20250612,2025-06-23,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,136.6,92.4,South,Kochi,Credit Card
+ORD-20250613,2025-06-23,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.29,17.21,South,Chennai,Credit Card
+ORD-20250614,2025-06-24,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,100.35,58.65,South,Hyderabad,Credit Card
+ORD-20250615,2025-06-24,Wireless Presentation Clicker,Office Supplies,1,28.02,28.02,12.15,15.87,North,Lucknow,UPI
+ORD-20250616,2025-06-24,Wireless Presentation Clicker,Office Supplies,3,29.5,88.5,39.0,49.5,North,Chandigarh,Debit Card
+ORD-20250617,2025-06-25,Vitamin C Brightening Serum,Health & Beauty,5,38.0,190.0,57.65,132.35,West,Pune,Credit Card
+ORD-20250618,2025-06-25,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,165.16,86.59,West,Ahmedabad,Net Banking
+ORD-20250619,2025-06-25,All-Weather Running Jacket,Apparel,1,122.55,122.55,64.15,58.4,North,Lucknow,Debit Card
+ORD-20250620,2025-06-26,Vitamin C Brightening Serum,Health & Beauty,3,34.2,102.6,33.9,68.7,South,Hyderabad,Credit Card
+ORD-20250621,2025-06-26,Leather Everyday Tote,Apparel,1,139.0,139.0,67.17,71.83,Central,Raipur,Debit Card
+ORD-20250622,2025-06-26,Stainless Steel Cookware Set,Home & Kitchen,2,179.5,359.0,224.46,134.54,West,Ahmedabad,UPI
+ORD-20250623,2025-06-26,Merino Wool Sweater,Apparel,1,95.0,95.0,45.86,49.14,West,Mumbai,Credit Card
+ORD-20250624,2025-06-26,Stainless Steel Cookware Set,Home & Kitchen,2,170.53,341.06,210.8,130.26,South,Chennai,UPI
+ORD-20250625,2025-06-27,Merino Wool Sweater,Apparel,1,90.25,90.25,44.45,45.8,North,Lucknow,Debit Card
+ORD-20250626,2025-06-27,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,38.59,28.01,North,Jaipur,UPI
+ORD-20250627,2025-06-27,Premium Hardcover Notebook Pack,Office Supplies,1,21.6,21.6,9.55,12.05,South,Chennai,Debit Card
+ORD-20250628,2025-06-27,Leather Everyday Tote,Apparel,1,132.05,132.05,70.13,61.92,North,Jaipur,Cash on Delivery
+ORD-20250629,2025-06-27,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.64,14.36,North,New Delhi,Debit Card
+ORD-20250630,2025-06-27,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,36.94,37.06,North,New Delhi,Credit Card
+ORD-20250631,2025-06-27,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,105.74,73.76,North,Jaipur,UPI
+ORD-20250632,2025-06-28,Premium Hardcover Notebook Pack,Office Supplies,1,21.6,21.6,9.66,11.94,South,Bengaluru,UPI
+ORD-20250633,2025-06-28,4K Ultra HD Monitor,Electronics,1,349.0,349.0,278.75,70.25,Central,Bhopal,Credit Card
+ORD-20250634,2025-06-29,Electric Sonic Toothbrush,Health & Beauty,1,75.05,75.05,36.22,38.83,West,Pune,UPI
+ORD-20250635,2025-06-29,LED Desk Lamp,Office Supplies,3,39.99,119.97,49.92,70.05,North,Chandigarh,Debit Card
+ORD-20250636,2025-06-29,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.53,26.47,North,Chandigarh,UPI
+ORD-20250637,2025-06-29,Organic Hair Care Kit,Health & Beauty,2,54.0,108.0,40.3,67.7,South,Chennai,Credit Card
+ORD-20250638,2025-06-30,Leather Everyday Tote,Apparel,1,125.1,125.1,70.4,54.7,South,Bengaluru,Debit Card
+ORD-20250639,2025-06-30,Trail Running Shoes,Apparel,1,118.0,118.0,66.3,51.7,North,Lucknow,Credit Card
+ORD-20250640,2025-07-01,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,28.97,35.53,South,Chennai,UPI
+ORD-20250641,2025-07-01,Wireless Presentation Clicker,Office Supplies,2,26.55,53.1,26.12,26.98,South,Chennai,UPI
+ORD-20250642,2025-07-01,Premium Hardcover Notebook Pack,Office Supplies,1,22.8,22.8,9.25,13.55,North,Chandigarh,Credit Card
+ORD-20250643,2025-07-02,Vitamin C Brightening Serum,Health & Beauty,1,34.2,34.2,12.22,21.98,South,Bengaluru,Net Banking
+ORD-20250644,2025-07-02,Smart Fitness Watch,Electronics,3,189.05,567.15,403.44,163.71,North,New Delhi,Credit Card
+ORD-20250645,2025-07-02,Smart Fitness Watch,Electronics,1,199.0,199.0,128.3,70.7,Central,Nagpur,Net Banking
+ORD-20250646,2025-07-02,Portable SSD 1TB,Electronics,5,103.5,517.5,416.05,101.45,West,Mumbai,UPI
+ORD-20250647,2025-07-02,Leather Everyday Tote,Apparel,2,139.0,278.0,132.46,145.54,South,Hyderabad,UPI
+ORD-20250648,2025-07-03,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.78,23.21,West,Mumbai,Credit Card
+ORD-20250649,2025-07-03,Portable SSD 1TB,Electronics,1,103.5,103.5,85.95,17.55,West,Pune,UPI
+ORD-20250650,2025-07-03,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,132.17,96.83,West,Pune,Cash on Delivery
+ORD-20250651,2025-07-03,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.62,15.38,West,Surat,Credit Card
+ORD-20250652,2025-07-03,All-Weather Running Jacket,Apparel,1,129.0,129.0,62.32,66.68,Central,Nagpur,UPI
+ORD-20250653,2025-07-04,Standing Desk Converter,Office Supplies,1,175.75,175.75,117.7,58.05,West,Surat,Debit Card
+ORD-20250654,2025-07-04,HEPA Air Purifier,Home & Kitchen,1,143.1,143.1,104.89,38.21,South,Chennai,Debit Card
+ORD-20250655,2025-07-04,Electric Sonic Toothbrush,Health & Beauty,2,75.05,150.1,77.7,72.4,South,Kochi,Credit Card
+ORD-20250656,2025-07-04,Air Fryer Pro 5L,Home & Kitchen,2,107.99,215.98,128.88,87.1,North,Jaipur,Credit Card
+ORD-20250657,2025-07-04,Wireless Presentation Clicker,Office Supplies,2,29.5,59.0,23.62,35.38,South,Kochi,Cash on Delivery
+ORD-20250658,2025-07-04,Classic Cotton Chino Pants,Apparel,4,64.5,258.0,117.68,140.32,South,Bengaluru,Credit Card
+ORD-20250659,2025-07-05,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,196.66,121.34,West,Pune,UPI
+ORD-20250660,2025-07-05,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.91,23.08,Central,Bhopal,Cash on Delivery
+ORD-20250661,2025-07-05,Smart Fitness Watch,Electronics,1,199.0,199.0,127.99,71.01,West,Pune,UPI
+ORD-20250662,2025-07-05,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.54,26.46,East,Kolkata,UPI
+ORD-20250663,2025-07-05,Noise-Canceling Headphones,Electronics,1,149.99,149.99,96.86,53.13,West,Pune,Net Banking
+ORD-20250664,2025-07-05,Trail Running Shoes,Apparel,3,112.1,336.3,193.5,142.8,South,Chennai,Credit Card
+ORD-20250665,2025-07-06,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,19.64,34.36,North,Chandigarh,UPI
+ORD-20250666,2025-07-07,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,112.99,66.51,Central,Indore,Credit Card
+ORD-20250667,2025-07-07,Vitamin C Brightening Serum,Health & Beauty,2,38.0,76.0,25.38,50.62,West,Pune,Credit Card
+ORD-20250668,2025-07-07,Classic Cotton Chino Pants,Apparel,2,58.05,116.1,59.02,57.08,East,Bhubaneswar,Credit Card
+ORD-20250669,2025-07-08,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,27.83,36.67,North,New Delhi,UPI
+ORD-20250670,2025-07-08,Standing Desk Converter,Office Supplies,1,185.0,185.0,107.34,77.66,South,Hyderabad,Credit Card
+ORD-20250671,2025-07-08,USB-C Multiport Hub,Electronics,1,40.5,40.5,21.68,18.82,East,Bhubaneswar,UPI
+ORD-20250672,2025-07-08,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.7,16.8,East,Patna,Cash on Delivery
+ORD-20250673,2025-07-09,Merino Wool Sweater,Apparel,1,95.0,95.0,45.14,49.86,South,Kochi,Credit Card
+ORD-20250674,2025-07-09,Espresso Coffee Maker,Home & Kitchen,1,206.1,206.1,128.29,77.81,North,New Delhi,Credit Card
+ORD-20250675,2025-07-09,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,103.1,58.45,West,Surat,Cash on Delivery
+ORD-20250676,2025-07-09,Espresso Coffee Maker,Home & Kitchen,1,217.55,217.55,132.12,85.43,West,Surat,Credit Card
+ORD-20250677,2025-07-09,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,103.42,76.08,South,Kochi,Credit Card
+ORD-20250678,2025-07-10,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,47.28,42.22,North,Chandigarh,Credit Card
+ORD-20250679,2025-07-10,Mechanical Wireless Keyboard,Electronics,2,89.5,179.0,102.92,76.08,West,Pune,Debit Card
+ORD-20250680,2025-07-11,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,96.43,62.57,West,Ahmedabad,UPI
+ORD-20250681,2025-07-11,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,130.15,98.85,West,Surat,Debit Card
+ORD-20250682,2025-07-11,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,163.29,101.71,East,Patna,UPI
+ORD-20250683,2025-07-11,Merino Wool Sweater,Apparel,1,95.0,95.0,45.43,49.57,South,Hyderabad,UPI
+ORD-20250684,2025-07-11,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.46,26.54,South,Chennai,UPI
+ORD-20250685,2025-07-12,HEPA Air Purifier,Home & Kitchen,3,159.0,477.0,296.76,180.24,North,Jaipur,Net Banking
+ORD-20250686,2025-07-12,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,112.61,66.89,East,Guwahati,Net Banking
+ORD-20250687,2025-07-12,Vitamin C Brightening Serum,Health & Beauty,1,34.2,34.2,12.74,21.46,South,Kochi,Credit Card
+ORD-20250688,2025-07-12,All-Weather Running Jacket,Apparel,4,129.0,516.0,257.04,258.96,Central,Nagpur,UPI
+ORD-20250689,2025-07-12,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.52,24.48,South,Kochi,UPI
+ORD-20250690,2025-07-13,Air Fryer Pro 5L,Home & Kitchen,1,113.99,113.99,67.41,46.58,South,Chennai,Debit Card
+ORD-20250691,2025-07-13,Organic Hair Care Kit,Health & Beauty,5,54.0,270.0,101.1,168.9,West,Surat,UPI
+ORD-20250692,2025-07-13,Mechanical Wireless Keyboard,Electronics,2,89.5,179.0,96.68,82.32,North,Jaipur,UPI
+ORD-20250693,2025-07-13,Noise-Canceling Headphones,Electronics,1,134.99,134.99,90.15,44.84,West,Pune,Credit Card
+ORD-20250694,2025-07-14,HEPA Air Purifier,Home & Kitchen,2,143.1,286.2,197.38,88.82,West,Pune,Credit Card
+ORD-20250695,2025-07-14,4K Ultra HD Monitor,Electronics,1,314.1,314.1,268.62,45.48,North,Lucknow,Net Banking
+ORD-20250696,2025-07-14,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.61,15.39,South,Bengaluru,Cash on Delivery
+ORD-20250697,2025-07-14,Leather Everyday Tote,Apparel,1,139.0,139.0,70.33,68.67,South,Chennai,Credit Card
+ORD-20250698,2025-07-14,Espresso Coffee Maker,Home & Kitchen,2,229.0,458.0,271.0,187.0,South,Chennai,Net Banking
+ORD-20250699,2025-07-15,Portable SSD 1TB,Electronics,1,115.0,115.0,81.94,33.06,East,Patna,Credit Card
+ORD-20250700,2025-07-15,Wireless Presentation Clicker,Office Supplies,2,29.5,59.0,25.66,33.34,South,Bengaluru,Credit Card
+ORD-20250701,2025-07-15,Ergonomic Office Chair,Office Supplies,2,238.5,477.0,344.22,132.78,South,Kochi,Cash on Delivery
+ORD-20250702,2025-07-15,Electric Sonic Toothbrush,Health & Beauty,1,75.05,75.05,36.48,38.57,East,Patna,Debit Card
+ORD-20250703,2025-07-15,Noise-Canceling Headphones,Electronics,1,149.99,149.99,96.6,53.39,East,Bhubaneswar,UPI
+ORD-20250704,2025-07-15,Aromatherapy Diffuser,Health & Beauty,2,42.0,84.0,32.68,51.32,North,Lucknow,Cash on Delivery
+ORD-20250705,2025-07-16,Trail Running Shoes,Apparel,1,118.0,118.0,67.14,50.86,South,Chennai,Debit Card
+ORD-20250706,2025-07-16,Espresso Coffee Maker,Home & Kitchen,2,229.0,458.0,257.92,200.08,South,Bengaluru,Debit Card
+ORD-20250707,2025-07-16,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.5,24.5,North,New Delhi,UPI
+ORD-20250708,2025-07-16,Smart Fitness Watch,Electronics,1,199.0,199.0,130.0,69.0,Central,Raipur,UPI
+ORD-20250709,2025-07-16,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,48.22,41.28,West,Pune,Credit Card
+ORD-20250710,2025-07-16,All-Weather Running Jacket,Apparel,1,129.0,129.0,64.89,64.11,North,Jaipur,UPI
+ORD-20250711,2025-07-17,Ceramic Dinnerware Set,Home & Kitchen,1,70.3,70.3,35.51,34.79,North,Jaipur,Credit Card
+ORD-20250712,2025-07-17,Trail Running Shoes,Apparel,1,118.0,118.0,63.88,54.12,South,Kochi,UPI
+ORD-20250713,2025-07-17,Stainless Steel Cookware Set,Home & Kitchen,4,179.5,718.0,415.64,302.36,West,Surat,UPI
+ORD-20250714,2025-07-17,Ceramic Dinnerware Set,Home & Kitchen,1,70.3,70.3,38.92,31.38,South,Kochi,Cash on Delivery
+ORD-20250715,2025-07-18,Air Fryer Pro 5L,Home & Kitchen,4,107.99,431.96,262.08,169.88,West,Mumbai,Debit Card
+ORD-20250716,2025-07-18,Ergonomic Office Chair,Office Supplies,2,265.0,530.0,326.22,203.78,East,Bhubaneswar,Credit Card
+ORD-20250717,2025-07-18,4K Ultra HD Monitor,Electronics,1,314.1,314.1,264.45,49.65,East,Kolkata,Debit Card
+ORD-20250718,2025-07-18,Trail Running Shoes,Apparel,1,118.0,118.0,68.39,49.61,West,Surat,UPI
+ORD-20250719,2025-07-19,Merino Wool Sweater,Apparel,1,95.0,95.0,44.12,50.88,South,Kochi,Cash on Delivery
+ORD-20250720,2025-07-19,Smart Fitness Watch,Electronics,1,189.05,189.05,133.08,55.97,North,Jaipur,Credit Card
+ORD-20250721,2025-07-19,Merino Wool Sweater,Apparel,1,90.25,90.25,41.46,48.79,South,Chennai,Debit Card
+ORD-20250722,2025-07-19,4K Ultra HD Monitor,Electronics,1,349.0,349.0,272.6,76.4,North,Lucknow,UPI
+ORD-20250723,2025-07-20,Merino Wool Sweater,Apparel,4,95.0,380.0,168.12,211.88,South,Bengaluru,Credit Card
+ORD-20250724,2025-07-20,USB-C Multiport Hub,Electronics,1,45.0,45.0,22.95,22.05,North,Chandigarh,Credit Card
+ORD-20250725,2025-07-20,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,38.7,35.3,Central,Raipur,Credit Card
+ORD-20250726,2025-07-20,Electric Sonic Toothbrush,Health & Beauty,2,75.05,150.1,72.48,77.62,South,Chennai,Credit Card
+ORD-20250727,2025-07-20,Trail Running Shoes,Apparel,3,118.0,354.0,192.93,161.07,Central,Indore,Credit Card
+ORD-20250728,2025-07-21,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,64.84,55.15,North,Chandigarh,UPI
+ORD-20250729,2025-07-21,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,104.13,57.42,West,Surat,UPI
+ORD-20250730,2025-07-21,Leather Everyday Tote,Apparel,1,139.0,139.0,67.84,71.16,West,Mumbai,Credit Card
+ORD-20250731,2025-07-21,Portable SSD 1TB,Electronics,1,103.5,103.5,82.98,20.52,North,Jaipur,UPI
+ORD-20250732,2025-07-21,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.7,16.8,West,Mumbai,Net Banking
+ORD-20250733,2025-07-21,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.95,24.05,East,Patna,Net Banking
+ORD-20250734,2025-07-22,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,111.36,50.19,South,Hyderabad,Credit Card
+ORD-20250735,2025-07-22,Portable SSD 1TB,Electronics,1,109.25,109.25,81.66,27.59,Central,Nagpur,UPI
+ORD-20250736,2025-07-23,LED Desk Lamp,Office Supplies,1,39.99,39.99,17.09,22.9,Central,Nagpur,UPI
+ORD-20250737,2025-07-23,Leather Everyday Tote,Apparel,1,132.05,132.05,66.34,65.71,North,Chandigarh,Credit Card
+ORD-20250738,2025-07-23,Stainless Steel Cookware Set,Home & Kitchen,3,179.5,538.5,316.74,221.76,West,Ahmedabad,Debit Card
+ORD-20250739,2025-07-24,Air Fryer Pro 5L,Home & Kitchen,4,119.99,479.96,255.24,224.72,North,Chandigarh,Cash on Delivery
+ORD-20250740,2025-07-24,Smart Fitness Watch,Electronics,2,189.05,378.1,254.46,123.64,North,New Delhi,Net Banking
+ORD-20250741,2025-07-24,4K Ultra HD Monitor,Electronics,1,349.0,349.0,272.25,76.75,East,Guwahati,Credit Card
+ORD-20250742,2025-07-24,Stainless Steel Cookware Set,Home & Kitchen,2,179.5,359.0,222.96,136.04,South,Kochi,Debit Card
+ORD-20250743,2025-07-24,LED Desk Lamp,Office Supplies,1,39.99,39.99,18.12,21.87,South,Chennai,UPI
+ORD-20250744,2025-07-25,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.09,24.91,West,Pune,Debit Card
+ORD-20250745,2025-07-25,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,133.78,95.22,South,Hyderabad,UPI
+ORD-20250746,2025-07-25,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,37.28,41.72,North,Jaipur,Net Banking
+ORD-20250747,2025-07-25,Ergonomic Office Chair,Office Supplies,1,238.5,238.5,170.5,68.0,North,Chandigarh,UPI
+ORD-20250748,2025-07-26,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.76,16.74,West,Ahmedabad,Debit Card
+ORD-20250749,2025-07-26,HEPA Air Purifier,Home & Kitchen,1,151.05,151.05,99.6,51.45,East,Guwahati,Credit Card
+ORD-20250750,2025-07-26,Premium Hardcover Notebook Pack,Office Supplies,1,22.8,22.8,9.32,13.48,South,Chennai,Credit Card
+ORD-20250751,2025-07-26,Vitamin C Brightening Serum,Health & Beauty,2,36.1,72.2,25.54,46.66,North,Jaipur,UPI
+ORD-20250752,2025-07-26,Air Fryer Pro 5L,Home & Kitchen,1,113.99,113.99,61.71,52.28,North,New Delhi,Debit Card
+ORD-20250753,2025-07-27,Standing Desk Converter,Office Supplies,2,185.0,370.0,215.66,154.34,South,Bengaluru,Debit Card
+ORD-20250754,2025-07-27,Ceramic Dinnerware Set,Home & Kitchen,1,70.3,70.3,37.54,32.76,North,Lucknow,UPI
+ORD-20250755,2025-07-27,Trail Running Shoes,Apparel,1,118.0,118.0,63.83,54.17,East,Kolkata,UPI
+ORD-20250756,2025-07-27,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,164.88,100.12,Central,Indore,Debit Card
+ORD-20250757,2025-07-28,USB-C Multiport Hub,Electronics,2,45.0,90.0,42.76,47.24,North,Chandigarh,Credit Card
+ORD-20250758,2025-07-28,LED Desk Lamp,Office Supplies,2,39.99,79.98,34.02,45.96,East,Kolkata,Debit Card
+ORD-20250759,2025-07-28,All-Weather Running Jacket,Apparel,2,116.1,232.2,137.28,94.92,West,Ahmedabad,UPI
+ORD-20250760,2025-07-28,LED Desk Lamp,Office Supplies,1,37.99,37.99,17.78,20.21,South,Kochi,UPI
+ORD-20250761,2025-07-29,Trail Running Shoes,Apparel,1,106.2,106.2,63.77,42.43,South,Kochi,Credit Card
+ORD-20250762,2025-07-30,HEPA Air Purifier,Home & Kitchen,1,151.05,151.05,102.74,48.31,East,Kolkata,UPI
+ORD-20250763,2025-07-30,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,51.13,38.37,South,Bengaluru,Credit Card
+ORD-20250764,2025-07-30,Air Fryer Pro 5L,Home & Kitchen,3,119.99,359.97,184.74,175.23,East,Guwahati,Credit Card
+ORD-20250765,2025-07-30,Trail Running Shoes,Apparel,2,118.0,236.0,132.68,103.32,West,Surat,Net Banking
+ORD-20250766,2025-07-30,Electric Sonic Toothbrush,Health & Beauty,2,75.05,150.1,76.84,73.26,South,Bengaluru,Cash on Delivery
+ORD-20250767,2025-07-31,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,20.08,31.22,East,Kolkata,Credit Card
+ORD-20250768,2025-07-31,Organic Hair Care Kit,Health & Beauty,2,48.6,97.2,39.3,57.9,North,New Delhi,Net Banking
+ORD-20250769,2025-07-31,Organic Hair Care Kit,Health & Beauty,3,48.6,145.8,64.65,81.15,West,Pune,Credit Card
+ORD-20250770,2025-07-31,Electric Sonic Toothbrush,Health & Beauty,3,79.0,237.0,113.97,123.03,East,Bhubaneswar,Credit Card
+ORD-20250771,2025-07-31,Standing Desk Converter,Office Supplies,2,166.5,333.0,229.44,103.56,Central,Bhopal,Debit Card
+ORD-20250772,2025-08-01,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,77.52,70.48,South,Hyderabad,Credit Card
+ORD-20250773,2025-08-02,Noise-Canceling Headphones,Electronics,4,149.99,599.96,388.84,211.12,Central,Bhopal,UPI
+ORD-20250774,2025-08-02,Noise-Canceling Headphones,Electronics,2,149.99,299.98,178.54,121.44,South,Kochi,Credit Card
+ORD-20250775,2025-08-03,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,27.3,37.2,North,New Delhi,Debit Card
+ORD-20250776,2025-08-03,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,36.72,42.28,West,Surat,UPI
+ORD-20250777,2025-08-03,Merino Wool Sweater,Apparel,2,95.0,190.0,90.84,99.16,East,Guwahati,UPI
+ORD-20250778,2025-08-03,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,135.68,93.32,South,Bengaluru,Debit Card
+ORD-20250779,2025-08-03,Vitamin C Brightening Serum,Health & Beauty,5,38.0,190.0,66.45,123.55,West,Mumbai,Credit Card
+ORD-20250780,2025-08-03,Vitamin C Brightening Serum,Health & Beauty,3,38.0,114.0,38.64,75.36,East,Patna,UPI
+ORD-20250781,2025-08-03,Classic Cotton Chino Pants,Apparel,2,58.05,116.1,55.2,60.9,North,Lucknow,UPI
+ORD-20250782,2025-08-04,Leather Everyday Tote,Apparel,3,132.05,396.15,208.32,187.83,West,Ahmedabad,UPI
+ORD-20250783,2025-08-04,Leather Everyday Tote,Apparel,2,132.05,264.1,137.3,126.8,West,Pune,Debit Card
+ORD-20250784,2025-08-04,Classic Cotton Chino Pants,Apparel,1,61.27,61.27,30.01,31.26,West,Surat,Credit Card
+ORD-20250785,2025-08-04,Merino Wool Sweater,Apparel,2,90.25,180.5,87.66,92.84,East,Kolkata,Credit Card
+ORD-20250786,2025-08-05,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,66.21,53.78,East,Bhubaneswar,Debit Card
+ORD-20250787,2025-08-05,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,47.39,42.11,South,Hyderabad,UPI
+ORD-20250788,2025-08-05,Espresso Coffee Maker,Home & Kitchen,2,229.0,458.0,260.1,197.9,West,Surat,Debit Card
+ORD-20250789,2025-08-05,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.66,14.34,West,Surat,Credit Card
+ORD-20250790,2025-08-05,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,165.95,99.05,South,Chennai,UPI
+ORD-20250791,2025-08-05,Mechanical Wireless Keyboard,Electronics,4,80.55,322.2,190.88,131.32,North,Lucknow,Cash on Delivery
+ORD-20250792,2025-08-05,Leather Everyday Tote,Apparel,1,125.1,125.1,66.04,59.06,North,Lucknow,Net Banking
+ORD-20250793,2025-08-06,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.28,25.72,West,Pune,Credit Card
+ORD-20250794,2025-08-06,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,18.74,29.26,West,Ahmedabad,Net Banking
+ORD-20250795,2025-08-07,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,164.75,87.0,South,Hyderabad,Credit Card
+ORD-20250796,2025-08-07,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,64.63,55.36,South,Bengaluru,Credit Card
+ORD-20250797,2025-08-08,Noise-Canceling Headphones,Electronics,1,142.49,142.49,91.3,51.19,North,Chandigarh,Cash on Delivery
+ORD-20250798,2025-08-08,Leather Everyday Tote,Apparel,1,139.0,139.0,66.11,72.89,North,Chandigarh,Net Banking
+ORD-20250799,2025-08-09,Organic Hair Care Kit,Health & Beauty,4,54.0,216.0,85.4,130.6,West,Ahmedabad,Credit Card
+ORD-20250800,2025-08-09,Vitamin C Brightening Serum,Health & Beauty,1,36.1,36.1,12.94,23.16,West,Surat,Credit Card
+ORD-20250801,2025-08-09,Portable SSD 1TB,Electronics,1,103.5,103.5,82.6,20.9,East,Guwahati,Net Banking
+ORD-20250802,2025-08-09,Ergonomic Office Chair,Office Supplies,2,265.0,530.0,332.6,197.4,North,Jaipur,Cash on Delivery
+ORD-20250803,2025-08-09,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,11.99,17.51,West,Ahmedabad,Debit Card
+ORD-20250804,2025-08-09,Wireless Presentation Clicker,Office Supplies,3,26.55,79.65,36.06,43.59,West,Surat,Credit Card
+ORD-20250805,2025-08-10,USB-C Multiport Hub,Electronics,1,42.75,42.75,21.77,20.98,North,Jaipur,Debit Card
+ORD-20250806,2025-08-10,Trail Running Shoes,Apparel,1,112.1,112.1,69.57,42.53,North,Lucknow,UPI
+ORD-20250807,2025-08-10,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.48,17.02,North,Jaipur,Debit Card
+ORD-20250808,2025-08-10,Ceramic Dinnerware Set,Home & Kitchen,2,66.6,133.2,74.84,58.36,North,Lucknow,Debit Card
+ORD-20250809,2025-08-11,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,35.03,43.97,South,Hyderabad,Debit Card
+ORD-20250810,2025-08-11,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,36.81,29.79,North,Chandigarh,UPI
+ORD-20250811,2025-08-11,Portable SSD 1TB,Electronics,1,109.25,109.25,82.17,27.08,South,Chennai,Credit Card
+ORD-20250812,2025-08-11,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,63.43,56.56,South,Bengaluru,Credit Card
+ORD-20250813,2025-08-11,4K Ultra HD Monitor,Electronics,1,331.55,331.55,274.75,56.8,East,Bhubaneswar,Credit Card
+ORD-20250814,2025-08-12,Ceramic Dinnerware Set,Home & Kitchen,5,70.3,351.5,195.4,156.1,North,Jaipur,Debit Card
+ORD-20250815,2025-08-12,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,37.74,36.26,West,Mumbai,Net Banking
+ORD-20250816,2025-08-12,LED Desk Lamp,Office Supplies,2,37.99,75.98,34.54,41.44,North,Chandigarh,UPI
+ORD-20250817,2025-08-12,LED Desk Lamp,Office Supplies,1,35.99,35.99,16.66,19.33,South,Hyderabad,Net Banking
+ORD-20250818,2025-08-13,Organic Hair Care Kit,Health & Beauty,1,48.6,48.6,21.32,27.28,East,Patna,Net Banking
+ORD-20250819,2025-08-13,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,103.6,57.95,South,Hyderabad,Credit Card
+ORD-20250820,2025-08-13,USB-C Multiport Hub,Electronics,2,45.0,90.0,45.12,44.88,South,Chennai,Net Banking
+ORD-20250821,2025-08-14,Ceramic Dinnerware Set,Home & Kitchen,2,70.3,140.6,69.66,70.94,South,Hyderabad,Credit Card
+ORD-20250822,2025-08-14,USB-C Multiport Hub,Electronics,2,40.5,81.0,44.52,36.48,Central,Bhopal,Cash on Delivery
+ORD-20250823,2025-08-15,Standing Desk Converter,Office Supplies,1,166.5,166.5,117.05,49.45,East,Kolkata,Credit Card
+ORD-20250824,2025-08-16,Vitamin C Brightening Serum,Health & Beauty,4,36.1,144.4,45.68,98.72,West,Mumbai,UPI
+ORD-20250825,2025-08-17,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,139.61,89.39,East,Bhubaneswar,Credit Card
+ORD-20250826,2025-08-17,Electric Sonic Toothbrush,Health & Beauty,1,75.05,75.05,36.91,38.14,North,New Delhi,Debit Card
+ORD-20250827,2025-08-17,Trail Running Shoes,Apparel,1,106.2,106.2,65.29,40.91,West,Ahmedabad,Credit Card
+ORD-20250828,2025-08-17,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,49.47,40.03,East,Patna,Credit Card
+ORD-20250829,2025-08-17,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,127.79,101.21,South,Bengaluru,Net Banking
+ORD-20250830,2025-08-17,Trail Running Shoes,Apparel,1,112.1,112.1,63.63,48.47,West,Ahmedabad,UPI
+ORD-20250831,2025-08-17,Aromatherapy Diffuser,Health & Beauty,1,37.8,37.8,16.11,21.69,West,Ahmedabad,Net Banking
+ORD-20250832,2025-08-17,USB-C Multiport Hub,Electronics,1,45.0,45.0,20.74,24.26,East,Kolkata,UPI
+ORD-20250833,2025-08-17,All-Weather Running Jacket,Apparel,1,122.55,122.55,62.45,60.1,East,Kolkata,Credit Card
+ORD-20250834,2025-08-17,Smart Fitness Watch,Electronics,1,199.0,199.0,126.51,72.49,East,Patna,UPI
+ORD-20250835,2025-08-18,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,50.46,39.04,North,New Delhi,UPI
+ORD-20250836,2025-08-18,Mechanical Wireless Keyboard,Electronics,5,89.5,447.5,242.75,204.75,North,Jaipur,UPI
+ORD-20250837,2025-08-18,Noise-Canceling Headphones,Electronics,1,142.49,142.49,93.47,49.02,North,Jaipur,Net Banking
+ORD-20250838,2025-08-18,Vitamin C Brightening Serum,Health & Beauty,4,36.1,144.4,53.0,91.4,North,Chandigarh,UPI
+ORD-20250839,2025-08-18,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,16.5,23.4,West,Mumbai,UPI
+ORD-20250840,2025-08-19,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,15.87,26.13,East,Guwahati,Credit Card
+ORD-20250841,2025-08-20,Portable SSD 1TB,Electronics,1,115.0,115.0,86.39,28.61,West,Surat,UPI
+ORD-20250842,2025-08-20,4K Ultra HD Monitor,Electronics,1,349.0,349.0,272.95,76.05,North,New Delhi,Credit Card
+ORD-20250843,2025-08-20,Stainless Steel Cookware Set,Home & Kitchen,2,170.53,341.06,210.3,130.76,West,Surat,Cash on Delivery
+ORD-20250844,2025-08-20,Espresso Coffee Maker,Home & Kitchen,1,217.55,217.55,132.06,85.49,North,New Delhi,Credit Card
+ORD-20250845,2025-08-20,Leather Everyday Tote,Apparel,2,139.0,278.0,138.08,139.92,South,Chennai,UPI
+ORD-20250846,2025-08-20,Leather Everyday Tote,Apparel,2,132.05,264.1,141.3,122.8,South,Kochi,UPI
+ORD-20250847,2025-08-21,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,15.78,26.22,West,Ahmedabad,Credit Card
+ORD-20250848,2025-08-21,4K Ultra HD Monitor,Electronics,2,349.0,698.0,547.04,150.96,West,Surat,UPI
+ORD-20250849,2025-08-21,Espresso Coffee Maker,Home & Kitchen,2,206.1,412.2,268.46,143.74,West,Surat,Debit Card
+ORD-20250850,2025-08-21,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,106.54,63.99,West,Surat,UPI
+ORD-20250851,2025-08-21,Portable SSD 1TB,Electronics,2,103.5,207.0,168.26,38.74,West,Surat,Credit Card
+ORD-20250852,2025-08-22,HEPA Air Purifier,Home & Kitchen,2,143.1,286.2,203.4,82.8,North,Jaipur,Debit Card
+ORD-20250853,2025-08-22,Noise-Canceling Headphones,Electronics,1,142.49,142.49,94.1,48.39,South,Bengaluru,Credit Card
+ORD-20250854,2025-08-22,Trail Running Shoes,Apparel,1,106.2,106.2,62.85,43.35,West,Mumbai,Debit Card
+ORD-20250855,2025-08-22,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.83,14.17,West,Pune,UPI
+ORD-20250856,2025-08-22,Standing Desk Converter,Office Supplies,1,185.0,185.0,114.82,70.18,West,Mumbai,Credit Card
+ORD-20250857,2025-08-23,Aromatherapy Diffuser,Health & Beauty,3,42.0,126.0,46.86,79.14,South,Chennai,UPI
+ORD-20250858,2025-08-23,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,37.15,29.45,South,Bengaluru,Credit Card
+ORD-20250859,2025-08-23,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.91,23.08,South,Bengaluru,UPI
+ORD-20250860,2025-08-23,USB-C Multiport Hub,Electronics,1,42.75,42.75,21.09,21.66,West,Mumbai,UPI
+ORD-20250861,2025-08-24,Ergonomic Office Chair,Office Supplies,1,238.5,238.5,174.66,63.84,North,Chandigarh,Credit Card
+ORD-20250862,2025-08-24,Stainless Steel Cookware Set,Home & Kitchen,2,170.53,341.06,222.68,118.38,South,Chennai,Debit Card
+ORD-20250863,2025-08-24,Noise-Canceling Headphones,Electronics,1,149.99,149.99,95.62,54.37,North,Jaipur,Cash on Delivery
+ORD-20250864,2025-08-24,Mechanical Wireless Keyboard,Electronics,2,85.02,170.04,97.14,72.9,East,Guwahati,Credit Card
+ORD-20250865,2025-08-24,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,176.16,88.84,Central,Raipur,Credit Card
+ORD-20250866,2025-08-25,Merino Wool Sweater,Apparel,1,85.5,85.5,45.89,39.61,North,Chandigarh,Credit Card
+ORD-20250867,2025-08-26,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,174.98,76.77,North,New Delhi,Credit Card
+ORD-20250868,2025-08-26,Trail Running Shoes,Apparel,1,118.0,118.0,64.11,53.89,South,Bengaluru,Credit Card
+ORD-20250869,2025-08-26,4K Ultra HD Monitor,Electronics,2,349.0,698.0,532.3,165.7,South,Bengaluru,Credit Card
+ORD-20250870,2025-08-27,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,28.6,35.9,North,Lucknow,Net Banking
+ORD-20250871,2025-08-27,Smart Fitness Watch,Electronics,1,199.0,199.0,136.93,62.07,West,Pune,Debit Card
+ORD-20250872,2025-08-27,Electric Sonic Toothbrush,Health & Beauty,3,71.1,213.3,118.38,94.92,North,Lucknow,Debit Card
+ORD-20250873,2025-08-27,Air Fryer Pro 5L,Home & Kitchen,2,107.99,215.98,126.4,89.58,Central,Raipur,UPI
+ORD-20250874,2025-08-28,Portable SSD 1TB,Electronics,1,103.5,103.5,86.64,16.86,North,Jaipur,Debit Card
+ORD-20250875,2025-08-28,Ergonomic Office Chair,Office Supplies,1,238.5,238.5,172.93,65.57,North,Chandigarh,Cash on Delivery
+ORD-20250876,2025-08-29,Vitamin C Brightening Serum,Health & Beauty,2,34.2,68.4,24.34,44.06,South,Bengaluru,Debit Card
+ORD-20250877,2025-08-29,Electric Sonic Toothbrush,Health & Beauty,2,79.0,158.0,71.7,86.3,West,Ahmedabad,Credit Card
+ORD-20250878,2025-08-29,Vitamin C Brightening Serum,Health & Beauty,1,36.1,36.1,12.95,23.15,South,Hyderabad,UPI
+ORD-20250879,2025-08-29,4K Ultra HD Monitor,Electronics,1,349.0,349.0,281.8,67.2,West,Pune,Debit Card
+ORD-20250880,2025-08-29,Ergonomic Office Chair,Office Supplies,1,238.5,238.5,167.01,71.49,North,Chandigarh,Debit Card
+ORD-20250881,2025-08-30,LED Desk Lamp,Office Supplies,3,35.99,107.97,55.53,52.44,West,Pune,UPI
+ORD-20250882,2025-08-30,Air Fryer Pro 5L,Home & Kitchen,2,107.99,215.98,129.52,86.46,South,Kochi,Debit Card
+ORD-20250883,2025-08-30,Premium Hardcover Notebook Pack,Office Supplies,2,21.6,43.2,18.04,25.16,West,Surat,UPI
+ORD-20250884,2025-08-30,Standing Desk Converter,Office Supplies,1,185.0,185.0,112.54,72.46,West,Surat,UPI
+ORD-20250885,2025-08-30,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,38.88,40.12,West,Ahmedabad,Credit Card
+ORD-20250886,2025-08-31,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,207.62,110.38,North,Jaipur,Cash on Delivery
+ORD-20250887,2025-08-31,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,104.52,66.01,West,Ahmedabad,Credit Card
+ORD-20250888,2025-08-31,Vitamin C Brightening Serum,Health & Beauty,2,34.2,68.4,26.02,42.38,South,Chennai,Debit Card
+ORD-20250889,2025-08-31,Premium Hardcover Notebook Pack,Office Supplies,3,24.0,72.0,26.4,45.6,North,Lucknow,Credit Card
+ORD-20250890,2025-08-31,Organic Hair Care Kit,Health & Beauty,2,54.0,108.0,40.94,67.06,North,New Delhi,UPI
+ORD-20250891,2025-08-31,4K Ultra HD Monitor,Electronics,2,331.55,663.1,530.02,133.08,South,Hyderabad,Credit Card
+ORD-20250892,2025-09-01,Trail Running Shoes,Apparel,1,118.0,118.0,66.25,51.75,North,New Delhi,Debit Card
+ORD-20250893,2025-09-01,Premium Hardcover Notebook Pack,Office Supplies,1,21.6,21.6,9.33,12.27,North,Chandigarh,Debit Card
+ORD-20250894,2025-09-01,Noise-Canceling Headphones,Electronics,4,149.99,599.96,373.2,226.76,North,Chandigarh,UPI
+ORD-20250895,2025-09-01,Air Fryer Pro 5L,Home & Kitchen,3,119.99,359.97,198.51,161.46,West,Ahmedabad,Debit Card
+ORD-20250896,2025-09-01,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.45,23.54,North,Lucknow,UPI
+ORD-20250897,2025-09-01,USB-C Multiport Hub,Electronics,1,45.0,45.0,21.36,23.64,West,Pune,Net Banking
+ORD-20250898,2025-09-01,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,49.26,40.24,West,Ahmedabad,Net Banking
+ORD-20250899,2025-09-02,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,138.47,90.53,East,Guwahati,Credit Card
+ORD-20250900,2025-09-02,Trail Running Shoes,Apparel,2,118.0,236.0,131.72,104.28,South,Bengaluru,Debit Card
+ORD-20250901,2025-09-02,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,49.18,40.32,West,Pune,Debit Card
+ORD-20250902,2025-09-03,Merino Wool Sweater,Apparel,2,90.25,180.5,87.52,92.98,South,Chennai,Credit Card
+ORD-20250903,2025-09-03,USB-C Multiport Hub,Electronics,2,42.75,85.5,41.94,43.56,South,Chennai,Credit Card
+ORD-20250904,2025-09-03,Vitamin C Brightening Serum,Health & Beauty,4,34.2,136.8,52.0,84.8,West,Ahmedabad,UPI
+ORD-20250905,2025-09-03,Leather Everyday Tote,Apparel,1,125.1,125.1,64.9,60.2,North,Lucknow,UPI
+ORD-20250906,2025-09-03,Leather Everyday Tote,Apparel,1,139.0,139.0,70.26,68.74,West,Mumbai,Net Banking
+ORD-20250907,2025-09-04,Leather Everyday Tote,Apparel,5,132.05,660.25,356.75,303.5,West,Mumbai,Credit Card
+ORD-20250908,2025-09-04,Merino Wool Sweater,Apparel,1,95.0,95.0,44.64,50.36,East,Guwahati,Credit Card
+ORD-20250909,2025-09-04,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,107.08,54.47,West,Mumbai,UPI
+ORD-20250910,2025-09-04,Ceramic Dinnerware Set,Home & Kitchen,1,70.3,70.3,37.35,32.95,East,Guwahati,Debit Card
+ORD-20250911,2025-09-04,Smart Fitness Watch,Electronics,4,199.0,796.0,503.72,292.28,South,Kochi,Debit Card
+ORD-20250912,2025-09-05,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.84,16.66,North,New Delhi,UPI
+ORD-20250913,2025-09-05,Premium Hardcover Notebook Pack,Office Supplies,2,22.8,45.6,17.4,28.2,West,Mumbai,UPI
+ORD-20250914,2025-09-06,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,20.55,33.45,Central,Bhopal,UPI
+ORD-20250915,2025-09-06,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,127.1,101.9,West,Pune,Debit Card
+ORD-20250916,2025-09-06,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,20.0,31.3,North,New Delhi,UPI
+ORD-20250917,2025-09-07,Noise-Canceling Headphones,Electronics,2,149.99,299.98,193.04,106.94,North,New Delhi,UPI
+ORD-20250918,2025-09-07,Aromatherapy Diffuser,Health & Beauty,3,39.9,119.7,46.89,72.81,South,Chennai,Debit Card
+ORD-20250919,2025-09-07,Aromatherapy Diffuser,Health & Beauty,3,42.0,126.0,48.45,77.55,East,Guwahati,Credit Card
+ORD-20250920,2025-09-07,4K Ultra HD Monitor,Electronics,3,349.0,1047.0,794.34,252.66,East,Bhubaneswar,Credit Card
+ORD-20250921,2025-09-07,USB-C Multiport Hub,Electronics,1,45.0,45.0,20.57,24.43,Central,Nagpur,Debit Card
+ORD-20250922,2025-09-07,HEPA Air Purifier,Home & Kitchen,1,151.05,151.05,101.28,49.77,East,Patna,Debit Card
+ORD-20250923,2025-09-08,Noise-Canceling Headphones,Electronics,2,149.99,299.98,187.9,112.08,West,Mumbai,UPI
+ORD-20250924,2025-09-08,Premium Hardcover Notebook Pack,Office Supplies,4,21.6,86.4,39.12,47.28,East,Guwahati,UPI
+ORD-20250925,2025-09-09,Premium Hardcover Notebook Pack,Office Supplies,1,22.8,22.8,9.09,13.71,West,Ahmedabad,Cash on Delivery
+ORD-20250926,2025-09-09,Noise-Canceling Headphones,Electronics,1,134.99,134.99,90.78,44.21,South,Kochi,UPI
+ORD-20250927,2025-09-09,Air Fryer Pro 5L,Home & Kitchen,5,107.99,539.95,318.55,221.4,North,Lucknow,Credit Card
+ORD-20250928,2025-09-10,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,127.52,101.48,West,Pune,Credit Card
+ORD-20250929,2025-09-10,Trail Running Shoes,Apparel,1,112.1,112.1,68.67,43.43,North,Jaipur,Credit Card
+ORD-20250930,2025-09-10,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,49.28,40.22,North,Jaipur,Cash on Delivery
+ORD-20250931,2025-09-10,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,30.39,34.11,North,New Delhi,Debit Card
+ORD-20250932,2025-09-10,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,131.83,97.17,North,Chandigarh,Net Banking
+ORD-20250933,2025-09-10,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,20.09,31.21,South,Hyderabad,Credit Card
+ORD-20250934,2025-09-11,Merino Wool Sweater,Apparel,1,90.25,90.25,45.37,44.88,West,Surat,Credit Card
+ORD-20250935,2025-09-11,Aromatherapy Diffuser,Health & Beauty,2,39.9,79.8,33.02,46.78,North,Jaipur,Credit Card
+ORD-20250936,2025-09-11,Trail Running Shoes,Apparel,2,112.1,224.2,126.5,97.7,North,Chandigarh,Credit Card
+ORD-20250937,2025-09-11,Aromatherapy Diffuser,Health & Beauty,1,37.8,37.8,17.2,20.6,Central,Nagpur,UPI
+ORD-20250938,2025-09-12,Merino Wool Sweater,Apparel,1,95.0,95.0,44.27,50.73,Central,Nagpur,Debit Card
+ORD-20250939,2025-09-13,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,138.09,90.91,North,Lucknow,Credit Card
+ORD-20250940,2025-09-13,Vitamin C Brightening Serum,Health & Beauty,2,36.1,72.2,24.22,47.98,North,Jaipur,Net Banking
+ORD-20250941,2025-09-13,Noise-Canceling Headphones,Electronics,1,149.99,149.99,93.08,56.91,West,Ahmedabad,Credit Card
+ORD-20250942,2025-09-14,All-Weather Running Jacket,Apparel,3,129.0,387.0,186.6,200.4,West,Pune,Debit Card
+ORD-20250943,2025-09-14,USB-C Multiport Hub,Electronics,1,40.5,40.5,22.48,18.02,North,Chandigarh,Cash on Delivery
+ORD-20250944,2025-09-14,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,107.44,54.11,West,Surat,Credit Card
+ORD-20250945,2025-09-14,Smart Fitness Watch,Electronics,2,179.1,358.2,261.64,96.56,West,Ahmedabad,Credit Card
+ORD-20250946,2025-09-15,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,104.84,74.66,South,Hyderabad,Cash on Delivery
+ORD-20250947,2025-09-15,4K Ultra HD Monitor,Electronics,1,349.0,349.0,272.1,76.9,North,Chandigarh,UPI
+ORD-20250948,2025-09-15,LED Desk Lamp,Office Supplies,1,39.99,39.99,18.45,21.54,West,Mumbai,UPI
+ORD-20250949,2025-09-15,Noise-Canceling Headphones,Electronics,2,142.49,284.98,190.3,94.68,East,Patna,UPI
+ORD-20250950,2025-09-15,Premium Hardcover Notebook Pack,Office Supplies,1,21.6,21.6,9.0,12.6,North,Chandigarh,UPI
+ORD-20250951,2025-09-15,Noise-Canceling Headphones,Electronics,1,149.99,149.99,90.97,59.02,South,Bengaluru,Debit Card
+ORD-20250952,2025-09-15,Wireless Presentation Clicker,Office Supplies,3,29.5,88.5,38.73,49.77,North,Jaipur,Cash on Delivery
+ORD-20250953,2025-09-16,USB-C Multiport Hub,Electronics,1,45.0,45.0,22.39,22.61,West,Pune,UPI
+ORD-20250954,2025-09-16,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,11.67,17.83,North,New Delhi,UPI
+ORD-20250955,2025-09-16,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,50.26,39.24,North,Chandigarh,Debit Card
+ORD-20250956,2025-09-16,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,127.07,101.93,East,Guwahati,Net Banking
+ORD-20250957,2025-09-16,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,61.51,58.48,South,Hyderabad,Debit Card
+ORD-20250958,2025-09-17,Electric Sonic Toothbrush,Health & Beauty,2,75.05,150.1,77.4,72.7,West,Pune,Debit Card
+ORD-20250959,2025-09-17,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,133.96,95.04,West,Surat,UPI
+ORD-20250960,2025-09-17,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,21.22,32.78,West,Pune,Debit Card
+ORD-20250961,2025-09-17,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,134.43,94.57,North,Jaipur,UPI
+ORD-20250962,2025-09-17,Merino Wool Sweater,Apparel,2,95.0,190.0,90.34,99.66,East,Bhubaneswar,UPI
+ORD-20250963,2025-09-17,Leather Everyday Tote,Apparel,2,139.0,278.0,137.58,140.42,South,Bengaluru,Debit Card
+ORD-20250964,2025-09-18,LED Desk Lamp,Office Supplies,1,35.99,35.99,16.78,19.21,West,Mumbai,Debit Card
+ORD-20250965,2025-09-18,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,67.57,52.42,South,Kochi,Cash on Delivery
+ORD-20250966,2025-09-19,LED Desk Lamp,Office Supplies,2,37.99,75.98,33.6,42.38,West,Pune,UPI
+ORD-20250967,2025-09-19,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,47.57,41.93,South,Hyderabad,Credit Card
+ORD-20250968,2025-09-20,Smart Fitness Watch,Electronics,2,199.0,398.0,273.1,124.9,West,Surat,Credit Card
+ORD-20250969,2025-09-20,Leather Everyday Tote,Apparel,1,139.0,139.0,64.06,74.94,East,Patna,Debit Card
+ORD-20250970,2025-09-20,Premium Hardcover Notebook Pack,Office Supplies,2,22.8,45.6,17.54,28.06,Central,Indore,UPI
+ORD-20250971,2025-09-21,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,37.78,41.22,Central,Raipur,Debit Card
+ORD-20250972,2025-09-21,Electric Sonic Toothbrush,Health & Beauty,2,79.0,158.0,72.74,85.26,South,Kochi,Credit Card
+ORD-20250973,2025-09-21,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.69,15.31,Central,Indore,UPI
+ORD-20250974,2025-09-21,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,19.89,34.11,West,Ahmedabad,Credit Card
+ORD-20250975,2025-09-21,Smart Fitness Watch,Electronics,1,199.0,199.0,126.71,72.29,North,Lucknow,Credit Card
+ORD-20250976,2025-09-22,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,36.44,42.56,West,Pune,Credit Card
+ORD-20250977,2025-09-22,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,172.48,79.27,South,Chennai,UPI
+ORD-20250978,2025-09-22,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,95.65,63.35,West,Mumbai,Debit Card
+ORD-20250979,2025-09-22,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,21.55,32.45,West,Mumbai,Cash on Delivery
+ORD-20250980,2025-09-22,Trail Running Shoes,Apparel,1,112.1,112.1,64.41,47.69,South,Kochi,UPI
+ORD-20250981,2025-09-22,Espresso Coffee Maker,Home & Kitchen,1,217.55,217.55,126.83,90.72,North,New Delhi,Credit Card
+ORD-20250982,2025-09-22,USB-C Multiport Hub,Electronics,1,40.5,40.5,21.88,18.62,Central,Raipur,UPI
+ORD-20250983,2025-09-22,Leather Everyday Tote,Apparel,2,139.0,278.0,133.18,144.82,West,Ahmedabad,Debit Card
+ORD-20250984,2025-09-22,Trail Running Shoes,Apparel,5,106.2,531.0,325.8,205.2,South,Kochi,UPI
+ORD-20250985,2025-09-22,Wireless Presentation Clicker,Office Supplies,2,28.02,56.04,25.66,30.38,East,Guwahati,Debit Card
+ORD-20250986,2025-09-22,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,110.41,69.09,East,Bhubaneswar,UPI
+ORD-20250987,2025-09-23,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,164.34,100.66,West,Ahmedabad,UPI
+ORD-20250988,2025-09-23,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,38.19,40.81,South,Kochi,Debit Card
+ORD-20250989,2025-09-23,All-Weather Running Jacket,Apparel,2,122.55,245.1,137.86,107.24,South,Hyderabad,Credit Card
+ORD-20250990,2025-09-23,4K Ultra HD Monitor,Electronics,1,349.0,349.0,273.24,75.76,South,Hyderabad,UPI
+ORD-20250991,2025-09-24,Leather Everyday Tote,Apparel,2,132.05,264.1,139.8,124.3,South,Kochi,UPI
+ORD-20250992,2025-09-24,Electric Sonic Toothbrush,Health & Beauty,1,75.05,75.05,37.76,37.29,South,Kochi,UPI
+ORD-20250993,2025-09-25,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,130.96,98.04,East,Bhubaneswar,Credit Card
+ORD-20250994,2025-09-25,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,103.35,67.18,South,Hyderabad,UPI
+ORD-20250995,2025-09-25,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.31,25.69,South,Kochi,Credit Card
+ORD-20250996,2025-09-25,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,34.9,31.7,East,Guwahati,Credit Card
+ORD-20250997,2025-09-25,Classic Cotton Chino Pants,Apparel,2,61.27,122.54,61.68,60.86,Central,Nagpur,Debit Card
+ORD-20250998,2025-09-26,Espresso Coffee Maker,Home & Kitchen,2,206.1,412.2,268.32,143.88,North,Chandigarh,Credit Card
+ORD-20250999,2025-09-26,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,11.96,17.54,East,Bhubaneswar,Debit Card
+ORD-20251000,2025-09-26,Standing Desk Converter,Office Supplies,2,185.0,370.0,223.28,146.72,East,Guwahati,Debit Card
+ORD-20251001,2025-09-26,Ceramic Dinnerware Set,Home & Kitchen,3,70.3,210.9,112.32,98.58,West,Mumbai,UPI
+ORD-20251002,2025-09-26,Electric Sonic Toothbrush,Health & Beauty,1,71.1,71.1,34.77,36.33,West,Surat,Credit Card
+ORD-20251003,2025-09-26,Electric Sonic Toothbrush,Health & Beauty,1,71.1,71.1,38.16,32.94,North,Lucknow,UPI
+ORD-20251004,2025-09-27,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,21.23,32.77,Central,Bhopal,Cash on Delivery
+ORD-20251005,2025-09-27,Trail Running Shoes,Apparel,1,118.0,118.0,63.25,54.75,West,Pune,Credit Card
+ORD-20251006,2025-09-28,Wireless Presentation Clicker,Office Supplies,3,28.02,84.06,34.53,49.53,North,Jaipur,Credit Card
+ORD-20251007,2025-09-28,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,171.6,93.4,North,Lucknow,Net Banking
+ORD-20251008,2025-09-28,Classic Cotton Chino Pants,Apparel,2,64.5,129.0,55.7,73.3,North,Lucknow,Credit Card
+ORD-20251009,2025-09-28,Mechanical Wireless Keyboard,Electronics,4,80.55,322.2,194.36,127.84,West,Pune,Credit Card
+ORD-20251010,2025-09-28,Standing Desk Converter,Office Supplies,1,166.5,166.5,111.4,55.1,West,Surat,Credit Card
+ORD-20251011,2025-09-28,4K Ultra HD Monitor,Electronics,3,349.0,1047.0,794.07,252.93,South,Chennai,Credit Card
+ORD-20251012,2025-09-28,HEPA Air Purifier,Home & Kitchen,1,143.1,143.1,95.99,47.11,West,Mumbai,Debit Card
+ORD-20251013,2025-09-29,Electric Sonic Toothbrush,Health & Beauty,4,75.05,300.2,147.12,153.08,South,Bengaluru,Credit Card
+ORD-20251014,2025-09-29,Merino Wool Sweater,Apparel,1,90.25,90.25,45.39,44.86,West,Pune,Credit Card
+ORD-20251015,2025-09-29,Ergonomic Office Chair,Office Supplies,1,238.5,238.5,176.85,61.65,East,Bhubaneswar,Debit Card
+ORD-20251016,2025-09-29,Trail Running Shoes,Apparel,2,106.2,212.4,135.8,76.6,South,Bengaluru,Credit Card
+ORD-20251017,2025-09-29,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,49.12,40.38,South,Hyderabad,Debit Card
+ORD-20251018,2025-09-30,Trail Running Shoes,Apparel,1,106.2,106.2,65.93,40.27,West,Ahmedabad,Credit Card
+ORD-20251019,2025-09-30,Leather Everyday Tote,Apparel,1,139.0,139.0,66.08,72.92,South,Kochi,Credit Card
+ORD-20251020,2025-09-30,4K Ultra HD Monitor,Electronics,2,349.0,698.0,547.3,150.7,West,Mumbai,Credit Card
+ORD-20251021,2025-10-01,Aromatherapy Diffuser,Health & Beauty,1,37.8,37.8,17.25,20.55,South,Kochi,Net Banking
+ORD-20251022,2025-10-01,Trail Running Shoes,Apparel,2,118.0,236.0,128.34,107.66,South,Chennai,UPI
+ORD-20251023,2025-10-01,Merino Wool Sweater,Apparel,4,95.0,380.0,183.2,196.8,West,Surat,UPI
+ORD-20251024,2025-10-01,Organic Hair Care Kit,Health & Beauty,3,48.6,145.8,61.29,84.51,West,Pune,Debit Card
+ORD-20251025,2025-10-01,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,16.32,25.68,South,Hyderabad,Credit Card
+ORD-20251026,2025-10-02,USB-C Multiport Hub,Electronics,1,45.0,45.0,21.39,23.61,South,Hyderabad,Debit Card
+ORD-20251027,2025-10-02,HEPA Air Purifier,Home & Kitchen,3,159.0,477.0,306.93,170.07,West,Pune,Debit Card
+ORD-20251028,2025-10-02,Leather Everyday Tote,Apparel,1,139.0,139.0,70.07,68.93,Central,Nagpur,UPI
+ORD-20251029,2025-10-03,Electric Sonic Toothbrush,Health & Beauty,2,71.1,142.2,77.64,64.56,Central,Indore,Credit Card
+ORD-20251030,2025-10-03,Smart Fitness Watch,Electronics,1,179.1,179.1,132.18,46.92,East,Patna,Cash on Delivery
+ORD-20251031,2025-10-03,4K Ultra HD Monitor,Electronics,2,349.0,698.0,531.74,166.26,South,Chennai,UPI
+ORD-20251032,2025-10-03,Noise-Canceling Headphones,Electronics,2,149.99,299.98,188.68,111.3,West,Ahmedabad,Credit Card
+ORD-20251033,2025-10-03,Ceramic Dinnerware Set,Home & Kitchen,5,74.0,370.0,194.4,175.6,West,Pune,UPI
+ORD-20251034,2025-10-03,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,126.87,102.13,West,Ahmedabad,Credit Card
+ORD-20251035,2025-10-04,Merino Wool Sweater,Apparel,1,95.0,95.0,44.61,50.39,West,Pune,UPI
+ORD-20251036,2025-10-04,Espresso Coffee Maker,Home & Kitchen,2,229.0,458.0,278.18,179.82,North,Chandigarh,Net Banking
+ORD-20251037,2025-10-04,Espresso Coffee Maker,Home & Kitchen,2,217.55,435.1,262.18,172.92,West,Surat,Cash on Delivery
+ORD-20251038,2025-10-04,Noise-Canceling Headphones,Electronics,1,134.99,134.99,93.39,41.6,North,Jaipur,Credit Card
+ORD-20251039,2025-10-05,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,110.79,59.74,South,Kochi,Debit Card
+ORD-20251040,2025-10-06,Premium Hardcover Notebook Pack,Office Supplies,2,21.6,43.2,18.86,24.34,West,Mumbai,Credit Card
+ORD-20251041,2025-10-06,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,133.15,95.85,North,Jaipur,Credit Card
+ORD-20251042,2025-10-06,Merino Wool Sweater,Apparel,1,90.25,90.25,41.94,48.31,Central,Bhopal,UPI
+ORD-20251043,2025-10-07,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,48.55,40.95,South,Hyderabad,UPI
+ORD-20251044,2025-10-07,Leather Everyday Tote,Apparel,1,139.0,139.0,71.0,68.0,South,Hyderabad,Credit Card
+ORD-20251045,2025-10-07,Ergonomic Office Chair,Office Supplies,2,251.75,503.5,338.1,165.4,Central,Bhopal,Credit Card
+ORD-20251046,2025-10-07,Vitamin C Brightening Serum,Health & Beauty,2,34.2,68.4,24.48,43.92,West,Surat,Net Banking
+ORD-20251047,2025-10-08,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,102.84,67.69,West,Pune,Debit Card
+ORD-20251048,2025-10-08,Electric Sonic Toothbrush,Health & Beauty,3,79.0,237.0,116.04,120.96,South,Bengaluru,Credit Card
+ORD-20251049,2025-10-08,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,28.33,36.17,South,Chennai,UPI
+ORD-20251050,2025-10-08,Electric Sonic Toothbrush,Health & Beauty,3,79.0,237.0,104.58,132.42,North,Lucknow,Debit Card
+ORD-20251051,2025-10-08,Portable SSD 1TB,Electronics,1,109.25,109.25,86.18,23.07,South,Chennai,Debit Card
+ORD-20251052,2025-10-08,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,27.6,36.9,Central,Bhopal,Net Banking
+ORD-20251053,2025-10-09,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,108.5,62.03,North,New Delhi,Credit Card
+ORD-20251054,2025-10-09,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,37.65,36.35,Central,Raipur,Debit Card
+ORD-20251055,2025-10-09,Noise-Canceling Headphones,Electronics,3,149.99,449.97,282.84,167.13,West,Surat,Net Banking
+ORD-20251056,2025-10-09,Merino Wool Sweater,Apparel,1,85.5,85.5,43.43,42.07,North,Chandigarh,Debit Card
+ORD-20251057,2025-10-10,Leather Everyday Tote,Apparel,1,139.0,139.0,67.17,71.83,West,Mumbai,UPI
+ORD-20251058,2025-10-10,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,103.69,55.31,Central,Indore,UPI
+ORD-20251059,2025-10-10,Merino Wool Sweater,Apparel,1,95.0,95.0,41.06,53.94,West,Surat,Debit Card
+ORD-20251060,2025-10-11,Aromatherapy Diffuser,Health & Beauty,4,42.0,168.0,66.48,101.52,West,Pune,UPI
+ORD-20251061,2025-10-11,Wireless Presentation Clicker,Office Supplies,3,29.5,88.5,36.42,52.08,South,Hyderabad,Net Banking
+ORD-20251062,2025-10-11,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,35.37,38.63,East,Patna,UPI
+ORD-20251063,2025-10-11,Standing Desk Converter,Office Supplies,3,185.0,555.0,323.7,231.3,West,Ahmedabad,UPI
+ORD-20251064,2025-10-11,LED Desk Lamp,Office Supplies,1,37.99,37.99,16.71,21.28,North,Chandigarh,Credit Card
+ORD-20251065,2025-10-12,Wireless Presentation Clicker,Office Supplies,1,26.55,26.55,12.37,14.18,West,Surat,Credit Card
+ORD-20251066,2025-10-13,All-Weather Running Jacket,Apparel,2,129.0,258.0,131.26,126.74,South,Chennai,Net Banking
+ORD-20251067,2025-10-13,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,103.3,58.25,North,Lucknow,Net Banking
+ORD-20251068,2025-10-13,Leather Everyday Tote,Apparel,1,125.1,125.1,70.95,54.15,South,Kochi,Net Banking
+ORD-20251069,2025-10-13,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,61.77,58.22,Central,Indore,UPI
+ORD-20251070,2025-10-14,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,104.42,54.58,North,Chandigarh,Credit Card
+ORD-20251071,2025-10-14,Portable SSD 1TB,Electronics,1,109.25,109.25,82.54,26.71,North,Chandigarh,Credit Card
+ORD-20251072,2025-10-14,Portable SSD 1TB,Electronics,1,115.0,115.0,86.74,28.26,East,Kolkata,Net Banking
+ORD-20251073,2025-10-14,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,177.55,87.45,South,Kochi,Credit Card
+ORD-20251074,2025-10-14,LED Desk Lamp,Office Supplies,1,39.99,39.99,17.7,22.29,North,Chandigarh,Cash on Delivery
+ORD-20251075,2025-10-15,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,27.91,36.59,South,Chennai,Credit Card
+ORD-20251076,2025-10-15,Classic Cotton Chino Pants,Apparel,2,64.5,129.0,60.64,68.36,North,Jaipur,Net Banking
+ORD-20251077,2025-10-15,All-Weather Running Jacket,Apparel,1,129.0,129.0,62.74,66.26,North,New Delhi,UPI
+ORD-20251078,2025-10-16,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,68.34,51.65,North,Jaipur,UPI
+ORD-20251079,2025-10-16,Organic Hair Care Kit,Health & Beauty,2,48.6,97.2,43.08,54.12,South,Hyderabad,Credit Card
+ORD-20251080,2025-10-16,USB-C Multiport Hub,Electronics,1,45.0,45.0,21.22,23.78,North,Chandigarh,Net Banking
+ORD-20251081,2025-10-16,Ceramic Dinnerware Set,Home & Kitchen,2,66.6,133.2,75.9,57.3,North,Jaipur,Debit Card
+ORD-20251082,2025-10-16,4K Ultra HD Monitor,Electronics,1,331.55,331.55,271.65,59.9,West,Ahmedabad,Credit Card
+ORD-20251083,2025-10-17,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.27,14.73,Central,Indore,Debit Card
+ORD-20251084,2025-10-17,LED Desk Lamp,Office Supplies,1,37.99,37.99,17.96,20.03,West,Surat,UPI
+ORD-20251085,2025-10-18,Classic Cotton Chino Pants,Apparel,3,64.5,193.5,92.34,101.16,North,Jaipur,Credit Card
+ORD-20251086,2025-10-18,Portable SSD 1TB,Electronics,1,103.5,103.5,82.87,20.63,East,Guwahati,UPI
+ORD-20251087,2025-10-18,Trail Running Shoes,Apparel,1,118.0,118.0,66.23,51.77,West,Pune,UPI
+ORD-20251088,2025-10-18,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,138.54,90.46,South,Kochi,Debit Card
+ORD-20251089,2025-10-18,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,71.9,76.1,North,Chandigarh,Credit Card
+ORD-20251090,2025-10-18,Smart Fitness Watch,Electronics,5,199.0,995.0,672.35,322.65,North,Lucknow,Net Banking
+ORD-20251091,2025-10-19,Merino Wool Sweater,Apparel,1,90.25,90.25,43.71,46.54,South,Chennai,UPI
+ORD-20251092,2025-10-19,Noise-Canceling Headphones,Electronics,1,149.99,149.99,92.49,57.5,South,Hyderabad,Debit Card
+ORD-20251093,2025-10-19,Ceramic Dinnerware Set,Home & Kitchen,3,66.6,199.8,112.62,87.18,South,Bengaluru,UPI
+ORD-20251094,2025-10-20,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,18.86,29.14,West,Mumbai,Net Banking
+ORD-20251095,2025-10-20,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,161.96,89.79,North,Jaipur,UPI
+ORD-20251096,2025-10-20,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,104.79,56.76,South,Bengaluru,Debit Card
+ORD-20251097,2025-10-20,All-Weather Running Jacket,Apparel,1,129.0,129.0,62.78,66.22,North,New Delhi,Credit Card
+ORD-20251098,2025-10-20,Ceramic Dinnerware Set,Home & Kitchen,4,74.0,296.0,148.12,147.88,East,Bhubaneswar,Credit Card
+ORD-20251099,2025-10-21,Portable SSD 1TB,Electronics,4,115.0,460.0,337.2,122.8,South,Chennai,UPI
+ORD-20251100,2025-10-21,Organic Hair Care Kit,Health & Beauty,1,48.6,48.6,19.62,28.98,North,Chandigarh,Credit Card
+ORD-20251101,2025-10-21,Air Fryer Pro 5L,Home & Kitchen,2,107.99,215.98,126.68,89.3,North,Jaipur,Net Banking
+ORD-20251102,2025-10-21,All-Weather Running Jacket,Apparel,1,129.0,129.0,68.53,60.47,East,Bhubaneswar,Net Banking
+ORD-20251103,2025-10-21,4K Ultra HD Monitor,Electronics,1,349.0,349.0,270.96,78.04,West,Surat,Credit Card
+ORD-20251104,2025-10-21,Electric Sonic Toothbrush,Health & Beauty,3,75.05,225.15,118.17,106.98,South,Hyderabad,Cash on Delivery
+ORD-20251105,2025-10-22,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.41,15.59,Central,Nagpur,Credit Card
+ORD-20251106,2025-10-22,Electric Sonic Toothbrush,Health & Beauty,1,75.05,75.05,35.99,39.06,East,Kolkata,Credit Card
+ORD-20251107,2025-10-22,Electric Sonic Toothbrush,Health & Beauty,1,75.05,75.05,36.55,38.5,North,Jaipur,UPI
+ORD-20251108,2025-10-22,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,22.37,31.63,East,Bhubaneswar,Debit Card
+ORD-20251109,2025-10-23,Portable SSD 1TB,Electronics,3,109.25,327.75,251.16,76.59,South,Hyderabad,UPI
+ORD-20251110,2025-10-23,HEPA Air Purifier,Home & Kitchen,5,159.0,795.0,501.45,293.55,South,Kochi,Net Banking
+ORD-20251111,2025-10-23,Noise-Canceling Headphones,Electronics,2,134.99,269.98,178.16,91.82,West,Surat,Debit Card
+ORD-20251112,2025-10-23,Electric Sonic Toothbrush,Health & Beauty,2,79.0,158.0,73.46,84.54,West,Ahmedabad,Debit Card
+ORD-20251113,2025-10-23,Stainless Steel Cookware Set,Home & Kitchen,2,179.5,359.0,220.28,138.72,East,Patna,Debit Card
+ORD-20251114,2025-10-23,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,64.2,55.79,North,New Delhi,Cash on Delivery
+ORD-20251115,2025-10-23,LED Desk Lamp,Office Supplies,1,35.99,35.99,18.41,17.58,West,Ahmedabad,Net Banking
+ORD-20251116,2025-10-24,All-Weather Running Jacket,Apparel,1,122.55,122.55,61.94,60.61,West,Ahmedabad,Cash on Delivery
+ORD-20251117,2025-10-24,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.47,23.52,Central,Bhopal,Debit Card
+ORD-20251118,2025-10-24,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,103.0,67.53,West,Ahmedabad,UPI
+ORD-20251119,2025-10-24,Organic Hair Care Kit,Health & Beauty,2,51.3,102.6,40.32,62.28,West,Surat,Credit Card
+ORD-20251120,2025-10-25,4K Ultra HD Monitor,Electronics,2,349.0,698.0,556.02,141.98,North,Lucknow,UPI
+ORD-20251121,2025-10-25,Leather Everyday Tote,Apparel,5,139.0,695.0,346.95,348.05,Central,Indore,UPI
+ORD-20251122,2025-10-25,USB-C Multiport Hub,Electronics,1,42.75,42.75,21.96,20.79,West,Surat,Cash on Delivery
+ORD-20251123,2025-10-25,Espresso Coffee Maker,Home & Kitchen,4,229.0,916.0,525.88,390.12,West,Mumbai,Credit Card
+ORD-20251124,2025-10-26,LED Desk Lamp,Office Supplies,3,39.99,119.97,56.19,63.78,Central,Raipur,Debit Card
+ORD-20251125,2025-10-26,Wireless Presentation Clicker,Office Supplies,3,29.5,88.5,34.65,53.85,East,Patna,Debit Card
+ORD-20251126,2025-10-26,Standing Desk Converter,Office Supplies,1,175.75,175.75,107.65,68.1,West,Pune,UPI
+ORD-20251127,2025-10-26,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.01,24.99,West,Ahmedabad,Credit Card
+ORD-20251128,2025-10-27,Trail Running Shoes,Apparel,1,118.0,118.0,66.28,51.72,South,Hyderabad,Debit Card
+ORD-20251129,2025-10-27,Noise-Canceling Headphones,Electronics,1,149.99,149.99,90.12,59.87,West,Ahmedabad,Debit Card
+ORD-20251130,2025-10-27,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,73.34,74.66,North,Chandigarh,Credit Card
+ORD-20251131,2025-10-27,Leather Everyday Tote,Apparel,1,139.0,139.0,70.87,68.13,South,Chennai,Credit Card
+ORD-20251132,2025-10-27,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,99.21,59.79,East,Guwahati,UPI
+ORD-20251133,2025-10-27,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,37.6,41.4,North,Lucknow,UPI
+ORD-20251134,2025-10-28,Merino Wool Sweater,Apparel,1,95.0,95.0,45.54,49.46,West,Pune,Debit Card
+ORD-20251135,2025-10-28,Noise-Canceling Headphones,Electronics,1,149.99,149.99,92.46,57.53,West,Surat,Debit Card
+ORD-20251136,2025-10-29,Ergonomic Office Chair,Office Supplies,2,251.75,503.5,341.84,161.66,South,Kochi,Debit Card
+ORD-20251137,2025-10-29,Noise-Canceling Headphones,Electronics,2,149.99,299.98,192.42,107.56,West,Mumbai,Net Banking
+ORD-20251138,2025-10-29,Electric Sonic Toothbrush,Health & Beauty,3,71.1,213.3,105.99,107.31,North,Chandigarh,UPI
+ORD-20251139,2025-10-30,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,176.63,88.37,West,Ahmedabad,UPI
+ORD-20251140,2025-10-30,Air Fryer Pro 5L,Home & Kitchen,2,119.99,239.98,127.82,112.16,Central,Bhopal,Debit Card
+ORD-20251141,2025-10-30,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,163.05,101.95,Central,Indore,UPI
+ORD-20251142,2025-10-30,All-Weather Running Jacket,Apparel,3,129.0,387.0,190.44,196.56,South,Bengaluru,Debit Card
+ORD-20251143,2025-10-30,Portable SSD 1TB,Electronics,1,115.0,115.0,83.19,31.81,West,Surat,Debit Card
+ORD-20251144,2025-10-30,Organic Hair Care Kit,Health & Beauty,1,48.6,48.6,20.21,28.39,South,Kochi,UPI
+ORD-20251145,2025-10-30,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,12.47,25.53,South,Bengaluru,Net Banking
+ORD-20251146,2025-10-30,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,128.63,100.37,East,Bhubaneswar,UPI
+ORD-20251147,2025-10-30,All-Weather Running Jacket,Apparel,1,129.0,129.0,67.23,61.77,South,Hyderabad,Cash on Delivery
+ORD-20251148,2025-10-31,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,108.66,52.89,South,Bengaluru,Credit Card
+ORD-20251149,2025-10-31,Trail Running Shoes,Apparel,1,118.0,118.0,66.46,51.54,South,Chennai,UPI
+ORD-20251150,2025-10-31,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,20.47,30.83,West,Ahmedabad,Cash on Delivery
+ORD-20251151,2025-10-31,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,17.22,30.78,East,Patna,Cash on Delivery
+ORD-20251152,2025-10-31,Smart Fitness Watch,Electronics,1,199.0,199.0,133.65,65.35,South,Hyderabad,UPI
+ORD-20251153,2025-10-31,Espresso Coffee Maker,Home & Kitchen,2,229.0,458.0,272.28,185.72,West,Surat,Credit Card
+ORD-20251154,2025-11-01,Vitamin C Brightening Serum,Health & Beauty,1,36.1,36.1,11.26,24.84,West,Mumbai,UPI
+ORD-20251155,2025-11-01,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,38.09,40.91,South,Hyderabad,UPI
+ORD-20251156,2025-11-01,Trail Running Shoes,Apparel,1,106.2,106.2,68.15,38.05,North,Chandigarh,Credit Card
+ORD-20251157,2025-11-01,Classic Cotton Chino Pants,Apparel,2,58.05,116.1,58.92,57.18,North,Jaipur,UPI
+ORD-20251158,2025-11-01,USB-C Multiport Hub,Electronics,1,45.0,45.0,20.3,24.7,North,Jaipur,UPI
+ORD-20251159,2025-11-01,All-Weather Running Jacket,Apparel,1,122.55,122.55,62.26,60.29,West,Surat,UPI
+ORD-20251160,2025-11-01,Mechanical Wireless Keyboard,Electronics,2,80.55,161.1,101.42,59.68,Central,Bhopal,Cash on Delivery
+ORD-20251161,2025-11-01,USB-C Multiport Hub,Electronics,1,45.0,45.0,21.14,23.86,South,Bengaluru,UPI
+ORD-20251162,2025-11-01,4K Ultra HD Monitor,Electronics,1,331.55,331.55,276.54,55.01,South,Chennai,UPI
+ORD-20251163,2025-11-01,Ergonomic Office Chair,Office Supplies,1,238.5,238.5,164.03,74.47,West,Surat,UPI
+ORD-20251164,2025-11-02,Merino Wool Sweater,Apparel,4,95.0,380.0,170.36,209.64,West,Mumbai,UPI
+ORD-20251165,2025-11-02,Leather Everyday Tote,Apparel,2,125.1,250.2,143.8,106.4,North,Chandigarh,Net Banking
+ORD-20251166,2025-11-02,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.82,14.18,North,Jaipur,UPI
+ORD-20251167,2025-11-02,HEPA Air Purifier,Home & Kitchen,3,143.1,429.3,314.25,115.05,East,Patna,Cash on Delivery
+ORD-20251168,2025-11-02,4K Ultra HD Monitor,Electronics,2,349.0,698.0,540.02,157.98,East,Bhubaneswar,UPI
+ORD-20251169,2025-11-02,4K Ultra HD Monitor,Electronics,1,314.1,314.1,265.62,48.48,West,Mumbai,Debit Card
+ORD-20251170,2025-11-02,Noise-Canceling Headphones,Electronics,1,142.49,142.49,89.12,53.37,North,Chandigarh,UPI
+ORD-20251171,2025-11-02,4K Ultra HD Monitor,Electronics,1,349.0,349.0,266.54,82.46,North,New Delhi,Credit Card
+ORD-20251172,2025-11-02,Premium Hardcover Notebook Pack,Office Supplies,2,22.8,45.6,18.28,27.32,South,Chennai,Credit Card
+ORD-20251173,2025-11-03,Classic Cotton Chino Pants,Apparel,1,58.05,58.05,28.2,29.85,East,Guwahati,UPI
+ORD-20251174,2025-11-03,Merino Wool Sweater,Apparel,1,95.0,95.0,45.62,49.38,South,Kochi,UPI
+ORD-20251175,2025-11-03,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,104.38,54.62,North,Chandigarh,Debit Card
+ORD-20251176,2025-11-03,Espresso Coffee Maker,Home & Kitchen,1,206.1,206.1,137.14,68.96,West,Ahmedabad,Net Banking
+ORD-20251177,2025-11-03,Trail Running Shoes,Apparel,1,118.0,118.0,67.05,50.95,North,Chandigarh,Credit Card
+ORD-20251178,2025-11-03,LED Desk Lamp,Office Supplies,3,39.99,119.97,55.23,64.74,Central,Raipur,Net Banking
+ORD-20251179,2025-11-04,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,38.76,35.24,Central,Indore,Debit Card
+ORD-20251180,2025-11-04,Organic Hair Care Kit,Health & Beauty,4,51.3,205.2,90.04,115.16,South,Bengaluru,Net Banking
+ORD-20251181,2025-11-05,Smart Fitness Watch,Electronics,4,199.0,796.0,505.96,290.04,East,Patna,UPI
+ORD-20251182,2025-11-05,4K Ultra HD Monitor,Electronics,1,349.0,349.0,266.61,82.39,Central,Bhopal,UPI
+ORD-20251183,2025-11-05,Noise-Canceling Headphones,Electronics,1,134.99,134.99,88.73,46.26,South,Bengaluru,UPI
+ORD-20251184,2025-11-05,All-Weather Running Jacket,Apparel,3,129.0,387.0,199.41,187.59,Central,Raipur,Debit Card
+ORD-20251185,2025-11-05,Mechanical Wireless Keyboard,Electronics,1,85.02,85.02,46.55,38.47,North,Jaipur,Debit Card
+ORD-20251186,2025-11-06,Leather Everyday Tote,Apparel,2,139.0,278.0,131.14,146.86,West,Pune,Cash on Delivery
+ORD-20251187,2025-11-06,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,49.16,40.34,West,Surat,Cash on Delivery
+ORD-20251188,2025-11-06,Classic Cotton Chino Pants,Apparel,1,58.05,58.05,28.5,29.55,South,Hyderabad,UPI
+ORD-20251189,2025-11-06,Ergonomic Office Chair,Office Supplies,3,265.0,795.0,505.44,289.56,West,Surat,Net Banking
+ORD-20251190,2025-11-06,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,51.05,38.45,West,Mumbai,Cash on Delivery
+ORD-20251191,2025-11-07,Leather Everyday Tote,Apparel,2,139.0,278.0,144.2,133.8,South,Chennai,UPI
+ORD-20251192,2025-11-07,All-Weather Running Jacket,Apparel,3,129.0,387.0,202.08,184.92,Central,Raipur,UPI
+ORD-20251193,2025-11-07,Noise-Canceling Headphones,Electronics,1,149.99,149.99,94.88,55.11,East,Kolkata,Credit Card
+ORD-20251194,2025-11-07,Merino Wool Sweater,Apparel,2,95.0,190.0,92.4,97.6,North,Jaipur,Credit Card
+ORD-20251195,2025-11-07,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,177.24,87.76,West,Mumbai,Credit Card
+ORD-20251196,2025-11-07,LED Desk Lamp,Office Supplies,5,39.99,199.95,87.85,112.1,North,Chandigarh,Credit Card
+ORD-20251197,2025-11-07,Standing Desk Converter,Office Supplies,5,166.5,832.5,548.2,284.3,South,Chennai,UPI
+ORD-20251198,2025-11-07,4K Ultra HD Monitor,Electronics,2,331.55,663.1,562.84,100.26,North,New Delhi,UPI
+ORD-20251199,2025-11-07,Portable SSD 1TB,Electronics,1,115.0,115.0,82.1,32.9,West,Surat,Credit Card
+ORD-20251200,2025-11-07,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,21.15,32.85,West,Surat,Cash on Delivery
+ORD-20251201,2025-11-07,Leather Everyday Tote,Apparel,1,139.0,139.0,70.18,68.82,South,Bengaluru,Credit Card
+ORD-20251202,2025-11-08,All-Weather Running Jacket,Apparel,2,122.55,245.1,133.14,111.96,South,Chennai,Credit Card
+ORD-20251203,2025-11-08,Merino Wool Sweater,Apparel,4,95.0,380.0,180.0,200.0,North,Jaipur,UPI
+ORD-20251204,2025-11-08,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,17.37,22.53,West,Pune,UPI
+ORD-20251205,2025-11-08,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,17.92,21.98,West,Pune,Debit Card
+ORD-20251206,2025-11-08,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,101.6,57.4,East,Patna,Debit Card
+ORD-20251207,2025-11-09,Smart Fitness Watch,Electronics,1,179.1,179.1,130.38,48.72,South,Bengaluru,Debit Card
+ORD-20251208,2025-11-09,4K Ultra HD Monitor,Electronics,1,349.0,349.0,267.18,81.82,West,Pune,UPI
+ORD-20251209,2025-11-09,Classic Cotton Chino Pants,Apparel,1,61.27,61.27,28.08,33.19,North,New Delhi,Credit Card
+ORD-20251210,2025-11-10,Trail Running Shoes,Apparel,1,118.0,118.0,66.6,51.4,East,Patna,UPI
+ORD-20251211,2025-11-10,Air Fryer Pro 5L,Home & Kitchen,3,107.99,323.97,188.22,135.75,North,Chandigarh,UPI
+ORD-20251212,2025-11-11,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,104.71,74.79,West,Ahmedabad,Debit Card
+ORD-20251213,2025-11-11,Leather Everyday Tote,Apparel,5,132.05,660.25,328.15,332.1,West,Surat,Debit Card
+ORD-20251214,2025-11-11,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,19.68,34.32,East,Patna,UPI
+ORD-20251215,2025-11-11,Portable SSD 1TB,Electronics,1,115.0,115.0,84.35,30.65,West,Surat,UPI
+ORD-20251216,2025-11-12,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,30.68,33.82,West,Mumbai,UPI
+ORD-20251217,2025-11-12,Standing Desk Converter,Office Supplies,2,175.75,351.5,229.44,122.06,East,Kolkata,Cash on Delivery
+ORD-20251218,2025-11-12,Mechanical Wireless Keyboard,Electronics,1,80.55,80.55,49.89,30.66,North,Lucknow,UPI
+ORD-20251219,2025-11-13,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,18.01,23.99,West,Ahmedabad,UPI
+ORD-20251220,2025-11-13,Wireless Presentation Clicker,Office Supplies,1,26.55,26.55,12.1,14.45,South,Chennai,Cash on Delivery
+ORD-20251221,2025-11-13,All-Weather Running Jacket,Apparel,5,129.0,645.0,335.45,309.55,South,Bengaluru,Credit Card
+ORD-20251222,2025-11-13,Portable SSD 1TB,Electronics,1,109.25,109.25,84.51,24.74,East,Guwahati,UPI
+ORD-20251223,2025-11-13,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,17.86,22.04,West,Pune,Debit Card
+ORD-20251224,2025-11-13,USB-C Multiport Hub,Electronics,4,45.0,180.0,88.08,91.92,North,New Delhi,Credit Card
+ORD-20251225,2025-11-13,Premium Hardcover Notebook Pack,Office Supplies,2,21.6,43.2,19.38,23.82,North,Lucknow,UPI
+ORD-20251226,2025-11-14,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,15.69,26.31,Central,Nagpur,Cash on Delivery
+ORD-20251227,2025-11-14,Air Fryer Pro 5L,Home & Kitchen,4,119.99,479.96,249.6,230.36,North,Lucknow,UPI
+ORD-20251228,2025-11-14,4K Ultra HD Monitor,Electronics,1,349.0,349.0,264.65,84.35,South,Bengaluru,Net Banking
+ORD-20251229,2025-11-14,4K Ultra HD Monitor,Electronics,1,331.55,331.55,277.81,53.74,North,Jaipur,UPI
+ORD-20251230,2025-11-14,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,30.29,34.21,Central,Indore,Debit Card
+ORD-20251231,2025-11-14,Wireless Presentation Clicker,Office Supplies,4,26.55,106.2,47.4,58.8,South,Kochi,UPI
+ORD-20251232,2025-11-15,Stainless Steel Cookware Set,Home & Kitchen,5,179.5,897.5,550.7,346.8,West,Mumbai,UPI
+ORD-20251233,2025-11-15,Vitamin C Brightening Serum,Health & Beauty,2,38.0,76.0,26.26,49.74,West,Ahmedabad,UPI
+ORD-20251234,2025-11-15,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,163.33,101.67,North,Chandigarh,UPI
+ORD-20251235,2025-11-15,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,35.89,30.71,South,Kochi,UPI
+ORD-20251236,2025-11-15,Aromatherapy Diffuser,Health & Beauty,2,39.9,79.8,33.18,46.62,South,Bengaluru,Credit Card
+ORD-20251237,2025-11-15,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.32,24.68,West,Surat,UPI
+ORD-20251238,2025-11-16,Portable SSD 1TB,Electronics,1,109.25,109.25,86.42,22.83,South,Kochi,UPI
+ORD-20251239,2025-11-16,Mechanical Wireless Keyboard,Electronics,3,80.55,241.65,144.72,96.93,North,New Delhi,Credit Card
+ORD-20251240,2025-11-16,Air Fryer Pro 5L,Home & Kitchen,3,119.99,359.97,202.38,157.59,West,Ahmedabad,UPI
+ORD-20251241,2025-11-16,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,19.65,34.35,Central,Indore,Credit Card
+ORD-20251242,2025-11-16,Vitamin C Brightening Serum,Health & Beauty,1,34.2,34.2,12.85,21.35,West,Ahmedabad,Credit Card
+ORD-20251243,2025-11-17,Mechanical Wireless Keyboard,Electronics,1,85.02,85.02,49.68,35.34,North,Chandigarh,Net Banking
+ORD-20251244,2025-11-17,All-Weather Running Jacket,Apparel,1,129.0,129.0,67.6,61.4,North,New Delhi,UPI
+ORD-20251245,2025-11-17,Stainless Steel Cookware Set,Home & Kitchen,1,170.53,170.53,111.28,59.25,West,Pune,Credit Card
+ORD-20251246,2025-11-17,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.7,14.3,East,Kolkata,Debit Card
+ORD-20251247,2025-11-17,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,30.17,34.33,South,Kochi,Net Banking
+ORD-20251248,2025-11-17,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,51.38,38.12,West,Mumbai,UPI
+ORD-20251249,2025-11-17,Ceramic Dinnerware Set,Home & Kitchen,5,74.0,370.0,176.55,193.45,South,Hyderabad,Credit Card
+ORD-20251250,2025-11-17,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,104.53,74.97,West,Pune,UPI
+ORD-20251251,2025-11-18,LED Desk Lamp,Office Supplies,2,39.99,79.98,36.8,43.18,West,Pune,UPI
+ORD-20251252,2025-11-18,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,98.38,60.62,North,Jaipur,UPI
+ORD-20251253,2025-11-18,USB-C Multiport Hub,Electronics,1,40.5,40.5,21.41,19.09,South,Bengaluru,UPI
+ORD-20251254,2025-11-19,Merino Wool Sweater,Apparel,2,95.0,190.0,82.4,107.6,South,Chennai,UPI
+ORD-20251255,2025-11-19,Classic Cotton Chino Pants,Apparel,5,61.27,306.35,150.85,155.5,West,Ahmedabad,UPI
+ORD-20251256,2025-11-19,Smart Fitness Watch,Electronics,4,199.0,796.0,540.88,255.12,North,Lucknow,Debit Card
+ORD-20251257,2025-11-19,Vitamin C Brightening Serum,Health & Beauty,2,34.2,68.4,25.16,43.24,West,Pune,Credit Card
+ORD-20251258,2025-11-19,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,19.52,28.48,East,Kolkata,UPI
+ORD-20251259,2025-11-19,4K Ultra HD Monitor,Electronics,1,349.0,349.0,279.4,69.6,South,Hyderabad,UPI
+ORD-20251260,2025-11-20,Organic Hair Care Kit,Health & Beauty,2,54.0,108.0,40.4,67.6,Central,Nagpur,UPI
+ORD-20251261,2025-11-20,Smart Fitness Watch,Electronics,1,199.0,199.0,135.9,63.1,South,Kochi,Debit Card
+ORD-20251262,2025-11-20,Leather Everyday Tote,Apparel,2,139.0,278.0,143.52,134.48,North,Chandigarh,Debit Card
+ORD-20251263,2025-11-20,Merino Wool Sweater,Apparel,1,95.0,95.0,43.2,51.8,East,Guwahati,UPI
+ORD-20251264,2025-11-21,Noise-Canceling Headphones,Electronics,1,142.49,142.49,95.62,46.87,Central,Nagpur,Credit Card
+ORD-20251265,2025-11-21,Organic Hair Care Kit,Health & Beauty,5,54.0,270.0,100.4,169.6,North,Chandigarh,Net Banking
+ORD-20251266,2025-11-21,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,17.86,24.14,South,Hyderabad,Debit Card
+ORD-20251267,2025-11-21,Stainless Steel Cookware Set,Home & Kitchen,2,161.55,323.1,215.48,107.62,West,Mumbai,UPI
+ORD-20251268,2025-11-21,Standing Desk Converter,Office Supplies,1,175.75,175.75,116.2,59.55,West,Pune,Credit Card
+ORD-20251269,2025-11-21,USB-C Multiport Hub,Electronics,1,45.0,45.0,22.39,22.61,West,Mumbai,Debit Card
+ORD-20251270,2025-11-21,Air Fryer Pro 5L,Home & Kitchen,1,119.99,119.99,67.15,52.84,South,Bengaluru,Debit Card
+ORD-20251271,2025-11-21,All-Weather Running Jacket,Apparel,4,116.1,464.4,249.64,214.76,East,Kolkata,Credit Card
+ORD-20251272,2025-11-21,All-Weather Running Jacket,Apparel,1,129.0,129.0,68.79,60.21,South,Kochi,UPI
+ORD-20251273,2025-11-21,Noise-Canceling Headphones,Electronics,3,149.99,449.97,280.5,169.47,North,Lucknow,Debit Card
+ORD-20251274,2025-11-21,Noise-Canceling Headphones,Electronics,1,142.49,142.49,94.62,47.87,West,Mumbai,UPI
+ORD-20251275,2025-11-22,Premium Hardcover Notebook Pack,Office Supplies,4,24.0,96.0,38.56,57.44,West,Pune,UPI
+ORD-20251276,2025-11-22,LED Desk Lamp,Office Supplies,1,39.99,39.99,17.74,22.25,Central,Raipur,Credit Card
+ORD-20251277,2025-11-22,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,21.44,32.56,West,Ahmedabad,UPI
+ORD-20251278,2025-11-22,Organic Hair Care Kit,Health & Beauty,2,54.0,108.0,44.2,63.8,South,Bengaluru,Debit Card
+ORD-20251279,2025-11-22,Classic Cotton Chino Pants,Apparel,2,64.5,129.0,54.48,74.52,North,Lucknow,Debit Card
+ORD-20251280,2025-11-22,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,17.93,21.97,North,New Delhi,Credit Card
+ORD-20251281,2025-11-22,4K Ultra HD Monitor,Electronics,1,349.0,349.0,268.33,80.67,Central,Raipur,UPI
+ORD-20251282,2025-11-23,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,110.32,51.23,South,Hyderabad,UPI
+ORD-20251283,2025-11-23,Stainless Steel Cookware Set,Home & Kitchen,2,170.53,341.06,219.92,121.14,East,Guwahati,Debit Card
+ORD-20251284,2025-11-23,USB-C Multiport Hub,Electronics,1,40.5,40.5,22.61,17.89,West,Ahmedabad,Credit Card
+ORD-20251285,2025-11-23,Aromatherapy Diffuser,Health & Beauty,1,37.8,37.8,16.59,21.21,West,Ahmedabad,UPI
+ORD-20251286,2025-11-23,Electric Sonic Toothbrush,Health & Beauty,2,71.1,142.2,75.48,66.72,Central,Nagpur,Debit Card
+ORD-20251287,2025-11-23,Standing Desk Converter,Office Supplies,4,185.0,740.0,452.48,287.52,North,Jaipur,UPI
+ORD-20251288,2025-11-23,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,130.92,98.08,South,Bengaluru,Credit Card
+ORD-20251289,2025-11-24,LED Desk Lamp,Office Supplies,1,35.99,35.99,16.73,19.26,West,Ahmedabad,UPI
+ORD-20251290,2025-11-24,Standing Desk Converter,Office Supplies,1,185.0,185.0,116.97,68.03,West,Ahmedabad,Credit Card
+ORD-20251291,2025-11-24,Air Fryer Pro 5L,Home & Kitchen,2,113.99,227.98,131.74,96.24,West,Mumbai,UPI
+ORD-20251292,2025-11-24,HEPA Air Purifier,Home & Kitchen,1,151.05,151.05,104.82,46.23,South,Bengaluru,UPI
+ORD-20251293,2025-11-24,Organic Hair Care Kit,Health & Beauty,2,54.0,108.0,40.56,67.44,North,Chandigarh,Debit Card
+ORD-20251294,2025-11-24,USB-C Multiport Hub,Electronics,1,42.75,42.75,20.56,22.19,South,Hyderabad,UPI
+ORD-20251295,2025-11-25,Ceramic Dinnerware Set,Home & Kitchen,1,70.3,70.3,38.01,32.29,Central,Bhopal,Credit Card
+ORD-20251296,2025-11-25,Premium Hardcover Notebook Pack,Office Supplies,1,22.8,22.8,8.47,14.33,West,Ahmedabad,Net Banking
+ORD-20251297,2025-11-25,Espresso Coffee Maker,Home & Kitchen,3,229.0,687.0,398.82,288.18,West,Pune,UPI
+ORD-20251298,2025-11-25,Noise-Canceling Headphones,Electronics,1,149.99,149.99,90.84,59.15,West,Mumbai,UPI
+ORD-20251299,2025-11-26,Smart Fitness Watch,Electronics,1,199.0,199.0,137.19,61.81,North,New Delhi,UPI
+ORD-20251300,2025-11-26,Air Fryer Pro 5L,Home & Kitchen,2,107.99,215.98,125.96,90.02,West,Pune,Debit Card
+ORD-20251301,2025-11-26,Air Fryer Pro 5L,Home & Kitchen,4,119.99,479.96,273.0,206.96,North,New Delhi,Credit Card
+ORD-20251302,2025-11-26,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,108.39,71.11,West,Mumbai,Credit Card
+ORD-20251303,2025-11-27,Ceramic Dinnerware Set,Home & Kitchen,5,74.0,370.0,194.4,175.6,North,Chandigarh,UPI
+ORD-20251304,2025-11-27,Merino Wool Sweater,Apparel,1,95.0,95.0,45.92,49.08,North,Jaipur,UPI
+ORD-20251305,2025-11-28,Premium Hardcover Notebook Pack,Office Supplies,1,21.6,21.6,8.58,13.02,South,Bengaluru,Debit Card
+ORD-20251306,2025-11-28,Leather Everyday Tote,Apparel,2,125.1,250.2,130.14,120.06,South,Kochi,Debit Card
+ORD-20251307,2025-11-28,Air Fryer Pro 5L,Home & Kitchen,1,107.99,107.99,62.11,45.88,South,Kochi,Credit Card
+ORD-20251308,2025-11-28,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,130.44,98.56,North,Lucknow,Credit Card
+ORD-20251309,2025-11-28,Mechanical Wireless Keyboard,Electronics,1,85.02,85.02,47.34,37.68,West,Ahmedabad,Credit Card
+ORD-20251310,2025-11-28,Smart Fitness Watch,Electronics,1,199.0,199.0,127.88,71.12,West,Pune,UPI
+ORD-20251311,2025-11-28,USB-C Multiport Hub,Electronics,1,45.0,45.0,20.35,24.65,North,New Delhi,Debit Card
+ORD-20251312,2025-11-28,Stainless Steel Cookware Set,Home & Kitchen,2,179.5,359.0,220.04,138.96,North,New Delhi,Credit Card
+ORD-20251313,2025-11-28,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,37.14,36.86,North,Chandigarh,UPI
+ORD-20251314,2025-11-29,Trail Running Shoes,Apparel,2,106.2,212.4,132.26,80.14,Central,Nagpur,Cash on Delivery
+ORD-20251315,2025-11-29,Merino Wool Sweater,Apparel,1,95.0,95.0,42.92,52.08,North,New Delhi,UPI
+ORD-20251316,2025-11-29,LED Desk Lamp,Office Supplies,2,37.99,75.98,34.1,41.88,South,Chennai,UPI
+ORD-20251317,2025-11-29,Noise-Canceling Headphones,Electronics,2,142.49,284.98,177.14,107.84,South,Hyderabad,Debit Card
+ORD-20251318,2025-11-29,Smart Fitness Watch,Electronics,1,179.1,179.1,133.66,45.44,East,Patna,Debit Card
+ORD-20251319,2025-11-29,Leather Everyday Tote,Apparel,2,139.0,278.0,134.78,143.22,South,Bengaluru,Credit Card
+ORD-20251320,2025-11-30,Trail Running Shoes,Apparel,1,106.2,106.2,63.72,42.48,West,Mumbai,Credit Card
+ORD-20251321,2025-11-30,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,36.04,42.96,South,Kochi,UPI
+ORD-20251322,2025-12-01,Ceramic Dinnerware Set,Home & Kitchen,5,74.0,370.0,186.45,183.55,North,Lucknow,Credit Card
+ORD-20251323,2025-12-01,Espresso Coffee Maker,Home & Kitchen,2,206.1,412.2,272.58,139.62,South,Bengaluru,UPI
+ORD-20251324,2025-12-01,Smart Fitness Watch,Electronics,3,199.0,597.0,384.6,212.4,South,Kochi,Credit Card
+ORD-20251325,2025-12-01,Wireless Presentation Clicker,Office Supplies,1,26.55,26.55,12.79,13.76,North,New Delhi,Debit Card
+ORD-20251326,2025-12-01,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,19.34,28.66,East,Bhubaneswar,UPI
+ORD-20251327,2025-12-02,LED Desk Lamp,Office Supplies,1,37.99,37.99,17.82,20.17,West,Ahmedabad,Credit Card
+ORD-20251328,2025-12-02,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,8.8,15.2,North,Chandigarh,Credit Card
+ORD-20251329,2025-12-02,Ceramic Dinnerware Set,Home & Kitchen,1,70.3,70.3,34.88,35.42,South,Chennai,Net Banking
+ORD-20251330,2025-12-02,Electric Sonic Toothbrush,Health & Beauty,5,71.1,355.5,187.7,167.8,Central,Raipur,Cash on Delivery
+ORD-20251331,2025-12-02,Stainless Steel Cookware Set,Home & Kitchen,3,179.5,538.5,332.55,205.95,South,Hyderabad,UPI
+ORD-20251332,2025-12-02,Electric Sonic Toothbrush,Health & Beauty,2,79.0,158.0,76.52,81.48,East,Bhubaneswar,Net Banking
+ORD-20251333,2025-12-03,4K Ultra HD Monitor,Electronics,4,331.55,1326.2,1061.96,264.24,Central,Bhopal,UPI
+ORD-20251334,2025-12-03,4K Ultra HD Monitor,Electronics,1,349.0,349.0,269.92,79.08,North,New Delhi,Debit Card
+ORD-20251335,2025-12-03,Air Fryer Pro 5L,Home & Kitchen,1,113.99,113.99,66.19,47.8,North,Chandigarh,Credit Card
+ORD-20251336,2025-12-03,USB-C Multiport Hub,Electronics,2,40.5,81.0,43.72,37.28,East,Patna,UPI
+ORD-20251337,2025-12-03,Leather Everyday Tote,Apparel,5,132.05,660.25,336.0,324.25,North,Chandigarh,UPI
+ORD-20251338,2025-12-04,USB-C Multiport Hub,Electronics,1,45.0,45.0,22.63,22.37,Central,Nagpur,Credit Card
+ORD-20251339,2025-12-04,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,106.49,73.01,East,Bhubaneswar,Credit Card
+ORD-20251340,2025-12-04,Wireless Presentation Clicker,Office Supplies,1,29.5,29.5,12.22,17.28,West,Pune,Debit Card
+ORD-20251341,2025-12-04,Leather Everyday Tote,Apparel,3,139.0,417.0,192.24,224.76,South,Chennai,UPI
+ORD-20251342,2025-12-04,Noise-Canceling Headphones,Electronics,2,134.99,269.98,180.08,89.9,West,Surat,Debit Card
+ORD-20251343,2025-12-04,Espresso Coffee Maker,Home & Kitchen,2,206.1,412.2,252.58,159.62,West,Surat,Credit Card
+ORD-20251344,2025-12-04,USB-C Multiport Hub,Electronics,2,45.0,90.0,40.7,49.3,South,Hyderabad,Debit Card
+ORD-20251345,2025-12-04,All-Weather Running Jacket,Apparel,1,122.55,122.55,64.97,57.58,North,Jaipur,UPI
+ORD-20251346,2025-12-04,Portable SSD 1TB,Electronics,1,103.5,103.5,82.95,20.55,East,Bhubaneswar,Debit Card
+ORD-20251347,2025-12-05,All-Weather Running Jacket,Apparel,4,129.0,516.0,255.08,260.92,West,Mumbai,UPI
+ORD-20251348,2025-12-05,Trail Running Shoes,Apparel,1,112.1,112.1,66.09,46.01,South,Bengaluru,UPI
+ORD-20251349,2025-12-05,Leather Everyday Tote,Apparel,1,139.0,139.0,68.4,70.6,North,New Delhi,Debit Card
+ORD-20251350,2025-12-05,Vitamin C Brightening Serum,Health & Beauty,2,38.0,76.0,22.08,53.92,West,Pune,UPI
+ORD-20251351,2025-12-05,Premium Hardcover Notebook Pack,Office Supplies,2,24.0,48.0,19.58,28.42,West,Ahmedabad,UPI
+ORD-20251352,2025-12-06,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,112.67,48.88,East,Bhubaneswar,Cash on Delivery
+ORD-20251353,2025-12-06,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,16.64,25.36,Central,Nagpur,Credit Card
+ORD-20251354,2025-12-07,USB-C Multiport Hub,Electronics,2,45.0,90.0,44.74,45.26,South,Bengaluru,Credit Card
+ORD-20251355,2025-12-07,Electric Sonic Toothbrush,Health & Beauty,1,75.05,75.05,35.51,39.54,West,Mumbai,UPI
+ORD-20251356,2025-12-07,Standing Desk Converter,Office Supplies,1,185.0,185.0,111.43,73.57,South,Kochi,Debit Card
+ORD-20251357,2025-12-07,Wireless Presentation Clicker,Office Supplies,2,29.5,59.0,23.88,35.12,West,Pune,UPI
+ORD-20251358,2025-12-07,All-Weather Running Jacket,Apparel,1,122.55,122.55,65.83,56.72,West,Pune,Net Banking
+ORD-20251359,2025-12-07,Leather Everyday Tote,Apparel,3,139.0,417.0,201.57,215.43,East,Guwahati,Credit Card
+ORD-20251360,2025-12-08,4K Ultra HD Monitor,Electronics,1,331.55,331.55,280.99,50.56,South,Bengaluru,UPI
+ORD-20251361,2025-12-08,Leather Everyday Tote,Apparel,1,139.0,139.0,69.27,69.73,East,Bhubaneswar,Debit Card
+ORD-20251362,2025-12-08,Wireless Presentation Clicker,Office Supplies,5,29.5,147.5,57.8,89.7,West,Pune,Net Banking
+ORD-20251363,2025-12-08,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,36.49,42.51,West,Surat,Net Banking
+ORD-20251364,2025-12-09,Aromatherapy Diffuser,Health & Beauty,5,42.0,210.0,85.8,124.2,East,Bhubaneswar,Credit Card
+ORD-20251365,2025-12-09,Noise-Canceling Headphones,Electronics,1,149.99,149.99,88.57,61.42,South,Kochi,UPI
+ORD-20251366,2025-12-09,Mechanical Wireless Keyboard,Electronics,1,80.55,80.55,48.95,31.6,South,Hyderabad,Net Banking
+ORD-20251367,2025-12-09,4K Ultra HD Monitor,Electronics,5,349.0,1745.0,1397.15,347.85,South,Bengaluru,Debit Card
+ORD-20251368,2025-12-09,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,39.19,27.41,East,Guwahati,UPI
+ORD-20251369,2025-12-09,Trail Running Shoes,Apparel,1,112.1,112.1,67.93,44.17,East,Guwahati,Credit Card
+ORD-20251370,2025-12-10,Noise-Canceling Headphones,Electronics,3,149.99,449.97,276.24,173.73,East,Bhubaneswar,UPI
+ORD-20251371,2025-12-10,Mechanical Wireless Keyboard,Electronics,3,89.5,268.5,148.65,119.85,West,Pune,Credit Card
+ORD-20251372,2025-12-10,4K Ultra HD Monitor,Electronics,1,349.0,349.0,274.47,74.53,West,Mumbai,Credit Card
+ORD-20251373,2025-12-10,Ergonomic Office Chair,Office Supplies,1,265.0,265.0,177.43,87.57,West,Pune,UPI
+ORD-20251374,2025-12-10,Mechanical Wireless Keyboard,Electronics,2,89.5,179.0,102.06,76.94,Central,Raipur,UPI
+ORD-20251375,2025-12-10,Portable SSD 1TB,Electronics,1,103.5,103.5,87.41,16.09,East,Patna,UPI
+ORD-20251376,2025-12-11,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,37.62,41.38,West,Surat,UPI
+ORD-20251377,2025-12-11,All-Weather Running Jacket,Apparel,1,122.55,122.55,63.59,58.96,West,Ahmedabad,Debit Card
+ORD-20251378,2025-12-11,Merino Wool Sweater,Apparel,1,95.0,95.0,45.52,49.48,South,Hyderabad,Credit Card
+ORD-20251379,2025-12-11,Aromatherapy Diffuser,Health & Beauty,1,42.0,42.0,16.45,25.55,North,Lucknow,Credit Card
+ORD-20251380,2025-12-11,Portable SSD 1TB,Electronics,1,115.0,115.0,87.31,27.69,West,Mumbai,UPI
+ORD-20251381,2025-12-11,Aromatherapy Diffuser,Health & Beauty,1,39.9,39.9,15.87,24.03,North,New Delhi,UPI
+ORD-20251382,2025-12-11,Portable SSD 1TB,Electronics,1,103.5,103.5,85.49,18.01,Central,Indore,UPI
+ORD-20251383,2025-12-11,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,21.76,32.24,South,Kochi,Credit Card
+ORD-20251384,2025-12-12,Classic Cotton Chino Pants,Apparel,2,64.5,129.0,57.14,71.86,Central,Indore,UPI
+ORD-20251385,2025-12-12,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,28.77,35.73,East,Kolkata,UPI
+ORD-20251386,2025-12-12,USB-C Multiport Hub,Electronics,3,40.5,121.5,65.67,55.83,Central,Nagpur,Net Banking
+ORD-20251387,2025-12-12,Organic Hair Care Kit,Health & Beauty,3,54.0,162.0,67.65,94.35,West,Pune,Credit Card
+ORD-20251388,2025-12-12,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.46,14.54,West,Ahmedabad,UPI
+ORD-20251389,2025-12-12,Noise-Canceling Headphones,Electronics,2,149.99,299.98,185.92,114.06,South,Kochi,Credit Card
+ORD-20251390,2025-12-13,Air Fryer Pro 5L,Home & Kitchen,4,113.99,455.96,251.32,204.64,South,Chennai,Credit Card
+ORD-20251391,2025-12-13,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,20.9,30.4,West,Mumbai,UPI
+ORD-20251392,2025-12-13,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,51.76,37.74,West,Pune,Net Banking
+ORD-20251393,2025-12-13,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,27.98,36.52,West,Mumbai,Net Banking
+ORD-20251394,2025-12-13,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,107.61,71.89,West,Ahmedabad,UPI
+ORD-20251395,2025-12-14,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,98.29,60.71,North,Chandigarh,Credit Card
+ORD-20251396,2025-12-14,Merino Wool Sweater,Apparel,3,95.0,285.0,139.62,145.38,West,Mumbai,UPI
+ORD-20251397,2025-12-14,Wireless Presentation Clicker,Office Supplies,1,28.02,28.02,12.26,15.76,North,Jaipur,Cash on Delivery
+ORD-20251398,2025-12-14,HEPA Air Purifier,Home & Kitchen,5,159.0,795.0,512.6,282.4,South,Kochi,Debit Card
+ORD-20251399,2025-12-14,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,166.3,85.45,West,Ahmedabad,UPI
+ORD-20251400,2025-12-14,Espresso Coffee Maker,Home & Kitchen,1,229.0,229.0,129.32,99.68,West,Mumbai,UPI
+ORD-20251401,2025-12-14,Ergonomic Office Chair,Office Supplies,4,265.0,1060.0,675.04,384.96,West,Mumbai,Net Banking
+ORD-20251402,2025-12-14,Noise-Canceling Headphones,Electronics,1,134.99,134.99,90.7,44.29,South,Hyderabad,Cash on Delivery
+ORD-20251403,2025-12-14,Leather Everyday Tote,Apparel,1,139.0,139.0,64.85,74.15,North,Lucknow,Cash on Delivery
+ORD-20251404,2025-12-14,Classic Cotton Chino Pants,Apparel,2,58.05,116.1,55.44,60.66,Central,Raipur,UPI
+ORD-20251405,2025-12-14,4K Ultra HD Monitor,Electronics,2,349.0,698.0,525.56,172.44,East,Guwahati,Debit Card
+ORD-20251406,2025-12-15,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,19.65,31.65,East,Guwahati,UPI
+ORD-20251407,2025-12-15,Leather Everyday Tote,Apparel,1,125.1,125.1,66.48,58.62,West,Mumbai,Debit Card
+ORD-20251408,2025-12-15,All-Weather Running Jacket,Apparel,1,122.55,122.55,65.74,56.81,North,Lucknow,Credit Card
+ORD-20251409,2025-12-15,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,20.97,33.03,West,Pune,Net Banking
+ORD-20251410,2025-12-16,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.42,14.58,South,Bengaluru,Net Banking
+ORD-20251411,2025-12-16,Smart Fitness Watch,Electronics,1,199.0,199.0,136.12,62.88,West,Ahmedabad,Cash on Delivery
+ORD-20251412,2025-12-16,HEPA Air Purifier,Home & Kitchen,2,159.0,318.0,207.02,110.98,North,New Delhi,Debit Card
+ORD-20251413,2025-12-17,Portable SSD 1TB,Electronics,3,115.0,345.0,263.73,81.27,East,Bhubaneswar,Debit Card
+ORD-20251414,2025-12-17,4K Ultra HD Monitor,Electronics,2,314.1,628.2,548.66,79.54,North,Lucknow,Net Banking
+ORD-20251415,2025-12-17,Smart Fitness Watch,Electronics,1,199.0,199.0,136.42,62.58,Central,Bhopal,UPI
+ORD-20251416,2025-12-17,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,19.77,34.23,East,Kolkata,UPI
+ORD-20251417,2025-12-17,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,20.75,33.25,East,Guwahati,Credit Card
+ORD-20251418,2025-12-17,All-Weather Running Jacket,Apparel,1,129.0,129.0,62.7,66.3,Central,Bhopal,Debit Card
+ORD-20251419,2025-12-18,Standing Desk Converter,Office Supplies,2,185.0,370.0,222.78,147.22,North,Lucknow,Credit Card
+ORD-20251420,2025-12-18,Wireless Presentation Clicker,Office Supplies,3,28.02,84.06,39.45,44.61,West,Pune,Debit Card
+ORD-20251421,2025-12-18,Leather Everyday Tote,Apparel,1,139.0,139.0,66.06,72.94,South,Kochi,Cash on Delivery
+ORD-20251422,2025-12-18,Smart Fitness Watch,Electronics,1,199.0,199.0,134.64,64.36,North,Lucknow,Debit Card
+ORD-20251423,2025-12-18,USB-C Multiport Hub,Electronics,1,45.0,45.0,22.08,22.92,West,Ahmedabad,UPI
+ORD-20251424,2025-12-19,LED Desk Lamp,Office Supplies,1,35.99,35.99,17.84,18.15,South,Bengaluru,Credit Card
+ORD-20251425,2025-12-19,Organic Hair Care Kit,Health & Beauty,2,54.0,108.0,43.14,64.86,East,Bhubaneswar,UPI
+ORD-20251426,2025-12-19,HEPA Air Purifier,Home & Kitchen,1,159.0,159.0,95.91,63.09,North,Jaipur,Net Banking
+ORD-20251427,2025-12-19,Stainless Steel Cookware Set,Home & Kitchen,2,179.5,359.0,217.06,141.94,West,Pune,Debit Card
+ORD-20251428,2025-12-19,Trail Running Shoes,Apparel,2,112.1,224.2,132.26,91.94,West,Mumbai,Debit Card
+ORD-20251429,2025-12-19,Espresso Coffee Maker,Home & Kitchen,1,217.55,217.55,139.46,78.09,South,Hyderabad,Credit Card
+ORD-20251430,2025-12-20,Premium Hardcover Notebook Pack,Office Supplies,1,22.8,22.8,9.31,13.49,West,Pune,Debit Card
+ORD-20251431,2025-12-20,Noise-Canceling Headphones,Electronics,2,149.99,299.98,191.68,108.3,South,Bengaluru,Net Banking
+ORD-20251432,2025-12-20,Leather Everyday Tote,Apparel,2,125.1,250.2,144.04,106.16,South,Bengaluru,Credit Card
+ORD-20251433,2025-12-20,LED Desk Lamp,Office Supplies,1,35.99,35.99,17.2,18.79,North,Lucknow,UPI
+ORD-20251434,2025-12-20,Ergonomic Office Chair,Office Supplies,4,238.5,954.0,677.04,276.96,West,Pune,Net Banking
+ORD-20251435,2025-12-20,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,102.45,59.1,South,Chennai,UPI
+ORD-20251436,2025-12-21,Vitamin C Brightening Serum,Health & Beauty,2,38.0,76.0,25.1,50.9,South,Bengaluru,Net Banking
+ORD-20251437,2025-12-21,Noise-Canceling Headphones,Electronics,2,142.49,284.98,188.96,96.02,South,Chennai,UPI
+ORD-20251438,2025-12-21,LED Desk Lamp,Office Supplies,2,37.99,75.98,35.14,40.84,North,Jaipur,Debit Card
+ORD-20251439,2025-12-21,Electric Sonic Toothbrush,Health & Beauty,1,75.05,75.05,36.45,38.6,North,Jaipur,Net Banking
+ORD-20251440,2025-12-21,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,21.83,29.47,West,Ahmedabad,Cash on Delivery
+ORD-20251441,2025-12-22,4K Ultra HD Monitor,Electronics,1,349.0,349.0,273.66,75.34,North,Chandigarh,Debit Card
+ORD-20251442,2025-12-22,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.39,14.61,East,Kolkata,UPI
+ORD-20251443,2025-12-22,All-Weather Running Jacket,Apparel,1,129.0,129.0,65.44,63.56,South,Bengaluru,Credit Card
+ORD-20251444,2025-12-22,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.82,23.17,South,Kochi,Cash on Delivery
+ORD-20251445,2025-12-22,LED Desk Lamp,Office Supplies,1,37.99,37.99,18.1,19.89,West,Mumbai,UPI
+ORD-20251446,2025-12-23,LED Desk Lamp,Office Supplies,1,39.99,39.99,18.66,21.33,West,Mumbai,Debit Card
+ORD-20251447,2025-12-23,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,163.84,87.91,North,New Delhi,UPI
+ORD-20251448,2025-12-23,Smart Fitness Watch,Electronics,3,199.0,597.0,377.01,219.99,West,Surat,Credit Card
+ORD-20251449,2025-12-23,Ceramic Dinnerware Set,Home & Kitchen,1,66.6,66.6,35.67,30.93,South,Kochi,Credit Card
+ORD-20251450,2025-12-24,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.44,23.55,North,Jaipur,UPI
+ORD-20251451,2025-12-24,Air Fryer Pro 5L,Home & Kitchen,1,107.99,107.99,66.63,41.36,West,Surat,Cash on Delivery
+ORD-20251452,2025-12-24,All-Weather Running Jacket,Apparel,5,129.0,645.0,334.3,310.7,South,Chennai,Credit Card
+ORD-20251453,2025-12-24,Organic Hair Care Kit,Health & Beauty,1,51.3,51.3,22.54,28.76,East,Patna,Cash on Delivery
+ORD-20251454,2025-12-25,Ceramic Dinnerware Set,Home & Kitchen,1,74.0,74.0,35.14,38.86,North,Lucknow,Credit Card
+ORD-20251455,2025-12-25,Premium Hardcover Notebook Pack,Office Supplies,5,24.0,120.0,43.55,76.45,South,Hyderabad,UPI
+ORD-20251456,2025-12-25,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.3,14.7,South,Bengaluru,Credit Card
+ORD-20251457,2025-12-25,Ergonomic Office Chair,Office Supplies,1,251.75,251.75,171.05,80.7,West,Mumbai,Debit Card
+ORD-20251458,2025-12-25,Espresso Coffee Maker,Home & Kitchen,4,229.0,916.0,552.4,363.6,West,Mumbai,UPI
+ORD-20251459,2025-12-25,Electric Sonic Toothbrush,Health & Beauty,3,79.0,237.0,113.19,123.81,North,Lucknow,Credit Card
+ORD-20251460,2025-12-25,Standing Desk Converter,Office Supplies,1,166.5,166.5,108.22,58.28,East,Patna,Credit Card
+ORD-20251461,2025-12-25,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,78.1,69.9,West,Mumbai,UPI
+ORD-20251462,2025-12-26,Electric Sonic Toothbrush,Health & Beauty,1,79.0,79.0,38.11,40.89,North,Lucknow,Cash on Delivery
+ORD-20251463,2025-12-26,Vitamin C Brightening Serum,Health & Beauty,1,34.2,34.2,12.21,21.99,South,Bengaluru,Debit Card
+ORD-20251464,2025-12-26,Espresso Coffee Maker,Home & Kitchen,1,206.1,206.1,127.98,78.12,Central,Nagpur,Credit Card
+ORD-20251465,2025-12-26,Smart Fitness Watch,Electronics,1,189.05,189.05,127.11,61.94,North,Jaipur,UPI
+ORD-20251466,2025-12-26,Ceramic Dinnerware Set,Home & Kitchen,2,74.0,148.0,75.56,72.44,North,Jaipur,Credit Card
+ORD-20251467,2025-12-26,Ergonomic Office Chair,Office Supplies,2,251.75,503.5,341.0,162.5,North,Jaipur,Credit Card
+ORD-20251468,2025-12-26,Trail Running Shoes,Apparel,1,118.0,118.0,67.17,50.83,West,Ahmedabad,Debit Card
+ORD-20251469,2025-12-26,Classic Cotton Chino Pants,Apparel,1,64.5,64.5,27.65,36.85,South,Chennai,Credit Card
+ORD-20251470,2025-12-27,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,47.75,41.75,East,Patna,Debit Card
+ORD-20251471,2025-12-27,Stainless Steel Cookware Set,Home & Kitchen,1,161.55,161.55,108.0,53.55,South,Kochi,Debit Card
+ORD-20251472,2025-12-27,USB-C Multiport Hub,Electronics,3,45.0,135.0,65.91,69.09,West,Mumbai,UPI
+ORD-20251473,2025-12-27,Portable SSD 1TB,Electronics,1,115.0,115.0,86.67,28.33,South,Bengaluru,Credit Card
+ORD-20251474,2025-12-27,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.83,23.16,Central,Nagpur,UPI
+ORD-20251475,2025-12-27,USB-C Multiport Hub,Electronics,5,45.0,225.0,106.2,118.8,Central,Bhopal,UPI
+ORD-20251476,2025-12-27,All-Weather Running Jacket,Apparel,1,129.0,129.0,65.31,63.69,North,New Delhi,Credit Card
+ORD-20251477,2025-12-27,USB-C Multiport Hub,Electronics,2,45.0,90.0,41.4,48.6,South,Chennai,Debit Card
+ORD-20251478,2025-12-28,Aromatherapy Diffuser,Health & Beauty,2,39.9,79.8,32.22,47.58,West,Surat,Cash on Delivery
+ORD-20251479,2025-12-28,Ergonomic Office Chair,Office Supplies,2,251.75,503.5,354.1,149.4,North,Jaipur,Debit Card
+ORD-20251480,2025-12-28,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,111.02,68.48,South,Bengaluru,Credit Card
+ORD-20251481,2025-12-29,Trail Running Shoes,Apparel,1,112.1,112.1,68.87,43.23,North,Lucknow,UPI
+ORD-20251482,2025-12-29,Vitamin C Brightening Serum,Health & Beauty,1,38.0,38.0,11.48,26.52,West,Pune,Net Banking
+ORD-20251483,2025-12-29,Electric Sonic Toothbrush,Health & Beauty,1,71.1,71.1,37.95,33.15,East,Bhubaneswar,UPI
+ORD-20251484,2025-12-29,Trail Running Shoes,Apparel,4,118.0,472.0,261.36,210.64,West,Mumbai,Debit Card
+ORD-20251485,2025-12-29,Wireless Presentation Clicker,Office Supplies,2,29.5,59.0,23.28,35.72,South,Chennai,Cash on Delivery
+ORD-20251486,2025-12-29,Organic Hair Care Kit,Health & Beauty,3,54.0,162.0,61.02,100.98,Central,Raipur,Cash on Delivery
+ORD-20251487,2025-12-29,LED Desk Lamp,Office Supplies,1,39.99,39.99,16.66,23.33,South,Bengaluru,UPI
+ORD-20251488,2025-12-30,All-Weather Running Jacket,Apparel,1,129.0,129.0,62.14,66.86,Central,Indore,Credit Card
+ORD-20251489,2025-12-30,Premium Hardcover Notebook Pack,Office Supplies,1,24.0,24.0,9.63,14.37,East,Bhubaneswar,Credit Card
+ORD-20251490,2025-12-30,Mechanical Wireless Keyboard,Electronics,1,89.5,89.5,50.49,39.01,North,Chandigarh,UPI
+ORD-20251491,2025-12-30,Stainless Steel Cookware Set,Home & Kitchen,1,179.5,179.5,106.89,72.61,North,Chandigarh,Credit Card
+ORD-20251492,2025-12-30,Portable SSD 1TB,Electronics,5,109.25,546.25,417.9,128.35,West,Mumbai,Credit Card
+ORD-20251493,2025-12-30,HEPA Air Purifier,Home & Kitchen,4,151.05,604.2,411.72,192.48,South,Hyderabad,UPI
+ORD-20251494,2025-12-31,Trail Running Shoes,Apparel,2,118.0,236.0,125.1,110.9,West,Surat,Credit Card
+ORD-20251495,2025-12-31,Premium Hardcover Notebook Pack,Office Supplies,3,24.0,72.0,25.23,46.77,South,Kochi,UPI
+ORD-20251496,2025-12-31,Organic Hair Care Kit,Health & Beauty,2,54.0,108.0,44.1,63.9,North,Chandigarh,Credit Card
+ORD-20251497,2025-12-31,Stainless Steel Cookware Set,Home & Kitchen,4,170.53,682.12,422.12,260.0,West,Surat,Credit Card
+ORD-20251498,2025-12-31,Organic Hair Care Kit,Health & Beauty,1,54.0,54.0,19.52,34.48,North,New Delhi,UPI
+ORD-20251499,2025-12-31,Espresso Coffee Maker,Home & Kitchen,1,217.55,217.55,131.22,86.33,South,Kochi,Debit Card
+ORD-20251500,2025-12-31,Merino Wool Sweater,Apparel,2,95.0,190.0,91.9,98.1,East,Guwahati,Credit Card

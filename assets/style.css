@@ -1,0 +1,349 @@
+/* RetailIQ Design System
+   Palette:
+   - White: #FFFFFF
+   - Pale Blue: #EAF2FC
+   - Navy Blue: #142D4E
+   - Olive Green: #78845B
+   - Light Grey: #F5F7FA
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --riq-white: #FFFFFF;
+    --riq-pale-blue: #EAF2FC;
+    --riq-navy: #142D4E;
+    --riq-navy-muted: #2B4568;
+    --riq-olive: #78845B;
+    --riq-olive-soft: #EEF1E7;
+    --riq-light-grey: #F5F7FA;
+    --riq-border: #DCE5F0;
+    --riq-text-primary: #142D4E;
+    --riq-text-secondary: #4E6078;
+    --riq-radius: 12px;
+    --riq-shadow-sm: 0 2px 8px rgba(20, 45, 78, 0.05);
+    --riq-shadow-md: 0 8px 24px rgba(20, 45, 78, 0.08);
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--riq-text-primary);
+}
+
+.stApp {
+    background-color: var(--riq-light-grey);
+}
+
+/* Main container spacing */
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+    max-width: 1360px;
+}
+
+/* Subtle entrance animation */
+@keyframes riqFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.riq-animate {
+    animation: riqFadeUp 0.4s ease-out both;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: var(--riq-white);
+    border-right: 1px solid var(--riq-border);
+}
+
+[data-testid="stSidebar"] .stRadio > label {
+    font-weight: 600;
+    color: var(--riq-navy);
+}
+
+.riq-brand-box {
+    background: var(--riq-navy);
+    color: var(--riq-white);
+    border-radius: var(--riq-radius);
+    padding: 1rem 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.riq-brand-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.riq-brand-subtitle {
+    font-size: 0.78rem;
+    color: #CBD9EB;
+    margin: 0.25rem 0 0 0;
+}
+
+/* Dataset status badge */
+.riq-status-pill {
+    display: inline-block;
+    padding: 0.28rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background-color: var(--riq-pale-blue);
+    color: var(--riq-navy);
+    border: 1px solid #C8DCF5;
+}
+
+.riq-status-pill-olive {
+    background-color: var(--riq-olive-soft);
+    color: #4D5738;
+    border: 1px solid #CFD6BE;
+}
+
+/* Hero Banner on Home */
+.riq-hero {
+    background: var(--riq-white);
+    border: 1px solid var(--riq-border);
+    border-left: 6px solid var(--riq-navy);
+    border-radius: 16px;
+    padding: 2.5rem 2.75rem;
+    box-shadow: var(--riq-shadow-md);
+    margin-bottom: 1.75rem;
+    animation: riqFadeUp 0.45s ease-out both;
+}
+
+.riq-hero-eyebrow {
+    display: inline-block;
+    background-color: var(--riq-pale-blue);
+    color: var(--riq-navy);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border-radius: 999px;
+    margin-bottom: 1rem;
+}
+
+.riq-hero h1 {
+    color: var(--riq-navy);
+    font-size: 2.35rem;
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
+    margin: 0 0 0.9rem 0;
+}
+
+.riq-hero p {
+    color: var(--riq-text-secondary);
+    font-size: 1.08rem;
+    line-height: 1.6;
+    max-width: 720px;
+    margin: 0;
+}
+
+/* Feature / Info cards */
+.riq-card {
+    background-color: var(--riq-white);
+    border: 1px solid var(--riq-border);
+    border-radius: var(--riq-radius);
+    padding: 1.25rem 1.35rem;
+    box-shadow: var(--riq-shadow-sm);
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    animation: riqFadeUp 0.45s ease-out both;
+}
+
+.riq-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--riq-shadow-md);
+    border-color: #B7CBE4;
+}
+
+.riq-card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--riq-navy);
+    margin: 0 0 0.45rem 0;
+}
+
+.riq-card-body {
+    font-size: 0.9rem;
+    color: var(--riq-text-secondary);
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* KPI Cards */
+.riq-kpi-card {
+    background-color: var(--riq-white);
+    border: 1px solid var(--riq-border);
+    border-top: 3px solid var(--riq-navy);
+    border-radius: var(--riq-radius);
+    padding: 1rem 1.15rem;
+    box-shadow: var(--riq-shadow-sm);
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    animation: riqFadeUp 0.35s ease-out both;
+}
+
+.riq-kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--riq-shadow-md);
+}
+
+.riq-kpi-card.olive {
+    border-top-color: var(--riq-olive);
+}
+
+.riq-kpi-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--riq-text-secondary);
+    margin-bottom: 0.35rem;
+}
+
+.riq-kpi-value {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--riq-navy);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+.riq-kpi-sub {
+    font-size: 0.78rem;
+    color: var(--riq-olive);
+    font-weight: 500;
+    margin-top: 0.35rem;
+}
+
+/* Page header */
+.riq-page-header {
+    background-color: var(--riq-white);
+    border: 1px solid var(--riq-border);
+    border-radius: var(--riq-radius);
+    padding: 1.15rem 1.4rem;
+    margin-bottom: 1.25rem;
+    box-shadow: var(--riq-shadow-sm);
+}
+
+.riq-page-header h2 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--riq-navy);
+}
+
+.riq-page-header p {
+    margin: 0;
+    font-size: 0.92rem;
+    color: var(--riq-text-secondary);
+}
+
+/* Insight callout cards */
+.riq-insight-box {
+    background-color: var(--riq-white);
+    border: 1px solid var(--riq-border);
+    border-left: 4px solid var(--riq-olive);
+    border-radius: 10px;
+    padding: 0.95rem 1.15rem;
+    margin-bottom: 0.7rem;
+    box-shadow: var(--riq-shadow-sm);
+}
+
+.riq-insight-box.warning {
+    border-left-color: #B86B2B;
+    background-color: #FFFDF9;
+}
+
+.riq-insight-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--riq-navy);
+    margin-bottom: 0.2rem;
+}
+
+.riq-insight-text {
+    font-size: 0.88rem;
+    color: var(--riq-text-secondary);
+    line-height: 1.5;
+}
+
+/* Step pills */
+.riq-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background-color: var(--riq-pale-blue);
+    color: var(--riq-navy);
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-bottom: 0.6rem;
+}
+
+/* Tech tag */
+.riq-tech-tag {
+    display: inline-block;
+    background-color: var(--riq-pale-blue);
+    color: var(--riq-navy);
+    border: 1px solid #C8DCF5;
+    border-radius: 8px;
+    padding: 0.4rem 0.85rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: 0.25rem 0.35rem 0.25rem 0;
+}
+
+/* Footer */
+.riq-footer {
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--riq-border);
+    color: var(--riq-text-secondary);
+    font-size: 0.83rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+/* Primary button polish */
+.stButton > button[kind="primary"] {
+    background-color: var(--riq-navy);
+    border-color: var(--riq-navy);
+    color: var(--riq-white);
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: var(--riq-navy-muted);
+    border-color: var(--riq-navy-muted);
+    transform: translateY(-1px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .riq-hero {
+        padding: 1.5rem 1.25rem;
+    }
+    .riq-hero h1 {
+        font-size: 1.7rem;
+    }
+    .riq-kpi-value {
+        font-size: 1.28rem;
+    }
+}
